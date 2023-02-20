@@ -1,4 +1,6 @@
 The scatter plot, as its name implies, displays a scatter plot where the coordinates are read either from a dataset text file,
 usually some tsne plot, or numeric terms selected from the summary plot. To control features of the plot, to the top left there is a burguer menu, where you can set the plot width and height or the sample size, for example. The Color and Shape attributes shown here allow you to select a dictionary term to color or shape a sample based on the term values. 
+
 Down to the left there are tools to zoom in/out the plot, move it, download it, etc. The lasso toggle allows you to select samples and, for example, create a filter or create groups of samples to do analysis. Once a group is created you can access menu options like 'Survival Analysis' or 'Summarize' to open new plots for the analysis of the samples selected.
+
 To the right, you can see the legend, displaying the categories found and their corresponding colors. Here you can edit the colors, and show or hide samples based on their categories.
