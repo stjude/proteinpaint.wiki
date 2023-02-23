@@ -11,6 +11,8 @@ Down to the left there are tools to zoom in/out the plot, move it, download it, 
 
 ![Group menu](images/rename-group.png)
 
+If 'Survival Analysis' is selected a survival plot for the group menu would open on top of the scatter plot:
+
 ![Survival plot](images/survival.png)
 
 
