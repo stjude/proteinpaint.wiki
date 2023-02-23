@@ -9,4 +9,6 @@ usually some tsne plot, or from the summary plot terms (see below). To control f
 
 Down to the left there are tools to zoom in/out the plot, move it, download it, etc. The lasso toggle allows you to select samples and, for example, create a filter or create groups of samples to do analysis. Once a group is created you can access menu options like 'Survival Analysis' or 'Summarize' to open new plots for the analysis of the samples selected.
 
+![Group menu](images/rename-group.png)
+
 To the right, you can see the legend, displaying the categories found for the dictionary terms, with their corresponding colors or shapes. You can edit the colors, and show or hide categories, interacting with this legend.
