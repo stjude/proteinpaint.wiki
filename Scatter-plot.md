@@ -17,3 +17,5 @@ If **Survival Analysis** is selected a survival plot for the group menu would op
 
 
 To the right, you can see the legend, displaying the categories found for the dictionary terms, with their corresponding colors or shapes. You can edit the colors, and show or hide categories, interacting with this legend.
+
+![TP53 gene term for shapes with hidden mutations](images/shapes-hidden.png)
