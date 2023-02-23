@@ -11,4 +11,7 @@ Down to the left there are tools to zoom in/out the plot, move it, download it, 
 
 ![Group menu](images/rename-group.png)
 
+![Survival plot](images/survival.png)
+
+
 To the right, you can see the legend, displaying the categories found for the dictionary terms, with their corresponding colors or shapes. You can edit the colors, and show or hide categories, interacting with this legend.
