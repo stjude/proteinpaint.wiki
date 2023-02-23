@@ -20,7 +20,7 @@ To the right, you can see the legend, displaying the categories found for the di
 
 ![TP53 gene term for shapes with hidden mutations](images/shapes-hidden.png)
 
-If the user selects a numeric term for coloring, and edits the term to use continuous mode, a color gradient is used to color the samples. 
+When using numeric terms to color the samples, continuous mode can be set on the term, in which case a color gradient is used to color the samples. 
 
 ![TP53 gene term for shapes with hidden mutations](images/continuous-numeric.png)
 
