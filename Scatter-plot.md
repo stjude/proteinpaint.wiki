@@ -2,7 +2,7 @@
 
 
 The scatter plot, as its name implies, displays a scatter plot where the coordinates are read either from a dataset text file,
-usually some tsne plot, or from the summary plot terms (see below). To control features of the plot, to the top left there is a burguer menu, where you can set the plot width and height or the sample size, for example. The color and shape attributes allow you to select a dictionary term to color or shape a sample based on the term values. 
+usually some tsne plot, or from the summary plot terms (see below). To control features of the plot, to the top left there is a burguer menu, where you can set the plot width and height or the sample size, for example. The color and shape attributes allow you to select a dictionary term to color or shape samples based on the term values. 
 
 ![Scatter summary plot example](images/summary-scatter.png)
 
