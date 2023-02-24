@@ -17,12 +17,12 @@ Once a group is created you can access menu options like 'Survival Analysis' or 
 
 If **Survival Analysis** is selected a survival plot for the group menu would open on top of the scatter plot:
 
-![Survival plot](images/survival.png)
+<img src="images/survival.png" width="400">
 
 
 To the right, you can see the legend, displaying the categories found for the dictionary terms, with their corresponding colors or shapes. You can edit the colors, and show or hide categories, interacting with this legend.
 
-![TP53 gene term for shapes with hidden mutations](images/shapes-hidden.png)
+<img src="images/legend-options.png" width="800">
 
 When using numeric terms to color the samples, continuous mode can be set on the term, in which case a color gradient is used to color the samples. 
 
