@@ -9,6 +9,8 @@ usually some tsne plot, or from the summary plot terms (see below). To control f
 
 Down to the left there are tools to zoom in/out the plot, move it, download it, etc. The lasso toggle allows you to select samples and, for example, create a filter or create groups of samples to do analysis. Once a group is created you can access menu options like 'Survival Analysis' or 'Summarize' to open new plots for the analysis of the samples selected.
 
+<img src="images/group-menu.png" width="600">
+
 ![Group menu](images/group-menu.png)
 
 If **Survival Analysis** is selected a survival plot for the group menu would open on top of the scatter plot:
