@@ -17,7 +17,7 @@ Once a group is created you can access menu options like 'Survival Analysis' or 
 
 If **Survival Analysis** is selected a survival plot for the group menu would open on top of the scatter plot:
 
-<img src="images/survival.png" width="400">
+<img src="images/survival.png" width="500">
 
 
 To the right, you can see the legend, displaying the categories found for the dictionary terms, with their corresponding colors or shapes. You can edit the colors, and show or hide categories, interacting with this legend.
