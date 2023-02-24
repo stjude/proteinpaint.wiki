@@ -19,7 +19,7 @@ If **Survival Analysis** is selected a survival plot for the group menu would op
 
 <img src="images/survival-group.png" width="500">
 
-If **Summarize**:
+If **Summarize** by age group:
 
 <img src="images/summary-group.png" width="800">
 
