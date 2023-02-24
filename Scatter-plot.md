@@ -7,9 +7,12 @@ usually some tsne plot, or from the summary plot terms (see below). To control f
 <img src="images/summary-scatter.png" width="500">
 
 
-Down to the left there are tools to zoom in/out the plot, move it, download it, etc. The lasso toggle allows you to select samples and, for example, create a filter or create groups of samples to do analysis. Once a group is created you can access menu options like 'Survival Analysis' or 'Summarize' to open new plots for the analysis of the samples selected.
+Down to the left there are tools to zoom in/out the plot, move it, download it, etc. The lasso toggle allows you to select samples and, for example, create a filter or create groups of samples to do analysis. After lassoing you will see a menu with options to edit the samples, add the group and/or use this group to create a filter. If you select to edit the samples a table is displayed where you can remove samples from the selection or rename the group. 
 
-<img src="images/group-menu.png" width="500">
+<img src="images/table-samples.png" width="300">
+
+Once a group is created you can access menu options like 'Survival Analysis' or 'Summarize' to open new plots for the analysis of the samples selected.
+<img src="images/group-menu.png" width="400">
 
 If **Survival Analysis** is selected a survival plot for the group menu would open on top of the scatter plot:
 
