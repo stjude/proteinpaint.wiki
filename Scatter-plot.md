@@ -12,6 +12,7 @@ Down to the left there are tools to zoom in/out the plot, move it, download it, 
 <img src="images/table-samples.png" width="200">
 
 Once a group is created you can access menu options like 'Survival Analysis' or 'Summarize' to open new plots for the analysis of the samples selected.
+
 <img src="images/group-menu.png" width="400">
 
 If **Survival Analysis** is selected a survival plot for the group menu would open on top of the scatter plot:
