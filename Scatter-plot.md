@@ -7,7 +7,7 @@ usually some tsne plot, or from the summary plot terms (see below). To control f
 <img src="images/summary-scatter.png" width="500">
 
 
-Down to the left there are tools to zoom in/out the plot, move it, download it, etc. The lasso toggle allows you to select samples and, for example, create a filter or create groups of samples to do analysis. The filter is global and can be edited from the filter tab. After lassoing you will see a menu with options to edit the samples, add a group and/or use this group to create a filter. If you select to edit the samples a table is displayed where you can remove samples from the selection or rename the group. 
+Down to the left there are tools to zoom in/out the plot and move it. You can use these buttons or the mouse to interact with the plot. The download button allows you to download the plot image. The lasso toggle allows you to select samples and, for example, create a filter or create groups of samples to do analysis. The filter allows you to apply a global filter and can be edited later from the filter tab. After lassoing you will see a menu with options to edit the samples, add a group and/or use this group to create a filter. If you select to edit the samples a table is displayed where you can remove samples from the selection or rename the group. 
 
 <img src="images/table-samples.png" width="200">
 
