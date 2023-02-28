@@ -1,0 +1,1 @@
+Each entry in the matrix plot represents the expression of a particular gene in a given sample.
