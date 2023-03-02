@@ -1,1 +1,1 @@
-The matrix plot represents the expression of the genes in the dataset samples.
+The matrix plot displays a color matrix where the rows are the genes in the dataset and the columns are the samples.
