@@ -1,0 +1,1 @@
+The summary plot allows you to plot dictionary terms using a [barchart](Barchart-plot), a [violin plot](Violin-plot) or a [Scatter plot](Scatter plot)
