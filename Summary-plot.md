@@ -1,1 +1,1 @@
-The summary plot allows you to plot dictionary terms using a [barchart](Barchart-plot), a [violin plot](Violin-plot) or a [Scatter plot](Scatter plot)
+The summary plot allows you to plot dictionary terms in different ways, depending of the nature of the terms (categorical, numeric). By default it displays a [barchart](Barchart-plot). A [violin plot](Violin-plot) tab is added if the term analized, or the overlay term, are numeric. A Scatter plot tab is added [Scatter plot](Scatter-plot) when there is a term and an overlay term and both are numeric.
