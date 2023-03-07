@@ -16,6 +16,8 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 ### Data
 [Organizing data into a study](https://docs.google.com/document/d/121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE)
 
+[Term Data](https://docs.google.com/document/d/1uESIx4U6Dg02k8mDcT6PBhcq_3OuabctF-01PEsgjS4)
+
 [ProteinPaint JSON-BED track format](https://docs.google.com/document/d/1GP81rer7YEb0RpIej2XXfx-k7SCAL1Od9At_oczf06A)
 
 [The Profile-Gene-Value track (PGV)
