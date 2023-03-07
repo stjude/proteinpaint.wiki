@@ -12,3 +12,8 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 [Installation](https://docs.google.com/document/d/1tkEHG_vYtT-OifPV-tlPeWQUMsEd3aWAKf5ExOT8G34/edit): installation documentation for customers 
 
 [Build](https://docs.google.com/document/d/13gUdU9UrHFkdspcQgc6ToRZJsrdFM4LCwCg7g1SQc4Q/edit?usp=sharing): how to build Proteinpaint from source, including usage of the build artifacts
+
+## Tutorials
+
+[Genome Paint](https://docs.google.com/document/d/1owXUQuqw5hBHFERm0Ria7anKtpyoPBaZY_MCiXXf5wE)
+
