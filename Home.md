@@ -13,7 +13,9 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 
 [Build](https://docs.google.com/document/d/13gUdU9UrHFkdspcQgc6ToRZJsrdFM4LCwCg7g1SQc4Q/edit?usp=sharing): how to build Proteinpaint from source, including usage of the build artifacts
 
+### Data
 [Organizing data into a study](https://docs.google.com/document/d/121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE)
+[ProteinPaint JSON-BED track format](https://docs.google.com/document/d/1GP81rer7YEb0RpIej2XXfx-k7SCAL1Od9At_oczf06A)
 
 ## Tutorials
 
