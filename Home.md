@@ -15,6 +15,8 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 
 [Embed protein paint in your website](https://docs.google.com/document/d/1KNx4pVCKd4wgoHI4pjknBRTLrzYp6AL_D-j6MjcQSvQ)
 
+[Protein Paint URL Parameters](https://docs.google.com/document/d/1e0JVdcf1yQDZst3j77Xeoj_hDN72B6XZ1bo_cAd2rss)
+
 ### Data
 [Organizing data into a study](https://docs.google.com/document/d/121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE)
 
