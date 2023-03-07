@@ -18,6 +18,9 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 
 [ProteinPaint JSON-BED track format](https://docs.google.com/document/d/1GP81rer7YEb0RpIej2XXfx-k7SCAL1Od9At_oczf06A)
 
+[The Profile-Gene-Value track (PGV)
+](https://docs.google.com/document/d/1yrRpDUZWSRGuCa0snGwRuo721WRHgdYTX7GWIsZ_fSY)
+
 ## Tutorials
 
 [Genome Paint](https://docs.google.com/document/d/1owXUQuqw5hBHFERm0Ria7anKtpyoPBaZY_MCiXXf5wE)
