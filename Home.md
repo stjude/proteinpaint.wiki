@@ -2,11 +2,6 @@
 
 ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It was initially designed to visualize cancer coding mutations ([Nature Genetics 2016](https://www.nature.com/articles/ng.3466)), and later expanded to support more genomic data types from cancer ([Cancer Cell 2021](https://www.sciencedirect.com/science/article/pii/S1535610820306590)). At the core it is a genome browser to run different tracks on, and visualize diverse types of molecular and omics data at a genomic locus. Lately we're also focusing on population science, implementing data dictionaries, sample filtering, and biostatistics analysis, in the [Clinical data browser]( https://proteinpaint.stjude.org/survivorship/clinical-data-browser.html).
 
-## Developer References
-
-[SOP](https://drive.google.com/drive/u/0/folders/0B2HADzNEVzOtSlVtbmo4Nmg2U2s): a Google Drive-folder with links to developer documentation   
-
-[Monorepo Reorg](https://docs.google.com/document/d/1xriH__jBrYtPV_WjBi_TJHE-bdqRVVs5rlFEwj-Ef-c/edit?usp=sharing): details and explantation of the codebase reorganization 
 
 ## Customer References
 [Installation](https://docs.google.com/document/d/1tkEHG_vYtT-OifPV-tlPeWQUMsEd3aWAKf5ExOT8G34/edit): installation documentation for customers 
