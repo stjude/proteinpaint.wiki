@@ -6,7 +6,7 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 ## Customer References
 [Installation](https://docs.google.com/document/d/1tkEHG_vYtT-OifPV-tlPeWQUMsEd3aWAKf5ExOT8G34/edit): installation documentation for customers 
 
-[Build](https://docs.google.com/document/d/13gUdU9UrHFkdspcQgc6ToRZJsrdFM4LCwCg7g1SQc4Q/edit?usp=sharing): how to build Proteinpaint from source, including usage of the build artifacts
+[Build](https://github.com/stjude/proteinpaint/blob/master/container/README.md): how to obtain or build Proteinpaint as a Docker image
 
 [Embed protein paint in your website](https://docs.google.com/document/d/1KNx4pVCKd4wgoHI4pjknBRTLrzYp6AL_D-j6MjcQSvQ)
 
