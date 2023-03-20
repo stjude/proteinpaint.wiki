@@ -38,5 +38,6 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 - [Summary Plot](Summary-Plot)
 - [Matrix](Matrix)
 - [Survival Plot](Survival-Plot)
+- [Violin Plot](Violin-Plot)
 
 
