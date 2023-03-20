@@ -40,4 +40,15 @@ entry that is not already included in proteinpaint/server/dataset
 ```bash
 # for a full portal with html pages
 npx proteinpaint-container
+
+# open the browser to your serverconfig.URL entry
+# example routes to check, assuming serverconfig.URL=http://localhost:3456
+# http://localhost:3456/healthcheck
+# http://localhost:3456/genomes
+# http://localhost:3456 should open the Proteinpaint landing page
+
+# Hints:
+# - inspect logs with 'docker logs pp'
+# - ssh into the container with 'docker exec -it pp'
+# - stop the container with 'docker stop pp'
 ```
