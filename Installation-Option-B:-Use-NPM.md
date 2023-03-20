@@ -34,8 +34,7 @@ Example usage, where the current working directory has:
 - a serverconfig.json, which has a `"URL": "http://localhost:[PORT]"` entry
 (default PORT=3456, can be set to any valid, non-conflicting numeric port value)
 - an optional dataset folder, containing js files of any serverconfig.genomes.datasets[]
-entry that is not already included in proteinpaint/server/dataset 
-- an optional public folder, containing any html page that embed proteinpaint views
+entry that is not already included in proteinpaint/server/dataset
 
 ```bash
 # for a full portal with html pages
