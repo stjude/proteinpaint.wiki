@@ -34,5 +34,9 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 
 ## Plots
 
-- [Scatter Plot](ScatterPlot)
+- [Scatter Plot](Scatter-Plot)
+- [Summary Plot](Summary-Plot)
+- [Matrix](Matrix)
+- [Survival Plot](Survival-Plot)
+
 
