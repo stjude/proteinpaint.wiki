@@ -25,7 +25,7 @@ To test, make sure that your current working directory has
 
 ```bash
 TAG=latest # can change to a version number like 2.11.2
-IMAGE_NAME=full:$TAG # may use server:$TAG for server-only image
+IMAGE_NAME=ppfull:$TAG # may use server:$TAG for server-only image
 
 ./run.sh $IMAGE_NAME [CONTAINER_NAME='pp'] # start a container process
 
