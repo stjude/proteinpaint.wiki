@@ -34,10 +34,10 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 
 ## Plots
 
-- [Scatter Plot](Scatter-Plot)
-- [Summary Plot](Summary-Plot)
+- [Scatter Plot](Scatter-plot)
+- [Summary Plot](Summary-plot)
 - [Matrix](Matrix)
-- [Survival Plot](Survival-Plot)
-- [Violin Plot](Violin-Plot)
+- [Survival Plot](Survival-plot)
+- [Violin Plot](Violin-plot)
 
 
