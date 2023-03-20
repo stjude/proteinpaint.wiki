@@ -28,7 +28,7 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 - [Survival Plot](Survival-plot)
 - [Violin Plot](Violin-plot)
 
-### Data
+## Data
 - [Organizing data into a study](https://docs.google.com/document/d/121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE)
 - [Term Data](https://docs.google.com/document/d/1uESIx4U6Dg02k8mDcT6PBhcq_3OuabctF-01PEsgjS4)
 - [Single Cell dataset JSON](https://docs.google.com/document/d/1YVxw2aPru6bAlTzUfE9GAQAvzbiBiqJiBR1X-g5ZBLI)
