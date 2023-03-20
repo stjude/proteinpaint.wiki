@@ -32,3 +32,7 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 
 - [All Tutorials](https://docs.google.com/document/d/1JWKq3ScW62GISFGuJvAajXchcRenZ3HAvpaxILeGaw0)
 
+## Plots
+
+- [Scatter Plot](ScatterPlot)
+
