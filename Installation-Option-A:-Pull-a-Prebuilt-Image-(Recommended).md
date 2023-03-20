@@ -16,7 +16,7 @@ chmod a+x run.sh
 
 ### Usage
 To test, make sure that your current working directory has
-- a serverconfig.json, which has a "URL": "http://localhost:[PORT]" entry (default PORT=3456, can be set to any valid, non-conflicting numeric port value)
+- a serverconfig.json, which has a `"URL": "http://localhost:[PORT]"` entry (default PORT=3456, can be set to any valid, non-conflicting numeric port value)
 - an optional dataset folder, containing js files of any serverconfig.genomes.datasets[] entryvthat is not already included in proteinpaint/server/dataset 
 
 ```bash
