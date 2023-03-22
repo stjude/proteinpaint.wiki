@@ -8,8 +8,9 @@ TAG=latest # can change to a version number like 2.11.2
 IMAGE_NAME=ghcr.io/stjude/ppfull:$TAG # may use ppserver:$TAG for server-only image
 docker pull $IMAGE_NAME
 
-# download the run helper script
+# download the run helper scripts
 wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/run.sh
+wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/validateConfig.js
 chmod a+x run.sh
 
 ```
