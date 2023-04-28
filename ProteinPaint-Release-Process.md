@@ -1,0 +1,23 @@
+# Local developer tests
+1. In http://localhost:3000/testrun.html, click the 'All unit tests', then 'All integration tests'.
+2. Simulate the Docker build:
+```bash
+cd container
+./pack.sh
+./build.sh
+./run.sh
+```
+
+# Github CI tests
+Check that the master branch has passed all unit and integration tests in the Actions tab.
+
+# Create releases
+In the Github Actions tab:
+1. Run the `Create Release` action
+  NOTE: When creating a release for GDC, you should test the PP code integration with the GFF before publishing a new Docker image.
+  - edit the `@sjcrch/proteinpaint-client` entry in `packages/portal-proto/package.json` to loosely match the just released version
+  - from the GFF project dir, run `./packages/portal-proto/src/features/proteinpaint/dev.sh unlink`
+  - from the PP directory, run `local-ssl-proxy --config ssl-proxy.json --cert localhost.pem --key localhost-key.pem`
+  - verify that the PP-backed analysis tools works as expected
+2. Run the `Create Container Release` action
+3. Run the `Publish Docker Image` action. Test the image on a folder that contains a `serverconfig.json` and optional dataset/genomes folders.
