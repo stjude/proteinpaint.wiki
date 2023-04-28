@@ -1,5 +1,5 @@
 # Local developer tests
-1. In http://localhost:3000/testrun.html, click the 'All unit tests', then 'All integration tests'.
+1. Load `http://localhost:3000/testrun.html` in your browser and click the 'All unit tests', then 'All integration tests'. Check the browser console for test results.
 2. Simulate the Docker build:
 ```bash
 cd container
