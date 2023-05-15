@@ -2,7 +2,7 @@
 
 
 The [scatter plot](https://proteinpaint.stjude.org/?noheader=1&mass={%22dslabel%22:%22PNET%22,%22genome%22:%22hg19%22,%22plots%22:[{%22chartType%22:%22sampleScatter%22,%22name%22:%22Methylome%20TSNE%22,%22colorTW%22:{%22id%22:%22TSNE%20Category%22}}]}), as its name implies, displays a scatter plot where the coordinates are read either from a dataset text file,
-usually some tsne plot, or from the summary plot terms (see below). To control features of the plot, to the top left there is a burguer menu, where you can set the plot width and height or the sample size, for example. The color and shape attributes allow you to select a dictionary term to color or shape samples based on the term values. 
+usually some tsne plot, or are dynamically chosen from the summary plot (see below). To control features of the plot, to the top left there is a burguer menu, where you can set the plot width and height or the sample size, for example. The color and shape attributes allow you to select a dictionary term to color or shape samples based on the term values. 
 
 <img src="images/summary-scatter.png" width="500">
 
