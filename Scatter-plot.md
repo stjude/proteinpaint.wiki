@@ -11,7 +11,7 @@ Down to the left there are tools to zoom in/out the plot and move it. You can us
 
 <img src="images/table-samples.png" width="200">
 
-Once a group is created you can access menu options like 'Survival Analysis' or 'Summarize' to open new plots for the analysis of the samples selected. From these plots you can also edit the samples by clicking on the edit option from the dictionary variable. 
+A group can also be created using the search button, that allows you to filter samples by name, color or shape. Once a group is created you can access menu options like 'Survival Analysis' or 'Summarize' to open new plots for the analysis of the samples selected. From these plots you can also edit the samples by clicking on the edit option from the dictionary variable. 
 
 <img src="images/group-menu.png" width="400">
 
