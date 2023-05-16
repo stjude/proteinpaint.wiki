@@ -11,9 +11,12 @@ cd container
 # Github CI tests
 Check that the master branch has passed all unit and integration tests in the Actions tab.
 
+# Update release notes
+Add release notes to `release.txt`, commit, and push to github. These notes will be prepended to the CHANGELOG.md when the release action executes.
+
 # Create releases
 In the Github Actions tab:
-1. Run the `Create Release` action
+1. Run the `Create Release` action. Typically, `minor` or `patch` should be chosen as the Release Type.
   NOTE: When creating a release for GDC, you should test the PP code integration with the GFF before publishing a new Docker image.
   - edit the `@sjcrch/proteinpaint-client` entry in `packages/portal-proto/package.json` to loosely match the just released version
   - from the GFF project dir, run `./packages/portal-proto/src/features/proteinpaint/dev.sh unlink`
