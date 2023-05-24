@@ -7,6 +7,7 @@ cd container
 ./build.sh
 ./run.sh
 ```
+You should see `Server started`, `healthcheck ok`, `genomes ok`, and `data ok` logged in your console. You may also run `docker logs pp` to inspect the server logs as generated within the container.  
 
 # Github CI tests
 Check that the master branch has passed all unit and integration tests in the Actions tab.
