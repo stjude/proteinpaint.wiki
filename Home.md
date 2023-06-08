@@ -20,6 +20,7 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 - [Genome Paint](https://docs.google.com/document/d/1owXUQuqw5hBHFERm0Ria7anKtpyoPBaZY_MCiXXf5wE)
 - [All Tutorials](https://docs.google.com/document/d/1JWKq3ScW62GISFGuJvAajXchcRenZ3HAvpaxILeGaw0)
 - [The Lollipop Variant Viewer](https://docs.google.com/document/d/1_jRl-AyvcpAvRvoZUQiy1jAru2jVGlq4/edit#heading=h.ht9lcdjhobem)
+- [ProteinPaint BAM track tutorial](https://docs.google.com/document/d/1LeadJcW9LBbUidsXo_j2m-O3ytNRUrj0zoHBNh3aGx4/)
 
 ## Plots
 
