@@ -19,6 +19,7 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 
 - [Genome Paint](https://docs.google.com/document/d/1owXUQuqw5hBHFERm0Ria7anKtpyoPBaZY_MCiXXf5wE)
 - [All Tutorials](https://docs.google.com/document/d/1JWKq3ScW62GISFGuJvAajXchcRenZ3HAvpaxILeGaw0)
+- [THE LOLLIPOP VARIANT VIEWER](https://docs.google.com/document/d/1_jRl-AyvcpAvRvoZUQiy1jAru2jVGlq4/edit#heading=h.ht9lcdjhobem)
 
 ## Plots
 
