@@ -15,12 +15,6 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 
 [Protein Paint URL Parameters](https://docs.google.com/document/d/1e0JVdcf1yQDZst3j77Xeoj_hDN72B6XZ1bo_cAd2rss)
 
-## Tutorials
-
-- [Genome Paint](https://docs.google.com/document/d/1owXUQuqw5hBHFERm0Ria7anKtpyoPBaZY_MCiXXf5wE)
-- [All Tutorials](https://docs.google.com/document/d/1JWKq3ScW62GISFGuJvAajXchcRenZ3HAvpaxILeGaw0)
-- [The Lollipop Variant Viewer](https://docs.google.com/document/d/1_jRl-AyvcpAvRvoZUQiy1jAru2jVGlq4/edit#heading=h.ht9lcdjhobem)
-- [ProteinPaint BAM track tutorial](https://docs.google.com/document/d/1LeadJcW9LBbUidsXo_j2m-O3ytNRUrj0zoHBNh3aGx4/)
 
 ## Plots
 
@@ -30,12 +24,6 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 - [Survival Plot](Survival-plot)
 - [Violin Plot](Violin-plot)
 
-## Data
-- [Organizing data into a study](https://docs.google.com/document/d/121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE)
-- [Term Data](https://docs.google.com/document/d/1uESIx4U6Dg02k8mDcT6PBhcq_3OuabctF-01PEsgjS4)
-- [Single Cell dataset JSON](https://docs.google.com/document/d/1YVxw2aPru6bAlTzUfE9GAQAvzbiBiqJiBR1X-g5ZBLI)
-- [ProteinPaint JSON-BED track format](https://docs.google.com/document/d/1GP81rer7YEb0RpIej2XXfx-k7SCAL1Od9At_oczf06A)
-- [The Profile-Gene-Value track (PGV)](https://docs.google.com/document/d/1yrRpDUZWSRGuCa0snGwRuo721WRHgdYTX7GWIsZ_fSY)
 
 ## Posters
 
