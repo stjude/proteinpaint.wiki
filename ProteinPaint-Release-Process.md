@@ -26,6 +26,7 @@ Add release notes to `release.txt`, commit, and push to github. These notes will
 
 # Publish Container
 This release step is optional, run only when new backend code need to be deployed as container. In the Github Actions tab, 
-1. From the `sjpp` dir, run `./gdc/sync.sh` then `git push`. TODO: change to submodule in sjpp, to not require this step
-2. Run the `Create Container Release` action
-3. Run the `Publish Docker Image` action. Test the image on a folder that contains a `serverconfig.json` and optional dataset/genomes folders.
+1. Update the ARG version in `sjpp/gdc/Dockerfile` to the numeric tag of the latest ppserver image.
+2. From the `sjpp` dir, run `./gdc/sync.sh` then `git push`. TODO: change to submodule in sjpp, to not require this step
+3. Run the `Create Container Release` action
+4. Run the `Publish Docker Image` action. Test the image on a folder that contains a `serverconfig.json` and optional dataset/genomes folders.
