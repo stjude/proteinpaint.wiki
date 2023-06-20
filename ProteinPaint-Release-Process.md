@@ -22,6 +22,7 @@ Add release notes to `release.txt`, commit, and push to github. These notes will
   - from the GFF project dir, run `PROTEINPAINT_API=https://localhost:3456 ./packages/portal-proto/src/features/proteinpaint/dev.sh unlink`
   - from the PP directory, run `local-ssl-proxy --config ssl-proxy.json --cert localhost.pem --key localhost-key.pem`
   - verify that the PP-based analysis tools works as expected in https://localhost.gdc.cancer.gov:3010/v2/analysis_page?app=
+  - can also do `cd packages/portal-proto; npx jest src/features/proteinpaint/*.test.*; npx run lint`
 
 # Publish Container
 This release step is optional, run only when new backend code need to be deployed as container. In the Github Actions tab, 
