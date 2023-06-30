@@ -5,7 +5,7 @@
 cd container
 ./pack.sh
 ./build.sh
-./run.sh [ppfull:latest | ppserver:latest]
+./run.sh ppfull:latest # or ppserver:latest
 ```
 You should see `Server started`, `healthcheck ok`, `genomes ok`, and `data ok` logged in your console. You may also run `docker logs pp` to inspect the server logs as generated within the container.  
 
