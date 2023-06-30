@@ -1,5 +1,5 @@
 # Local Developer Tests
-1. Load `http://localhost:3000/testrun.html` in your browser and click the `All unit tests`, then `All integration tests`. Check the browser console for test results. NOTE: Switching browser tabs while may cause the browser to suspend unfinished tests, causing those tests to timeout and confusingly fail.
+1. Load `http://localhost:3000/testrun.html` in your browser and click the `All unit tests`, then `All integration tests`. Check the browser console for test results. NOTE: Switching browser tabs while tests are running, may cause the browser to suspend active tests, causing those tests to timeout and confusingly fail.
 2. Simulate the Docker build:
 ```bash
 cd container
