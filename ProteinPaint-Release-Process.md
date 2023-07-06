@@ -5,8 +5,42 @@
 cd container
 ./pack.sh
 ./build.sh
-./run.sh ppfull:latest # or ppserver:latest
+./run.sh ppfull:latest # or ppserver:latest, requires minimal serverconfig.json like
 ```
+example minimal serverconfig.json
+```json
+{
+   "tpmasterdir": "...",
+   "port": 3000,
+   "genomes": [
+      {
+         "name": "hg19",
+         "species": "human",
+         "file": "./genome/hg19.js",
+         "datasets": [
+            {
+               "name": "ClinVar",
+               "jsfile": "./dataset/clinvar.hg19.js"
+            }
+         ]
+      },
+      {
+         "name": "hg38",
+         "species": "human",
+         "file": "./genome/hg38.js",
+         "datasets": [
+            {
+               "name": "ClinVar",
+               "jsfile": "./dataset/clinvar.hg38.js"
+            }
+         ]
+      }
+   ],
+   "backend_only": false,
+   "URL": "http://localhost:3456"
+}
+```
+
 You should see `Server started`, `healthcheck ok`, `genomes ok`, and `data ok` logged in your console. You may also run `docker logs pp` to inspect the server logs as generated within the container.  
 
 # Github CI Tests
