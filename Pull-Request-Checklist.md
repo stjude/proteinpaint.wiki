@@ -9,6 +9,8 @@ tests pass. You can run tests using:
 - follow a [README](http://localhost:3000/readmes.html) for how to run tests
 - use [testrun.html](http://localhost:3000/testrun.html) page to view and run available client-side tests.
 
+Also, documentation, non-code, non-dependency changes may not require tests.
+
 # TODO's 
 
 Todo comments should be added for
