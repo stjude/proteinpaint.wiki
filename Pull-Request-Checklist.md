@@ -1,3 +1,5 @@
+Please check the checklist item below, if you have either performed it or have verified that it is not applicable.
+
 # Tests
 
 In general, unit and/or integration tests should be created for new features or bug fixes. The main exception to this is when there are
