@@ -18,7 +18,10 @@ Noteworthy changes are tracked in the change log and release notes to
 - help external feature/application testing
 - communicate important changes that application embedders and/or users may care about
 
-These notes can be added directly to release.txt, or added as "[conventional](https://www.conventionalcommits.org/en/v1.0.0/)" keyword patterns in commit messages. Examples: 
+These notes can be added
+- directly to release.txt and committed
+- to an internal tracking document
+- as "[conventional](https://www.conventionalcommits.org/en/v1.0.0/)" keyword patterns in commit messages. Examples: 
 ```text
 // one commit
 feat: exciting new feature; // must use semicolon for the parser to exclude subsequent lines
