@@ -1,4 +1,4 @@
-Please check the itemw below that has been performed or **verified** to be not applicable.
+Please check the items below that has been performed or **verified** to be not applicable.
 
 # Tests
 
