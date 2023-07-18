@@ -67,4 +67,4 @@ This release step is optional, run only when new backend code need to be deploye
 5. If the container starts correctly with 'ok' messages, then commit the changes.
 6. From the `sjpp` dir, run `./gdc/sync.sh`. TODO: change to submodule in sjpp, to not require this step
 7. Go to you local clone of the `ppgdc` repo, commit the synced changes, and `git push`.
-8. NOTE: A tag must be pushed to the ppgdc repo in order to trigger the release action using gitlab.
+8. NOTE: A tag must be pushed to the ppgdc repo in order to trigger deployment using gitlab.
