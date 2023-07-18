@@ -21,14 +21,14 @@ Noteworthy changes are tracked in the change log and release notes to
 These notes can be added directly to release.txt, or added as "[conventional](https://www.conventionalcommits.org/en/v1.0.0/)" keyword patterns in commit messages. Examples: 
 ```text
 // one commit
-feat: exciting new feature
+feat: exciting new feature; // must use semicolon for the parser to exclude subsequent lines
 - item 1
 - item 2
 
 // another commit
 fix: something that used to break; another blurb
 ```
-Only the message after the colon and first semicolon/new line character will be included in the release note. The output from the above examples will look like:
+Only the message after the colon and first semicolon will be included in the release note. The output from the above examples will look like:
 ```text
 Enhancements
 - exciting new feature
