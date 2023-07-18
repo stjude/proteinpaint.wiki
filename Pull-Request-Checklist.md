@@ -1,4 +1,4 @@
-Please check the checklist item below, if you have either performed it or have verified that it is not applicable.
+Please check the checklist item below, if you have either performed it or have **verified** that it is not applicable.
 
 # Tests
 
