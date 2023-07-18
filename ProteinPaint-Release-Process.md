@@ -63,8 +63,9 @@ This release step is optional, run only when new backend code need to be deploye
 1. Run the `Create Container Release` action
 2. Run the `Publish Docker Image` action. Test the image on a folder that contains a `serverconfig.json` and optional dataset/genomes folders.
 3. Update the ARG version in `sjpp/gdc/Dockerfile` to the numeric tag of the latest ppserver image.
-4. From the sjpp/gdc dir, follow the README to create and run a self-contained build. 
-5. If the container starts correctly with 'ok' messages, then commit the changes.
-6. From the `sjpp` dir, run `./gdc/sync.sh`. TODO: change to submodule in sjpp, to not require this step
-7. Go to you local clone of the `ppgdc` repo, commit the synced changes, and `git push`.
-8. NOTE: A tag must be pushed to the ppgdc repo in order to trigger deployment using gitlab.
+4. From the sjpp/gdc dir, follow the README to create a self-contained build. 
+5. Test the build with `./run.sh path/to/tpdir ppgdc:latest`.
+6. If the container starts correctly with 'ok' messages, then commit the changes.
+7. From the `sjpp` dir, run `./gdc/sync.sh`. TODO: change to submodule in sjpp, to not require this step
+8. Go to you local clone of the `ppgdc` repo, commit the synced changes, and `git push`.
+9. NOTE: A tag must be pushed to the ppgdc repo in order to trigger deployment using gitlab.
