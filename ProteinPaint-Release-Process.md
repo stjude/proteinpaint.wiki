@@ -55,6 +55,7 @@ Add release notes to `release.txt`, commit, and push to github. These notes will
   - in the GFF repo edit the `@sjcrch/proteinpaint-client` entry in `[packages/portal-proto/package.json](https://github.com/NCI-GDC/gdc-frontend-framework/tree/develop/packages/portal-proto/package.json)` to loosely match the just released version
   - from the GFF project dir, run `PROTEINPAINT_API=https://localhost:3456 ./packages/portal-proto/src/features/proteinpaint/dev.sh unlink`
   - from the root directory of [the protein paint repo](https://github.com/stjude/proteinpaint) using the mkcert tool add the certificate using the command: `mkcert localhost.gdc.cancer.gov`
+  - add the ssl-proxy.json file to the proteinpaint root dir. 
 ```json
 {
   "GFF v2 proxy": {
