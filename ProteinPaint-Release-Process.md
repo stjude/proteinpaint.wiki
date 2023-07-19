@@ -52,9 +52,30 @@ Add release notes to `release.txt`, commit, and push to github. These notes will
 # Publish Packages
 1. In the Github Actions tab, run the `Create Release` action. Typically, `minor` or `patch` should be chosen as the Release Type.
 2. Optional: When creating a release for GDC, you should test the PP code integration with the GFF before publishing a new Docker image.
-  - edit the `@sjcrch/proteinpaint-client` entry in `packages/portal-proto/package.json` to loosely match the just released version
+  - in the GFF repo edit the `@sjcrch/proteinpaint-client` entry in `[packages/portal-proto/package.json](https://github.com/NCI-GDC/gdc-frontend-framework/tree/develop/packages/portal-proto/package.json)` to loosely match the just released version
   - from the GFF project dir, run `PROTEINPAINT_API=https://localhost:3456 ./packages/portal-proto/src/features/proteinpaint/dev.sh unlink`
-  - from the PP directory, run `local-ssl-proxy --config ssl-proxy.json --cert localhost.pem --key localhost-key.pem`
+  - from the root directory of [the protein paint repo](https://github.com/stjude/proteinpaint) using the mkcert tool add the certificate using the command: `mkcert localhost.gdc.cancer.gov`
+  - Add the ssl-proxy.json file:
+`{`
+  `"GFF v2 proxy": {`
+    `"source": 3010,`
+    `"target": 3001,`
+    `"hostname": "localhost.gdc.cancer.gov",`
+    `"key": "localhost.gdc.cancer.gov-key.pem",`
+    `"cert": "localhost.gdc.cancer.gov.pem"`
+  `},`
+  `"MyTool proxy": {`
+    `"source": 3011,`
+    `"target": 3000,`
+    `"hostname": "localhost.gdc.cancer.gov",`
+    `"key": "localhost.gdc.cancer.gov-key.pem",`
+    `"cert": "localhost.gdc.cancer.gov.pem"`
+  `}`
+`}`
+***
+
+  - from the root directory of [the protein paint repo](https://github.com/stjude/proteinpaint) run `local-ssl-proxy --config ssl-proxy.json`
+  - Run the browser without cors
   - verify that the PP-based analysis tools works as expected in https://localhost.gdc.cancer.gov:3010/v2/analysis_page?app=
   - can also do `cd packages/portal-proto; npx jest src/features/proteinpaint/*.test.*; cd ../..; npx run lint`
 
