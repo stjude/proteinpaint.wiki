@@ -56,22 +56,22 @@ Add release notes to `release.txt`, commit, and push to github. These notes will
   - from the GFF project dir, run `PROTEINPAINT_API=https://localhost:3456 ./packages/portal-proto/src/features/proteinpaint/dev.sh unlink`
   - from the root directory of [the protein paint repo](https://github.com/stjude/proteinpaint) using the mkcert tool add the certificate using the command: `mkcert localhost.gdc.cancer.gov`
 ```json
-{`
-  `"GFF v2 proxy": {`
-    `"source": 3010,`
-    `"target": 3001,`
-    `"hostname": "localhost.gdc.cancer.gov",`
-    `"key": "localhost.gdc.cancer.gov-key.pem",`
-    `"cert": "localhost.gdc.cancer.gov.pem"`
-  `},`
-  `"MyTool proxy": {`
-    `"source": 3011,`
-    `"target": 3000,`
-    `"hostname": "localhost.gdc.cancer.gov",`
-    `"key": "localhost.gdc.cancer.gov-key.pem",`
-    `"cert": "localhost.gdc.cancer.gov.pem"`
-  `}`
-`}
+{
+  "GFF v2 proxy": {
+    "source": 3010,
+    "target": 3001,
+    "hostname": "localhost.gdc.cancer.gov",
+    "key": "localhost.gdc.cancer.gov-key.pem",
+    "cert": "localhost.gdc.cancer.gov.pem"
+  },
+  "MyTool proxy": {
+    "source": 3011,
+    "target": 3000,
+    "hostname": "localhost.gdc.cancer.gov",
+    "key": "localhost.gdc.cancer.gov-key.pem",
+    "cert": "localhost.gdc.cancer.gov.pem"
+  }
+}
 ```
 
   - from the root directory of [the protein paint repo](https://github.com/stjude/proteinpaint) run `local-ssl-proxy --config ssl-proxy.json`
