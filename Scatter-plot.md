@@ -32,7 +32,7 @@ When using numeric terms to color the samples, continuous mode can be set on the
 
 <img src="images/continuous-numeric.png" width="700">
 
-Sample dots can be scaled using a numeric term, either in ascending or desdending mode. The minimum and maximun size of the dots can be set, either from the legend or from the burguer menu. 
+Sample dots can also be scaled using a numeric term, either in ascending or desdending mode. The minimum and maximun size of the dots can be set, either from the legend or from the burguer menu. 
 
 <img src="images/scatter-scale-dots.png" width="700">
 
