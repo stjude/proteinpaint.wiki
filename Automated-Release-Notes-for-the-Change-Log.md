@@ -38,4 +38,4 @@ When a PR is approved and merged, the `Merge Change Log` workflow will detect if
 
 In the `Create Release` workflow, the new version number will replace the `Unreleased` section title. Before triggering that workflow, the `Unreleased` section of the CHANGELOG.md should be reviewed and edited for clarity and to fix typographical or grammatical errors. This automation is coded in:
 - `build/ci-version-update.sh`, as called by the next code below
-- `github/workflows/create-release.yml`
+- `github/workflows/CI-create-release.yml`
