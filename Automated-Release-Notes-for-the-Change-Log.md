@@ -30,6 +30,6 @@ When a PR is approved and merged, the `Merge Change Log` workflow will detect if
 
 ## During release: change the Unreleased title to the new version number
 
-In the `Create Release` workflow, the new version number will replace the `Unreleased` section title. This automation is coded in:
+In the `Create Release` workflow, the new version number will replace the `Unreleased` section title. Before triggering that workflow, the `Unreleased` section of the CHANGELOG.md should be reviewed and edited for clarity and to fix typographical or grammatical errors. This automation is coded in:
 - `github/workflows/create-release.yml`
 - `build/ci-version-update.sh`
