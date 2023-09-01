@@ -1,0 +1,33 @@
+# Introduction
+
+Periodically, we create releases of updated workspaces, by publishing new package versions in the `npmjs.org` registry. Release notes and/or change logs help inform customers of various feature enhancements and bug fixes. Perhaps more importantly, these release notes can also inform release testing plans.
+
+The automation explained here do the following:
+- encourages the tracking and generation of release notes at the time that features or fixes are coded
+- helps minimize merge conflicts as related to editing the same release.txt or CHANGELOG.md file in multiple active branches
+- prevents having to manually scan the commit history for relevant release notes
+- maintains a consistent document structure for tracking change logs
+
+# Automation Stages
+
+The automation is coded in multiple places of the development workflow. 
+
+## Pre-commit: update release.txt
+
+Keywords, such as `feat: ` and `fix: `, may be used at the beginning of commit message line(s). This will put all detected commit lines under the corresponding section in the release.txt. This automation is coded in
+- `utils/hooks/commit-msg.sh`
+- `build/setReleaseText.js`.
+
+TODO: Create a release.txt for each workspace in our monorepo. When multiple workspaces are affected by a change, the same release note will be copied to the release.txt of all affected workspace. 
+
+## Post-PR merge: update CHANGELOG.md, empty release.txt
+
+When a PR is approved and merged, the `Merge Change Log` workflow will detect if there are release.txt entries. If there are, those entries will be added to the `Unreleased` section of CHANGELOG.md. This automation is coded in:
+- `github/workflows/CI-merge-change-log.yml` 
+- `build/changeLogGenerator.js`.
+
+## During release: change the Unreleased title to the new version number
+
+In the `Create Release` workflow, the new version number will replace the `Unreleased` section title. This automation is coded in:
+- `github/workflows/create-release.yml`
+- `build/ci-version-update.sh`.
