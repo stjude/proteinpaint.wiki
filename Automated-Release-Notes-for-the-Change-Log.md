@@ -1,8 +1,10 @@
 # Introduction
 
-Periodically, we create releases of updated workspaces, by publishing new package versions in https://www.npmjs.com/org/sjcrh. Release notes and/or change logs help inform customers of various feature enhancements and bug fixes. These release notes can also inform release test plans.
+Periodically, we create releases of updated workspaces, by publishing new package versions in https://www.npmjs.com/org/sjcrh. These packages are used in portals and containers.  
 
-The automation explained here do the following:
+Release notes and/or change logs help inform customers of various feature enhancements and bug fixes. These release notes can also inform release test plans.
+
+The automation:
 - encourages the tracking and generation of release notes at the time that features or fixes are coded
 - helps minimize merge conflicts as related to editing the same release.txt or CHANGELOG.md file in multiple active branches
 - prevents having to manually scan the commit history for relevant release notes
