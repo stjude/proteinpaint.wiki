@@ -17,7 +17,7 @@ The automation is coded in multiple places of the development workflow.
 ## Pre-commit: update release.txt
 
 New notes can be entered manually into `release.txt`. However, there is also automation to support commit keywords, such as `feat: ` and `fix: ` (note the space after the colon). These keywords may be used at the beginning of commit message line(s). This will put all detected commit lines under the corresponding section in the release.txt. This automation is coded in
-- `utils/hooks/commit-msg.sh`: must call `npm run sethooks` if you don't see `~/dev/sjpp/.git/modules/proteinpaint/hooks/commit-msg`
+- `utils/hooks/commit-msg.sh`: must call `npm run sethooks` if you don't see `~proteinpaint/.git/hooks/commit-msg` or ` `[supermodule]/.git/modules/proteinpaint/hooks/commit-msg`
 - `build/setReleaseText.js`
 
 TODO: Create a release.txt for each workspace in our monorepo. When multiple workspaces are affected by a change, the same release note will be copied to the release.txt of all affected workspace. 
