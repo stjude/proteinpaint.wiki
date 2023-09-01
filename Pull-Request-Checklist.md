@@ -22,6 +22,8 @@ Noteworthy changes are tracked in the change log and release notes to
 - help external feature/application testing
 - communicate important changes that application embedders and/or users may care about
 
+See the [related automation wiki](https://github.com/stjude/proteinpaint/wiki/Automated-Release-Notes-for-the-Change-Log).
+
 These notes can be added
 - directly to release.txt and committed
 - to an internal tracking document
