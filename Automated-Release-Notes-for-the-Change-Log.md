@@ -6,7 +6,7 @@ Release notes and/or change logs help inform customers of various feature enhanc
 
 The automation:
 - encourages the tracking and generation of release notes at the time that features or fixes are coded
-- helps minimize merge conflicts as related to editing the same release.txt or CHANGELOG.md file in multiple active branches
+- helps _**minimize merge conflicts**_ as related to editing the same release.txt or CHANGELOG.md file in multiple active branches
 - prevents having to manually scan the commit history for relevant release notes
 - maintains a consistent document structure for tracking change logs
 
