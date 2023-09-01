@@ -18,7 +18,7 @@ The automation is coded in multiple places of the development workflow.
 
 **Update release.txt**
 
-New notes can be entered manually into `release.txt`. However, there is also automation to support commit keywords, such as `feat: ` and `fix: ` (note the space after the colon). These keywords may be used at the beginning of commit message line(s). This will put all detected commit lines under the corresponding section in the release.txt. This automation is coded in
+New notes can be entered manually into `release.txt`. However, there is also automation to support commit keywords, such as `feat: ` and `fix: ` (note the space after the colon). These keywords may be used at the beginning of commit message line(s). This will put all detected commit lines under the corresponding section in `release.txt`. This automation is coded in
 - `build/setReleaseText.js`, as called by the next code below
 - `utils/hooks/commit-msg.sh`: must call `npm run sethooks` if you don't see `.git/hooks/commit-msg` or `../.git/modules/hooks/commit-msg` if proteinpaint is a submodule
 
