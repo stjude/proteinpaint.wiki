@@ -1,7 +1,7 @@
 ![Scatter plot example](images/scatter.png)
 
 
-The [scatter plot](https://proteinpaint.stjude.org/?noheader=1&mass={%22dslabel%22:%22PNET%22,%22genome%22:%22hg19%22,%22plots%22:[{%22chartType%22:%22sampleScatter%22,%22name%22:%22Methylome%20TSNE%22,%22colorTW%22:{%22id%22:%22TSNE%20Category%22}}]}) displays a scatter plot where the coordinates are read either from a dataset text file or from the db based on numeric variables previously selected To control what the plot renders. To the top left there is a burguer menu to show/hide the plot settings. The color and shape attributes allow you to select a sample measure to color or shape a sample based on its values. Different regression methods are also available to see how the variables are related
+The [scatter plot](https://proteinpaint.stjude.org/?noheader=1&mass={%22dslabel%22:%22PNET%22,%22genome%22:%22hg19%22,%22plots%22:[{%22chartType%22:%22sampleScatter%22,%22name%22:%22Methylome%20TSNE%22,%22colorTW%22:{%22id%22:%22TSNE%20Category%22}}]}) displays a scatter plot where the coordinates are read either from a dataset text file or from the db based on numeric variables previously selected. To control what the plot renders to the top left there is a burguer menu that shows/hides the plot settings. The color and shape attributes allow you to select a sample measure to color or shape a sample based on its values. Different regression methods are also available to see how the variables are related.
 
 <img src="images/summary-scatter.png" width="500">
 
