@@ -16,9 +16,9 @@ The automation is coded in multiple places of the development workflow.
 
 ## Pre-commit
 
-You can use one of the following methods to 
+You can use one of the following methods to create entries in release.txt.
 
-### Update release.txt directly ###
+### Edit release.txt directly ###
 
 New notes can be entered manually into `release.txt` in a strict format, using supported section heading such as `Features`, `Fixes`, `DevOps`, and others.
 ```txt
