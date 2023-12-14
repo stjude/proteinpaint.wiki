@@ -39,7 +39,7 @@ fix: something that used to break; another blurb
 ```
 Only the message after the colon and first semicolon will be included in the release note. The output from the above examples will look like:
 ```text
-Enhancements
+Features
 - exciting new feature
 
 Fixes
