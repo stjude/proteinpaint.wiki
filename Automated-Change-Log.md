@@ -16,7 +16,9 @@ The automation is coded in multiple places of the development workflow.
 
 ## Pre-commit
 
-**Update release.txt**
+You can use one of the following methods to 
+
+### Update release.tx directlyt ###
 
 New notes can be entered manually into `release.txt` in a strict format, using supported section heading such as `Features`, `Fixes`, `DevOps`, and others.
 ```txt
@@ -27,7 +29,9 @@ Fixes
 - a bug fix for some issue
 ```
 
-TODO: Instead of the strict format above, expect the simple unsectioned line entries with the short keywords described in the automation below, like `feat: `, `fix: `, etc.
+TODO: Instead of the strict format above, expect the simple unsectioned line entries with the short keywords described in the commit method below, like `feat: `, `fix: `, etc.
+
+### Use commit keywords ###
 
 However, there is also automation to support commit keywords, such as `feat: ` and `fix: ` (note the space after the colon). These keywords may be used at the beginning of commit message line(s). This will put all detected commit lines under the corresponding section in `release.txt`. This automation is coded in
 - `build/setReleaseText.js`, as called by the next code below
