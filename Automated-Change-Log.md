@@ -18,7 +18,7 @@ The automation is coded in multiple places of the development workflow.
 
 You can use one of the following methods to 
 
-### Update release.tx directly ###
+### Update release.txt directly ###
 
 New notes can be entered manually into `release.txt` in a strict format, using supported section heading such as `Features`, `Fixes`, `DevOps`, and others.
 ```txt
