@@ -13,7 +13,7 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 
 ## ProteinPaint URL parameters
 
-- Protein view
+- [Protein view](Protein-view)
 - Genome Browser
 - Non-genome browser features
 
