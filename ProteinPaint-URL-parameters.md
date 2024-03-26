@@ -5,7 +5,7 @@ Many ProteinPaint features can be triggered or customized via URL parameters, re
 URL parameters consist of “key=value” pairs. The keys are listed below, and are case-insensitive.  File paths begin from but not include the TP directory on the ProteinPaint server.
 
 
-- [Protein view]
+- [Protein view](https://github.com/stjude/proteinpaint/wiki/Protein-view)
 - [Genome browser]
 - [Non-genome browser features]
 
