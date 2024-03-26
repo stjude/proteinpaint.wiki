@@ -2,5 +2,10 @@ Many ProteinPaint features can be triggered or customized via URL parameters, re
 
 [https://proteinpaint.stjude.org/?genome=hg38&gene=KRAS&dataset=GDC ](https://proteinpaint.stjude.org/?genome=hg38&gene=KRAS&dataset=GDC )
 
+URL parameters consist of “key=value” pairs. The keys are listed below, and are case-insensitive.  File paths begin from but not include the TP directory on the ProteinPaint server.
 
-URL parameters consist of “key=value” pairs. The keys are listed below, and are case-insensitive. File 
+
+- [Protein view]
+- [Genome browser]
+- [Non-genome browser features]
+
