@@ -12,9 +12,9 @@ https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=clinvar
    * Value is case-insensitive
    * Example to load the “Pediatric” dataset:
       * https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=pediatric 
-When using datasets, highlight certain mutations matching with given name
-Effect: any groups of mutation showing a match with the given name will be shown as expanded. All the rest of groups are folded. 
-This feature is only intended for point mutation AA change name. The provided name must exactly match with the content in the DB or VCF file
-Example:
-https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=pediatric&hlaachange=G574R,F1174L 
-All types of custom track parameters can be used as well, as defined in the “block” section below.
+   * When using datasets, highlight certain mutations matching with given name
+      *Effect: any groups of mutation showing a match with the given name will be shown as expanded. All the rest of groups are folded. 
+      *This feature is only intended for point mutation AA change name. The provided name must exactly match with the content in the DB or VCF file
+      *Example:
+        * https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=pediatric&hlaachange=G574R,F1174L 
+   *All types of custom track parameters can be used as well, as defined in the “block” section below.
