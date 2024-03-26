@@ -11,6 +11,12 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 - [Option B: Use NPM](https://github.com/stjude/proteinpaint/wiki/Installation-Option-B:-Use-NPM)
 - [Option C: Build from Source](https://github.com/stjude/proteinpaint/wiki/Installation-Option-C:-Build-from-Source)
 
+## ProteinPaint URL parameters
+
+- Protein view
+- Genome Browser
+- Non-genome browser features
+
 
 ## Plots
 
