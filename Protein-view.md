@@ -4,9 +4,9 @@
 Generates view for a gene. Example:
 https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=clinvar 
 
-Display a gene by given name. Value can be gene symbol or isoform accession, value is case-insensitive
-Requires “genome”
-Optionally, specify built-in datasets using parameter “dataset”:
+* Display a gene by given name. Value can be gene symbol or isoform accession, value is case-insensitive
+* Requires “genome”
+* Optionally, specify built-in datasets using parameter “dataset”:
 If more than 1, join by comma
 Dataset must be hosted on the PP server
 Value is case-insensitive
