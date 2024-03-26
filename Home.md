@@ -10,16 +10,8 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 - [Option A: Pull a Prebuilt Image (Recommended)](https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended))
 - [Option B: Use NPM](https://github.com/stjude/proteinpaint/wiki/Installation-Option-B:-Use-NPM)
 - [Option C: Build from Source](https://github.com/stjude/proteinpaint/wiki/Installation-Option-C:-Build-from-Source)
+- ProteinPaint URL parameters
 
-## ProteinPaint URL parameters
-
-Many ProteinPaint features can be triggered or customized via URL parameters, resulting in a view that can be bookmarked or shared. URL parameters consist of “key=value” pairs. The keys are listed below, and are case-insensitive. File paths begin from but not include the TP directory on the ProteinPaint server.
-
-
-
-- [Protein view](Protein-view)
-- Genome Browser
-- Non-genome browser features
 
 
 ## Plots
