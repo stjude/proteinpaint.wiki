@@ -6,6 +6,6 @@ URL parameters consist of “key=value” pairs. The keys are listed below, and 
 
 
 - [Protein view](https://github.com/stjude/proteinpaint/wiki/Protein-view)
-- [Genome browser]
+- [Genome browser](https://github.com/stjude/proteinpaint/wiki/Genome-browser)
 - [Non-genome browser features]
 
