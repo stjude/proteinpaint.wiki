@@ -13,6 +13,10 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 
 ## ProteinPaint URL parameters
 
+Many ProteinPaint features can be triggered or customized via URL parameters, resulting in a view that can be bookmarked or shared. URL parameters consist of “key=value” pairs. The keys are listed below, and are case-insensitive. File paths begin from but not include the TP directory on the ProteinPaint server.
+
+
+
 - [Protein view](Protein-view)
 - Genome Browser
 - Non-genome browser features
