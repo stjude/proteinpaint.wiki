@@ -17,4 +17,4 @@ https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=clinvar
       *This feature is only intended for point mutation AA change name. The provided name must exactly match with the content in the DB or VCF file
       *Example:
         * https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=pediatric&hlaachange=G574R,F1174L 
-   *All types of custom track parameters can be used as well, as defined in the “block” section below.
+   * All types of custom track parameters can be used as well, as defined in the “block” section below.
