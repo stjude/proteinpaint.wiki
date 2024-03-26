@@ -1,5 +1,5 @@
 ## Protein view
-### gene=<name>
+### `gene=<name>`
 
 Generates view for a gene. Example:
 https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=clinvar 
