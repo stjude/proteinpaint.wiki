@@ -10,6 +10,7 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 - [Option A: Pull a Prebuilt Image (Recommended)](https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended))
 - [Option B: Use NPM](https://github.com/stjude/proteinpaint/wiki/Installation-Option-B:-Use-NPM)
 - [Option C: Build from Source](https://github.com/stjude/proteinpaint/wiki/Installation-Option-C:-Build-from-Source)
+
 [ProteinPaint URL parameters](https://github.com/stjude/proteinpaint/wiki/ProteinPaint%20URL%20parameters): How to launch ProteinPaint apps and tracks from a URL
 
 
