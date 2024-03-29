@@ -101,6 +101,8 @@ Each row is one junction.
 
 The file must be sorted by coordinates, bgzipped, and tabix-index.
 
+### JSON BED
+
 `bedjfile=name,<path>`
 
 `bedjurl=name,<URL>`
@@ -112,6 +114,8 @@ Provide one or more JSON-BED tracks, see [JSON-BED file format](https://drive.go
 Provide the ensembl IDs to filter JSON-BED tracks and/or NCBI IDs to filter RefGene tracks, separated by a space.
 URL format:
   * bedjfilterbyname=[id1] [id2]...[idn] OR bedjfilterbyname=[id1]%20[id2]%20...[idn] 
+
+### BAM
 
 `bamfile=name,<path>`
 
@@ -133,6 +137,8 @@ URL format:
 ?aicheckfile=[name1],[path/to/file1.gz],[name2],[path/to/file2.gz],...
 
 
+### Hi-C
+
 `hictkfile=name,enzyme,<path>`
 
 `hictkurl=name,enzyme,<URL>`
@@ -147,6 +153,11 @@ Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined no
 `arcfile=name,<path/to/file.gz>`
 
 [bed file format](https://docs.google.com/document/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit#heading=h.8zct8j3cscak)
+
+### Linkage Disequilibrium
+
+
+
 
 ## GenomePaint track
 
