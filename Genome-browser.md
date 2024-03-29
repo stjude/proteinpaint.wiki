@@ -125,13 +125,8 @@ Provide one or more BAM tracks. Each in the form of “name,path-or-url”, all 
 URL format:
   * ?bamfile=[name1],[path/to/file1.bam],[name2],[path/to/file2.bam],....
 
-### BAMpile
 
-`bampilefile=name,<path>`
-
-[bampile file format](https://drive.google.com/open?id=1ZS0v_t1WvZ4NX8LRhWRM9twl-M3IZt7b4tRCPKyYW1M)
-?bampilefile=[name1],[path/to/file1.gz],[name2],[path/to/file2.gz],...
-
+### Allelic imbalance
 
 `aicheckfile=name,<path>`
 
@@ -151,8 +146,6 @@ URL format:
 
 Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined normalization strings e.g. VC, one string for each track.
 
-### Arctrack
-
 `arcfile=name,<path/to/file.gz>`
 
 [bed file format](https://docs.google.com/document/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit#heading=h.8zct8j3cscak)
@@ -161,7 +154,6 @@ Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined no
 
 `ldfile=name,<path>`
 
-`ldfile=name,<url>`
 
 Example: [https://proteinpaint.stjude.org/?block=on&genome=hg38&ldfile=European%20ancestry%20demo,proteinpaint_demo/hg38/LD/Euro_demo_slice.gz](https://proteinpaint.stjude.org/?block=on&genome=hg38&ldfile=European%20ancestry%20demo,proteinpaint_demo/hg38/LD/Euro_demo_slice.gz)
 
