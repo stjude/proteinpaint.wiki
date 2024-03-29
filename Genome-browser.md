@@ -8,7 +8,7 @@ Launches a genome browser. Example:
 
 Required. Provides reference genome name.
 
-### Genomic regions
+## Genomic regions
 Optional. Specify genomic regions.
 
 `position=chr:start-stop`
