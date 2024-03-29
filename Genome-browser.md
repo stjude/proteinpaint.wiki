@@ -30,7 +30,7 @@ Optional. Provide one or more regions to highlight. Each region is in the format
 There is a bug that it will highlight regions that are outside of view range.
 
 
-### Individual track types
+## Individual track types
 Optional. There is no parameter called “tracks”, but many different parameters to provide different types of tracks.
 
 
@@ -148,7 +148,7 @@ Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined no
 
 [bed file format](https://docs.google.com/document/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit#heading=h.8zct8j3cscak)
 
-### GenomePaint track
+## GenomePaint track
 
 `svcnvfpkmurl=name,<url>`
 
@@ -188,7 +188,7 @@ Example: https://proteinpaint.stjude.org/?genome=hg38&gene=ENST00000407796&mds3=
 Optionally, the `“token=”` parameter can be used to supply a GDC token to access controlled data. Without it, it will only access open-access data.
 
 
-### Track collections
+## Track collections
 
 `tkjsonfile=<path/to/file.json>`
 
