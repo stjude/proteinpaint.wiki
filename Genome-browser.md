@@ -128,6 +128,7 @@ URL format:
 
 
 `aicheckfile=name,<path>`
+
 [aicheck file format](https://drive.google.com/open?id=1dZIOoLLbQE-kmZ31Ia_5cud30d9UeRodP4hRCSw3HII)
 ?aicheckfile=[name1],[path/to/file1.gz],[name2],[path/to/file2.gz],...
 
@@ -139,10 +140,12 @@ URL format:
 [Hi-C tracks to show as pyramid heatmap](https://docs.google.com/document/u/0/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit)
 
 `hictknorm=STR`
+
 Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined normalization strings e.g. VC, one string for each track.
 
 
 `arcfile=name,<path/to/file.gz>`
+
 [bed file format](https://docs.google.com/document/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit#heading=h.8zct8j3cscak)
 
 ### GenomePaint track
