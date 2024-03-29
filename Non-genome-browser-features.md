@@ -1,5 +1,5 @@
-### Non-genome browser features
-#### MASS dataset
+## Non-genome browser features
+## MASS dataset
 
 `mass=<stringified JSON>`
 
@@ -21,7 +21,7 @@ On PP server, the corresponding file is <TP>/path/to/mystudy.json
 
 View this tutorial on [how to organize data into a study](https://drive.google.com/open?id=121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE).
 
-#### Sample scatterplot
+## Sample scatterplot
 (To be cleaned up)
 
 `scatterplot=1`
@@ -45,7 +45,7 @@ Provide the path to the text file. Requires the genome URL parameter.
 URL format: 
 	?genome=[genomeName]&mavbfile=path/to/file.txt
 
-#### Other apps
+## Other apps
 
 `gdcbamslice=1`
 
@@ -57,7 +57,7 @@ https://proteinpaint.stjude.org/?gdcbamslice=1&gdc_id=20d7550a-2cea-4544-a038-82
 
 https://proteinpaint.stjude.org/?gdcbamslice=1&gdc_id=83da8958-a18d-4843-a451-edbdee4e8c30&gdc_var=chr14.104780213.C.T 
 
-#### Internal Use
+## Internal Use
 
 `appcard=<jsonfilename>`
 
