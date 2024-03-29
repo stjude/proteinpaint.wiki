@@ -125,6 +125,8 @@ Provide one or more BAM tracks. Each in the form of “name,path-or-url”, all 
 URL format:
   * ?bamfile=[name1],[path/to/file1.bam],[name2],[path/to/file2.bam],....
 
+### BAMpile
+
 `bampilefile=name,<path>`
 
 [bampile file format](https://drive.google.com/open?id=1ZS0v_t1WvZ4NX8LRhWRM9twl-M3IZt7b4tRCPKyYW1M)
@@ -149,6 +151,7 @@ URL format:
 
 Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined normalization strings e.g. VC, one string for each track.
 
+### Arctrack
 
 `arcfile=name,<path/to/file.gz>`
 
