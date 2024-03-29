@@ -33,7 +33,7 @@ There is a bug that it will highlight regions that are outside of view range.
 ## Individual track types
 Optional. There is no parameter called “tracks”, but many different parameters to provide different types of tracks.
 
-
+### BigWig
 `bigwigfile=name,path/to/file.bw`
 
 `bigwigurl=name,<URL>`
@@ -46,7 +46,7 @@ To provide “bigWig” tracks. [Learn how to generate a bigWig file](https://ge
     * ?bigwigurl=[name1],[url1],[name2],[url2]
   * Note that this method won’t allow setting Y scale or other configurations
 
-
+### VCF
 `vcffile=name,path/to/file.vcf.gz`
 
 `vcfurl=name,<URL>`
@@ -61,7 +61,7 @@ URL format:
 
 Example: 
 
-
+### Splice Junction
 `junctionfile=name,<path>`
 
 `junctionurl=name,<URL>`
