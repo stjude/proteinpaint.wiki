@@ -156,8 +156,11 @@ Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined no
 
 ### Linkage Disequilibrium
 
+`ldfile=name,<path>`
 
+`ldfile=name,<url>`
 
+Example: : [: http://localhost:3000/?block=on&genome=hg38&ldfile=European%20ancestry%20demo,proteinpaint_demo/hg38/LD/Euro_demo_slice.gz](: http://localhost:3000/?block=on&genome=hg38&ldfile=European%20ancestry%20demo,proteinpaint_demo/hg38/LD/Euro_demo_slice.gz)
 
 ## GenomePaint track
 
