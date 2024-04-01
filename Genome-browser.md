@@ -1,5 +1,3 @@
-<!-- toc -->
-
 ## Genome browser
 `block=1`
 
