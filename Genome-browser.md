@@ -146,6 +146,8 @@ URL format:
 
 Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined normalization strings e.g. VC, one string for each track.
 
+### Arc
+
 `arcfile=name,<path/to/file.gz>`
 
 [bed file format](https://docs.google.com/document/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit#heading=h.8zct8j3cscak)
