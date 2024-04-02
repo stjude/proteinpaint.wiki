@@ -20,6 +20,8 @@ https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=clinvar
    * All types of custom track parameters can be used as well, as defined in the “block” section below.
 
 
+
+
 ## Genome browser
 `block=1`
 
@@ -311,34 +313,9 @@ To create a two level structure, add the “level1” and “level2” attribute
 
 
 
-[Skip to content](https://github.com/stjude/proteinpaint/wiki/Non-genome-browser-features/_edit#start-of-content)
-https://github.com/stjude
-/
-[proteinpaint](https://github.com/stjude/proteinpaint)
 
-Type / to search
+ 
 
-[Code](https://github.com/stjude/proteinpaint)
-Issues
-42
-Pull requests
-3
-[Actions](https://github.com/stjude/proteinpaint/actions)
-Projects
-1
-[Wiki](https://github.com/stjude/proteinpaint/wiki)
-Security
-8
-[Insights](https://github.com/stjude/proteinpaint/pulse)
-Editing Non genome browser features
- 
- 
-Non genome browser features
-Write
-Preview
-    
-Edit mode: 
-Markdown
 ## Non-genome browser features
 ## MASS dataset
 
@@ -413,18 +390,3 @@ Examples:
  * Splice Junction: https://proteinpaint.stjude.org/?appcard=junction
  * FusionEditor: https://proteinpaint.stjude.org/?appcard=fusioneditor
  * Heatmap: https://proteinpaint.stjude.org/?appcard=study
-No file chosen
-Attach files by dragging & dropping, selecting or pasting them.
-Edit message
-Write a small message here explaining this change. (Optional)
-Footer
-© 2024 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
-[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
-[Security](https://github.com/security)
-[Status](https://www.githubstatus.com/)
-[Docs](https://docs.github.com/)
-[Contact](https://support.github.com/?tags=dotcom-footer)
-Manage cookies
-Do not share my personal information
