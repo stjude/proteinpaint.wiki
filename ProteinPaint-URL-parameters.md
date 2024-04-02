@@ -343,7 +343,7 @@ In which “assay” and “sample” attributes are required for all tracks in 
 
 <br>
 
-### Adding a hierarchy to the facet table
+### [Adding a hierarchy to the facet table](#table-of-contents)
 Samples may be presented in a two or three level hierarchical structure, shown on the left-hand side of the facet table. 
 
 To create a two level structure, add the “level1” attribute.
