@@ -15,6 +15,12 @@
     * [Track collections](#Track-collections)
     * [Facet table](#Facet-table)
 * [Non-genome browser features](#Non-genome-browser-features)
+  * [MASS dataset](#MASS-dataset)
+  * [Mutation Heatmap](#Mutation-Heatmap)
+  * [Sample scatterplot](#Sample-scatterplot)
+  * [Single cell](#Single-cell)
+  * []()
+  * []()
 
 
 
