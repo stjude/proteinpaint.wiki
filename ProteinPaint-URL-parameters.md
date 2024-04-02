@@ -29,7 +29,7 @@
 
 
 
-## Protein view
+## [Protein view](#table-of-contents)
  `gene=<name>`
 
 Generates view for a gene. Example:
