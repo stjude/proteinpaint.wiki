@@ -337,6 +337,8 @@ To create a two level structure, add the “level1” and “level2” attribute
 
 `mass-session-id=<sessionID>`
 
+### Mutation Heatmap (Study files)
+
 `study=<path/to/file.json>`
 
 Loads a study using the JSON file location.
