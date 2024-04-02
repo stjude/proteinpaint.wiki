@@ -388,7 +388,7 @@ To create a two level structure, add the “level1” and “level2” attribute
  
 
 ## [Non-genome browser features](#table-of-contents)
-## [MASS dataset](#table-of-contents)
+### [MASS dataset](#table-of-contents)
 
 `mass=<stringified JSON>`
 
@@ -399,7 +399,7 @@ To create a two level structure, add the “level1” and “level2” attribute
 `mass-session-id=<sessionID>`
 
 <br>
-<br>
+
 
 ### [Mutation Heatmap (Study files)](#table-of-contents)
 
@@ -415,7 +415,6 @@ On PP server, the corresponding file is <TP>/path/to/mystudy.json
 
 View this tutorial on [how to organize data into a study](https://drive.google.com/open?id=121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE).
 
-<br>
 <br>
 
 ## [Sample scatterplot](#table-of-contents)
