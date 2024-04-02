@@ -170,7 +170,6 @@ URL format:
 
 Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined normalization strings e.g. VC, one string for each track.
 
-### Arc
 
 `arcfile=name,<path/to/file.gz>`
 
