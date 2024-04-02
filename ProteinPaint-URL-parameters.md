@@ -267,7 +267,7 @@ Loads a set of tracks from a JSON file in the <TP> directory of the ProteinPaint
       }
     ]
 
-### Facet table
+## Facet table
 A facet table can be encoded in the JSON file as an object.
 
       {
