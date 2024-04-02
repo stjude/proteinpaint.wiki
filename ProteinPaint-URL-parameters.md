@@ -1,8 +1,20 @@
 # Table of Contents
 * [Protein view](#Protein-view)
 * [Genome browser](#Genome-browser)
+  * [Genome browser](#Genomic-regions)
+  * [Individual track types](#Individual-track-types)
+    * [BigWig](#BigWig)
+    * [VCF](#VCF)
+    * [Splice Junction](#Splice-Junction)
+    * [JSON BED](#JSON-BED)
+    * [BAM](#BAM)
+    * [Allelic imbalance](#Allelic-imbalance)
+    * [Hi-C](#Hi-C)
+    * [Linkage Disequilibrium](#Linkage-Disequilibrium)
+    * [GenomePaint track](#GenomePaint-track)
+    * [Track collections](#Track-collections)
+    * [Facet table](#Facet-table)
 * [Non-genome browser features](#Non-genome-browser-features)
-
 
 
 
