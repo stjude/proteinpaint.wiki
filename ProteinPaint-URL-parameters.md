@@ -19,7 +19,7 @@
   * [Mutation Heatmap](#Mutation-Heatmap)
   * [Sample scatterplot](#Sample-scatterplot)
    * [Single cell](#Single-cell)
-   * [MA_Volcano plot](#MA_Volcano plot)
+   * [MA Volcano plot](#MA-Volcano-plot)
   * []()
 
 
@@ -386,7 +386,7 @@ Example: https://proteinpaint.stjude.org/?scatterplot=1&genome=hg38&tsnejson=pro
 
 Launches single cell app using meta data and UMAP/tsne data defined in a JSON file. The JSON file may also contain expression data but at minimum “file” pointing to the UMAP data. [See Single Cell Documentation](https://docs.google.com/document/d/1YVxw2aPru6bAlTzUfE9GAQAvzbiBiqJiBR1X-g5ZBLI/edit).
 
-### MA_Volcano plot
+### MA Volcano plot
 `mavbfile=<path/to/file>`
 
 `mavburl=<path/to/file>`
