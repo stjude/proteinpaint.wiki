@@ -56,6 +56,8 @@ https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=clinvar
 
 
 
+<br>
+<br>
 
 ## [Genome browser](#table-of-contents)
 `block=1`
@@ -67,6 +69,8 @@ Launches a genome browser. Example:
 
 Required. Provides reference genome name.
 
+<br>
+<br>
 ## [Genomic regions](#table-of-contents)
 Optional. Specify genomic regions.
 
@@ -88,9 +92,13 @@ Experimental feature: there is a bug of incorrect genomic ruler rendering when p
 Optional. Provide one or more regions to highlight. Each region is in the format of “chr:start-stop”. Do not use commas in start or stop positions. Join multiple regions by comma.
 There is a bug that it will highlight regions that are outside of view range.
 
+<br>
+<br>
 
 ## [Individual track types](#table-of-contents)
 Optional. There is no parameter called “tracks”, but many different parameters to provide different types of tracks.
+
+<br>
 
 ### [BigWig](#table-of-contents)
 `bigwigfile=name,path/to/file.bw`
@@ -104,6 +112,9 @@ To provide “bigWig” tracks. [Learn how to generate a bigWig file](https://ge
     * ?bigwigfile=[name1],[path/to/file1.bw],[name2],[path/to/file2.bw],....
     * ?bigwigurl=[name1],[url1],[name2],[url2]
   * Note that this method won’t allow setting Y scale or other configurations
+
+<br>
+<br>
 
 ### [VCF](#table-of-contents)
 `vcffile=name,path/to/file.vcf.gz`
@@ -119,6 +130,9 @@ URL format:
     ?vcfurl=[name1],[path/to/url1],...
 
 Example: 
+
+<br>
+<br>
 
 ### [Splice Junction](#table-of-contents)
 `junctionfile=name,<path>`
@@ -160,6 +174,9 @@ Each row is one junction.
 
 The file must be sorted by coordinates, bgzipped, and tabix-index.
 
+<br>
+<br>
+
 ### [JSON BED](#table-of-contents)
 
 `bedjfile=name,<path>`
@@ -174,6 +191,9 @@ Provide the ensembl IDs to filter JSON-BED tracks and/or NCBI IDs to filter RefG
 URL format:
   * bedjfilterbyname=[id1] [id2]...[idn] OR bedjfilterbyname=[id1]%20[id2]%20...[idn] 
 
+<br>
+<br>
+
 ### [BAM](#table-of-contents)
 
 `bamfile=name,<path>`
@@ -185,6 +205,9 @@ URL format:
   * ?bamfile=[name1],[path/to/file1.bam],[name2],[path/to/file2.bam],....
 
 
+<br>
+<br>
+
 ### [Allelic imbalance](#table-of-contents)
 
 `aicheckfile=name,<path>`
@@ -192,6 +215,9 @@ URL format:
 [aicheck file format](https://drive.google.com/open?id=1dZIOoLLbQE-kmZ31Ia_5cud30d9UeRodP4hRCSw3HII)
 ?aicheckfile=[name1],[path/to/file1.gz],[name2],[path/to/file2.gz],...
 
+
+<br>
+<br>
 
 ### [Hi-C](#table-of-contents)
 
@@ -210,6 +236,9 @@ Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined no
 
 [bed file format](https://docs.google.com/document/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit#heading=h.8zct8j3cscak)
 
+<br>
+<br>
+
 ### [Linkage Disequilibrium](#table-of-contents)
 
 `ldfile=name,<path>`
@@ -217,9 +246,10 @@ Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined no
 
 Example: [https://proteinpaint.stjude.org/?block=on&genome=hg38&ldfile=European%20ancestry%20demo,proteinpaint_demo/hg38/LD/Euro_demo_slice.gz](https://proteinpaint.stjude.org/?block=on&genome=hg38&ldfile=European%20ancestry%20demo,proteinpaint_demo/hg38/LD/Euro_demo_slice.gz)
 
+<br>
+<br>
 
-
-## [GenomePaint track](#table-of-contents)
+### [GenomePaint track](#table-of-contents)
 
 `svcnvfpkmurl=name,<url>`
 
@@ -258,8 +288,10 @@ Example: https://proteinpaint.stjude.org/?genome=hg38&gene=ENST00000407796&mds3=
 
 Optionally, the `“token=”` parameter can be used to supply a GDC token to access controlled data. Without it, it will only access open-access data.
 
+<br>
+<br>
 
-## [Track collections](#table-of-contents)
+### [Track collections](#table-of-contents)
 
 `tkjsonfile=<path/to/file.json>`
 
@@ -279,7 +311,10 @@ Loads a set of tracks from a JSON file in the <TP> directory of the ProteinPaint
       }
     ]
 
-## [Facet table](#table-of-contents)
+<br>
+<br>
+
+### [Facet table](#table-of-contents)
 A facet table can be encoded in the JSON file as an object.
 
       {
@@ -305,6 +340,8 @@ A facet table can be encoded in the JSON file as an object.
       }
 
 In which “assay” and “sample” attributes are required for all tracks in a table. Then, unique lists of assay and sample names from the track list are used to build a facet table accessible from the Track button. Click on a cell, or sample and assay header to selectively show/hide tracks.
+
+<br>
 
 ### Adding a hierarchy to the facet table
 Samples may be presented in a two or three level hierarchical structure, shown on the left-hand side of the facet table. 
@@ -361,6 +398,9 @@ To create a two level structure, add the “level1” and “level2” attribute
 
 `mass-session-id=<sessionID>`
 
+<br>
+<br>
+
 ### [Mutation Heatmap (Study files)](#table-of-contents)
 
 `study=<path/to/file.json>`
@@ -375,6 +415,9 @@ On PP server, the corresponding file is <TP>/path/to/mystudy.json
 
 View this tutorial on [how to organize data into a study](https://drive.google.com/open?id=121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE).
 
+<br>
+<br>
+
 ## [Sample scatterplot](#table-of-contents)
 (To be cleaned up)
 
@@ -387,10 +430,14 @@ Launches a legacy scatter plot, not the sample scatter plot. Requires one of the
 Launches a custom samplescatterplot track using analysis data defined in JSON file. The JSON file should contain only data defined as analysisdata: { } in this document. [See JSON file specification.](https://docs.google.com/document/d/1XHi_WqVdarUNbc_ESMEBp2l-zwhnGcIfiBWA5n2omZQ/edit?usp=sharing) 
 Example: https://proteinpaint.stjude.org/?scatterplot=1&genome=hg38&tsnejson=proteinpaint_demo/hg38/mdstsne/file.json
 
+<br>
+
 ### [Single cell](#table-of-contents)
 `singlecell=<path/to/file.json>`
 
 Launches single cell app using meta data and UMAP/tsne data defined in a JSON file. The JSON file may also contain expression data but at minimum “file” pointing to the UMAP data. [See Single Cell Documentation](https://docs.google.com/document/d/1YVxw2aPru6bAlTzUfE9GAQAvzbiBiqJiBR1X-g5ZBLI/edit).
+
+<br>
 
 ### [MA Volcano plot](#table-of-contents)
 `mavbfile=<path/to/file>`
@@ -400,6 +447,9 @@ Launches single cell app using meta data and UMAP/tsne data defined in a JSON fi
 Provide the path to the text file. Requires the genome URL parameter.
 URL format: 
 	?genome=[genomeName]&mavbfile=path/to/file.txt
+
+<br>
+<br>
 
 ## [Other apps](#table-of-contents)
 
@@ -412,6 +462,9 @@ Add additional parameters to fill in fields:
 https://proteinpaint.stjude.org/?gdcbamslice=1&gdc_id=20d7550a-2cea-4544-a038-82ce552f49a0&gdc_pos=chr17:7673590-7674212 
 
 https://proteinpaint.stjude.org/?gdcbamslice=1&gdc_id=83da8958-a18d-4843-a451-edbdee4e8c30&gdc_var=chr14.104780213.C.T 
+
+<br>
+<br>
 
 ## [Internal Use](#table-of-contents)
 
