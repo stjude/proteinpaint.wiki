@@ -20,7 +20,8 @@
   * [Sample scatterplot](#Sample-scatterplot)
    * [Single cell](#Single-cell)
    * [MA Volcano plot](#MA-Volcano-plot)
-  * []()
+  * [Other apps](#Other-apps)
+  * [Internal Use](#Internal-Use)
 
 
 
