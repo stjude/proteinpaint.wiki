@@ -30,6 +30,8 @@
 <br>
 <br>
 <br>
+<br>
+<br>
 
 ## [Protein view](#table-of-contents)
  `gene=<name>`
