@@ -10,7 +10,7 @@
     * [BAM](#BAM)
     * [Allelic imbalance](#Allelic-imbalance)
     * [Hi-C](#Hi-C)
-* [Arc](#Arc)
+    * [Arc](#Arc)
     * [Linkage Disequilibrium](#Linkage-Disequilibrium)
     * [GenomePaint track](#GenomePaint-track)
     * [Track collections](#Track-collections)
