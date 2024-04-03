@@ -336,11 +336,14 @@ View this tutorial on [how to organize data into a study](https://drive.google.c
 <br>
 
 ## [Sample scatterplot](#table-of-contents)
-(To be cleaned up)
 
+### Legacy Scatter plot
 `scatterplot=1`
 
-Launches a legacy scatter plot, not the sample scatter plot. Requires one of the following keys mdsjson, mdsjsonurl or tsnejson. 
+Launches a legacy scatter plot. This will be replaced by the sample scatterplot (below). 
+
+### Sample scatterplot
+Requires one of the following keys mdsjson, mdsjsonurl or tsnejson. 
  
 `tsnejson=<path/to/file.json>`
 
