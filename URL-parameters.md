@@ -13,7 +13,7 @@
     * [Arc](#Arc)
     * [Linkage Disequilibrium](#Linkage-Disequilibrium)
     * [GenomePaint track](#GenomePaint-track)
-    * [Track list and Facet Table](#Track-collections)
+    * [Track list and Facet Table](#Track-list-and-Facet-Table)
 * [Non-genome browser features](#Non-genome-browser-features)
   * [MASS dataset](#MASS-dataset)
   * [Mutation Heatmap](#Mutation-Heatmap)
