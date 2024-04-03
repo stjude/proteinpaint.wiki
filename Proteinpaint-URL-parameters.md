@@ -238,6 +238,8 @@ Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined no
 
 `arcfile=name,<path/to/file.gz>`
 
+Example: [https://proteinpaint.stjude.org/?genome=hg19&block=1&position=chr11:7839893-9165172&arcfile=Arc%20Track,proteinpaint_demo/hg19/arc/mango.gz](https://proteinpaint.stjude.org/?genome=hg19&block=1&position=chr11:7839893-9165172&arcfile=Arc%20Track,proteinpaint_demo/hg19/arc/mango.gz)
+
 [bed file format](https://docs.google.com/document/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit#heading=h.8zct8j3cscak)
 
 <br>
