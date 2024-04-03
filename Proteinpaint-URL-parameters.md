@@ -13,14 +13,13 @@
     * [Arc](#Arc)
     * [Linkage Disequilibrium](#Linkage-Disequilibrium)
     * [GenomePaint track](#GenomePaint-track)
-    * [Track collections](#Track-collections)
-    * [Facet table](#Facet-table)
+    * [Track list and Facet Table](#Track-collections)
 * [Non-genome browser features](#Non-genome-browser-features)
   * [MASS dataset](#MASS-dataset)
   * [Mutation Heatmap](#Mutation-Heatmap)
   * [Sample scatterplot](#Sample-scatterplot)
-   * [Single cell](#Single-cell)
-   * [MA Volcano plot](#MA-Volcano-plot)
+  * [Single cell](#Single-cell)
+  * [MA Volcano plot](#MA-Volcano-plot)
   * [Other apps](#Other-apps)
   * [Internal Use](#Internal-Use)
 
@@ -232,6 +231,9 @@ URL format:
 
 Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined normalization strings e.g. VC, one string for each track.
 
+<br>
+<br>
+
 ### [Arc](#table-of-contents)
 
 `arcfile=name,<path/to/file.gz>`
@@ -293,101 +295,13 @@ Optionally, the `“token=”` parameter can be used to supply a GDC token to ac
 <br>
 <br>
 
-### [Track collections](#table-of-contents)
+### [Track list and Facet Table](#table-of-contents)
 
 `tkjsonfile=<path/to/file.json>`
 
-Loads a set of tracks from a JSON file in the <TP> directory of the ProteinPaint server. The JSON file is an array mixture of [track objects](https://docs.google.com/document/d/1ZnPZKSSajWyNISSLELMozKxrZHQbdxQkkkQFnxw6zTs/edit?usp=sharing) and facet tables. Example:
-
-
-    [
-      {
-        "type": "bedj",
-        "file": "path/to/file.gz",
-        "name": "my track"
-      },
-      { … another track … },
-      {
-        "isfacet": true,
-        … a facet table, see below … 
-      }
-    ]
+Loads a set of tracks from a JSON file in the <TP> directory of the ProteinPaint server. The JSON file is an array mixture of [track objects](https://docs.google.com/document/d/1ZnPZKSSajWyNISSLELMozKxrZHQbdxQkkkQFnxw6zTs/edit?usp=sharing) and facet tables. Please see our [documentation on how to create the JSON](https://github.com/stjude/proteinpaint/wiki/Track-list-and-Facet-Table). 
 
 <br>
-<br>
-
-### [Facet table](#table-of-contents)
-A facet table can be encoded in the JSON file as an object.
-
-      {
-        "isfacet": true,
-        "name": "My facet table",
-        "tracks": [
-          {
-            "type": "bigwig",
-            "assay": "WGBS",
-            "sample": "Retina Wk 10",
-            "file": "retina/hg19/wgbs/Methyl-FW10.bw",
-            "name": "Retina Wk 10, WGBS"
-          },
-          {
-            "type": "bigwig",
-            "assay": "WGBS",
-            "sample": "Retina Wk 14",
-            "file": "retina/hg19/wgbs/Methyl-FW14.bw",
-            "name": "Retina Wk 14, WGBS"
-          },
-          … more tracks 
-        ]
-      }
-
-In which “assay” and “sample” attributes are required for all tracks in a table. Then, unique lists of assay and sample names from the track list are used to build a facet table accessible from the Track button. Click on a cell, or sample and assay header to selectively show/hide tracks.
-
-<br>
-
-### [Adding a hierarchy to the facet table](#table-of-contents)
-Samples may be presented in a two or three level hierarchical structure, shown on the left-hand side of the facet table. 
-
-To create a two level structure, add the “level1” attribute.
-
-    {        
-            "assay": "WGBS",
-            "type": "bigwig",
-            "name": "WGBS RB patient rep1",
-            "level1": "RB",
-            "sample": "patient rep1",
-            "file": "retina/hg19/wgbs/Methyl-RB-D1.bw"
-          },
-          … more tracks 
-
-This creates a new column on the farthest left hand side grouping samples assigned to the same value. A clickable link is also created, so all tracks in the group may be shown or hidden at once. 
-
-<img width="220" alt="1" src="https://github.com/stjude/proteinpaint/assets/44287439/e94a55c4-71e4-471f-b052-ba180ae87e25">
-
-
-To create a two level structure, add the “level1” and “level2” attributes. 
-
-          {        
-            "assay": "WGBS",
-            "type": "bigwig",
-            "name": "WGBS RB patient rep1",
-            "level1": "RB",
-            "level2": "patient",
-            "sample": "patient rep1",
-            "file": "retina/hg19/wgbs/Methyl-RB-D1.bw"
-          },
-          … more tracks 
-
-
-“level1” still appears on the farthest left column and “level2” creates a new column in the middle. Both attributes create clickable links to show or hide all tracks in the specified level, at once.  
-
-
-<img width="238" alt="2" src="https://github.com/stjude/proteinpaint/assets/44287439/cbb3e55c-6fd5-4ed0-9f69-bfdf0927666c">
-
-
-
-
- 
 
 ## [Non-genome browser features](#table-of-contents)
 ### [MASS dataset](#table-of-contents)
