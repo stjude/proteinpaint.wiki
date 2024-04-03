@@ -10,6 +10,7 @@
     * [BAM](#BAM)
     * [Allelic imbalance](#Allelic-imbalance)
     * [Hi-C](#Hi-C)
+* [Arc](#Arc)
     * [Linkage Disequilibrium](#Linkage-Disequilibrium)
     * [GenomePaint track](#GenomePaint-track)
     * [Track collections](#Track-collections)
@@ -231,6 +232,7 @@ URL format:
 
 Can be used alongside hictkfile or hictkurl parameters. Value is comma-joined normalization strings e.g. VC, one string for each track.
 
+### [Arc](#table-of-contents)
 
 `arcfile=name,<path/to/file.gz>`
 
@@ -431,14 +433,14 @@ Example: https://proteinpaint.stjude.org/?scatterplot=1&genome=hg38&tsnejson=pro
 
 <br>
 
-### [Single cell](#table-of-contents)
+## [Single cell](#table-of-contents)
 `singlecell=<path/to/file.json>`
 
 Launches single cell app using meta data and UMAP/tsne data defined in a JSON file. The JSON file may also contain expression data but at minimum “file” pointing to the UMAP data. [See Single Cell Documentation](https://docs.google.com/document/d/1YVxw2aPru6bAlTzUfE9GAQAvzbiBiqJiBR1X-g5ZBLI/edit).
 
 <br>
 
-### [MA Volcano plot](#table-of-contents)
+## [MA Volcano plot](#table-of-contents)
 `mavbfile=<path/to/file>`
 
 `mavburl=<path/to/file>`
