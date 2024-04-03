@@ -20,7 +20,7 @@
   * [Sample scatterplot](#Sample-scatterplot)
   * [Single cell](#Single-cell)
   * [MA Volcano plot](#MA-Volcano-plot)
-  * [Other apps](#Other-apps)
+  * [GDC](#GDC)
   * [Internal Use](#Internal-Use)
 
 
@@ -371,7 +371,7 @@ URL format:
 <br>
 <br>
 
-## [Other apps](#table-of-contents)
+## [GDC](#table-of-contents)
 
 `gdcbamslice=1`
 
