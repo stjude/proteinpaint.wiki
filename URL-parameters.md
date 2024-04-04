@@ -1,7 +1,7 @@
 # Table of Contents
 * [Protein view](#Protein-view)
 * [Genome browser](#Genome-browser)
-  * [Genome browser](#Genomic-regions)
+  * [Genomic regions](#Genomic-regions)
   * [Individual track types](#Individual-track-types)
     * [BigWig](#BigWig)
     * [VCF](#VCF)
