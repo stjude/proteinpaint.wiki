@@ -300,7 +300,7 @@ Optionally, the `“token=”` parameter can be used to supply a GDC token to ac
 <br>
 <br>
 
-### [Track list and Facet Table](#table-of-contents)
+## [Track list and Facet Table](#table-of-contents)
 
 `tkjsonfile=<path/to/file.json>`
 
