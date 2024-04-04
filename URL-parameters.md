@@ -60,6 +60,7 @@ https://proteinpaint.stjude.org/?genome=hg19&gene=ALK&dataset=clinvar
 <br>
 
 ## [Genome browser](#table-of-contents)
+
 `block=1`
 
 Launches a genome browser. Example:
