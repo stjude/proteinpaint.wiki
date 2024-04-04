@@ -1,7 +1,7 @@
 The facet table creates an ordered table under the Tracks button. 
 
 # Track list
-To begin, create the track list using the follow example as a guide: 
+To begin, create the track list using the following example as a guide: 
 
     [
       {
