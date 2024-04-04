@@ -72,7 +72,9 @@ Required. Provides reference genome name.
 
 <br>
 <br>
+
 ## [Genomic regions](#table-of-contents)
+
 Optional. Specify genomic regions.
 
 `position=chr:start-stop`
