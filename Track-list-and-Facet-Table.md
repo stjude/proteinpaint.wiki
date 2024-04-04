@@ -44,11 +44,11 @@ A facet table can be encoded in the JSON file as an object.
         ]
       }
 
-In which “assay” and “sample” attributes are required for all tracks in a table. Then, unique lists of assay and sample names from the track list are used to build a facet table accessible from the Track button. Click on a cell, or sample and assay header to selectively show/hide tracks.
+In which “assay” and “sample” attributes are required for all tracks in a table. Then, unique lists of assay and sample names from the track list are used to build a facet table accessible from the Track button. Click on a cell, sample label, or assay header to selectively show/hide tracks.
 
 <br>
 
-## Adding a hierarchy to the facet table
+# Adding a hierarchy to the facet table
 Samples may be presented in a two or three level hierarchical structure, shown on the left-hand side of the facet table. 
 
 To create a two level structure, add the “level1” attribute.
