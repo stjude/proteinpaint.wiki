@@ -179,6 +179,8 @@ Each row is one junction.
 
 The file must be sorted by coordinates, bgzipped, and tabix-index.
 
+Example: [https://proteinpaint.stjude.org/?block=on&genome=hg19&junctionfile=RNA%20splice%20junction,proteinpaint_demo/hg19/junction/file.gz](https://proteinpaint.stjude.org/?block=on&genome=hg19&junctionfile=RNA%20splice%20junction,proteinpaint_demo/hg19/junction/file.gz)
+
 <br>
 <br>
 
