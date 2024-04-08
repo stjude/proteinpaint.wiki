@@ -198,6 +198,8 @@ Provide the ensembl IDs to filter JSON-BED tracks and/or NCBI IDs to filter RefG
 URL format:
   * bedjfilterbyname=[id1] [id2]...[idn] OR bedjfilterbyname=[id1]%20[id2]%20...[idn] 
 
+Example: [https://proteinpaint.stjude.org/?block=on&genome=hg19&bedjfile=JSON-BED,proteinpaint_demo/hg19/bedj/gencode.gz](https://proteinpaint.stjude.org/?block=on&genome=hg19&bedjfile=JSON-BED,proteinpaint_demo/hg19/bedj/gencode.gz)
+
 <br>
 <br>
 
