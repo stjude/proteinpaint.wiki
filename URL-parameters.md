@@ -134,7 +134,7 @@ URL format:
 
     ?vcfurl=[name1],[path/to/url1],...
 
-Example: 
+
 
 <br>
 <br>
@@ -344,6 +344,7 @@ Loads a study using the JSON file location.
 
 URL format:
 ?study=path/to/mystudy.json
+Example: [https://proteinpaint.stjude.org/?study=proteinpaint_demo/hg19/heatmap/heatmapDemo.json ](https://proteinpaint.stjude.org/?study=proteinpaint_demo/hg19/heatmap/heatmapDemo.json )
 
 
 On PP server, the corresponding file is <TP>/path/to/mystudy.json
