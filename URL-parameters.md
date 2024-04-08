@@ -116,6 +116,8 @@ To provide “bigWig” tracks. [Learn how to generate a bigWig file](https://ge
     * ?bigwigurl=[name1],[url1],[name2],[url2]
   * Note that this method won’t allow setting Y scale or other configurations
 
+Example: [https://proteinpaint.stjude.org/?block=on&genome=hg19&bigwigfile=BigWig_Demo,proteinpaint_demo/hg19/bigwig/file.bw](https://proteinpaint.stjude.org/?block=on&genome=hg19&bigwigfile=BigWig_Demo,proteinpaint_demo/hg19/bigwig/file.bw)
+
 <br>
 <br>
 
