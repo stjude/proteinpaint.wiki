@@ -213,6 +213,8 @@ Provide one or more BAM tracks. Each in the form of “name,path-or-url”, all 
 URL format:
   * ?bamfile=[name1],[path/to/file1.bam],[name2],[path/to/file2.bam],....
 
+Example: [https://proteinpaint.stjude.org/?genome=hg19&block=1&position=chr4:55589607-55590007&bamfile=Test%20WES%20BAM,proteinpaint_demo/hg19/bam/kit.exon8.del.bam](https://proteinpaint.stjude.org/?genome=hg19&block=1&position=chr4:55589607-55590007&bamfile=Test%20WES%20BAM,proteinpaint_demo/hg19/bam/kit.exon8.del.bam)
+
 
 <br>
 <br>
