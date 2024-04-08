@@ -350,7 +350,6 @@ On PP server, the corresponding file is <TP>/path/to/mystudy.json
 
 View this tutorial on [how to organize data into a study](https://drive.google.com/open?id=121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE).
 
-Example: [https://proteinpaint.stjude.org/?block=on&genome=hg19&bedjfile=JSON-BED,proteinpaint_demo/hg19/bedj/gencode.gz](https://proteinpaint.stjude.org/?block=on&genome=hg19&bedjfile=JSON-BED,proteinpaint_demo/hg19/bedj/gencode.gz)
 
 <br>
 
@@ -387,7 +386,6 @@ Provide the path to the text file. Requires the genome URL parameter.
 URL format: 
 	?genome=[genomeName]&mavbfile=path/to/file.txt
 
-Example: [https://proteinpaint.stjude.org/?block=on&genome=hg19&bedjfile=JSON-BED,proteinpaint_demo/hg19/bedj/gencode.gz](https://proteinpaint.stjude.org/?block=on&genome=hg19&bedjfile=JSON-BED,proteinpaint_demo/hg19/bedj/gencode.gz)
 
 <br>
 <br>
