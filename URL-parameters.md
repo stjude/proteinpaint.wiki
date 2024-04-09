@@ -4,7 +4,7 @@
   * [Genomic regions](#Genomic-regions)
   * [Individual track types](#Individual-track-types)
     * [BigWig](#BigWig)
-    * [BCF/VCF](#BCF/VCF)
+    * [BCF/VCF](#BCFVCF)
     * [Splice Junction](#Splice-Junction)
     * [JSON BED](#JSON-BED)
     * [BAM](#BAM)
