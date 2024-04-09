@@ -130,7 +130,6 @@ Provide one or more bgzipped and tabix-indexed BCF tracks. Requires [VCF 4.2 for
 
 
 Example: https://proteinpaint.stjude.org/?genome=hg38&gene=kras&mds3bcffile=custom,hg38/clinvar.hg38.bcf.gz
-(https://stjude.slack.com/archives/D05MUDQ7R1S/p1712596209556479)
 
 
 <br>
