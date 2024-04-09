@@ -122,23 +122,16 @@ Example: [https://proteinpaint.stjude.org/?block=on&genome=hg19&bigwigfile=BigWi
 <br>
 
 ### [BCF/VCF](#table-of-contents)
-`vcffile=name,path/to/file.vcf.gz`
 
-`vcfurl=name,<URL>`
+`mds3bcffile=name,path/to/file.vcf.gz`
 
-Provide one or more bgzipped and tabix-indexed VCF tracks. Requires [VCF 4.2 format](https://samtools.github.io/hts-specs/VCFv4.2.pdf). Each in the form of “name,path-or-url”, all joined by commas.
 
-URL format:
-
-    ?vcffile=[name1],[path/to/file1],...
-
-    ?vcfurl=[name1],[path/to/url1],...
+Provide one or more bgzipped and tabix-indexed BCF tracks. Requires [VCF 4.2 format](https://samtools.github.io/hts-specs/VCFv4.2.pdf). Each in the form of “name,path-or-url”, all joined by commas.
 
 
 Example: https://proteinpaint.stjude.org/?genome=hg38&gene=kras&mds3bcffile=custom,hg38/clinvar.hg38.bcf.gz
-[12:10](https://stjude.slack.com/archives/D05MUDQ7R1S/p1712596209556479)
+(https://stjude.slack.com/archives/D05MUDQ7R1S/p1712596209556479)
 
-BCF..
 
 <br>
 <br>
