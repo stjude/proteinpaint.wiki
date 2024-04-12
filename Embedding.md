@@ -229,6 +229,225 @@ All the other tracks of the same type will be turned hidden.
     })
 
 
+## Gene view
+
+**`Defining a gene`**
+
+Following methods allow defining the gene to be used in the gene view.
+
+`gene:'ikzf1'`
+
+To launch a gene-view with the given gene. Value can be gene symbol (TP53) or isoform name (NM_000546), case-insensitive.
+
+`gene2canonicalisoform:'ENSGxxx'`
+
+Supply an ENSEMBL/GENCODE gene ID to be converted to the canonical isoform of this gene. E.g. for ENSG00000133703 (KRAS), it will be converted to the default isoform ENST00000256078 and used for gene view.
+
+The feature must be enabled in the genome configuration on the server side.
+
+    mds3_ssm2canonicalisoform:{}
+    runproteinpaint({
+      genome:'hg38',
+      mds3_ssm2canonicalisoform:{
+        dslabel:'GDC',
+        ssm_id:'4fb37566-16d1-5697-9732-27c359828bc7'
+      },
+      tracks:[
+        { type:'mds3', dslabel:'GDC' }
+      ]
+    })
+
+Only for the NCI GDC API support on hg38.
+Requires the hg38 genome and the GDC dataset.
+Supply a SSM ID to look for the gene annotated to this mutation, the canonical isoform of the gene will be used for the gene view. In above example, the SSM is KRAS G12V mutation and will yield the canonical isoform of ENST00000256078 for gene view.
+
+When the corresponding GDC track is provided in the “tracks[]” array, the SSM will be highlighted among all GDC variants on this isoform.
+
+**`dataset:'clinvar'`**
+
+Show built-in datasets, join multiple by comma, case-insensitive
+
+**`hlaachange:'V617F'`**
+
+Highlight given mutations (mostly AA change names but could be label of any other type), for the first dataset specified by the “dataset” parameter.
+Groups of mutations with any label matching this input will be shown as expanded, while the rest folded. Mutation label must be exact match, case-sensitive.
+This will only be effective for the first dataset to be rendered.
+
+Provide the variants as string, join multiple mutation names by comma. Unmatched ones won’t be displayed:
+
+    hlaachange: “V617F,V392M”,
+
+
+Alternatively, provide an array of mutations. Each mutation is described using a few attributes, of which “name” is used for matching. In case no match can be found, the unmatched ones will be shown as a new track, thus the purpose of “codon” and “class”.
+
+    hlaachange: [
+        { name:'V617F',codon:617,class:'missense'},
+        { name:'new datapoint',codon:500,class:'nonsense'}
+    ]
+
+
+Value of “class” can be either class code or label. See below for supported classes.
+
+<img width="307" alt="Screenshot 2024-04-12 at 9 20 46 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/d86c724e-6c5b-4663-b0f1-c9b5836eed7f">
+
+
+**`mset:[]`**
+
+⚠
+This feature is deprecated. To see a replacement method, [click here](https://proteinpaint.stjude.org/?appcard=lollipop) and then click the tab named “Custom Data(Differential Phosphorylation)”. 
+
+
+For adding one or multiple sets of predefined variants. See example.
+
+**`mclassOverride:{}`**
+
+To change the label and color of class codes (defined above), use mclassOverride:
+
+    mclassOverride: {
+        className: 'My Classes',
+        classes: {
+            M: {
+                label: 'Custom Label',
+                color: 'red' 
+            },
+            … more customized class codes
+        }
+    }
+
+
+If a value is provided for ‘className’, the value will appear on the left-hand side of the class labels in the legend instead of ‘CLASS’. If not provided, the default ‘CLASS’ label will appear.
+
+The class code keys under ‘classes’ (e.g. 'M':{} in the example above’) must match a class value for mset.mlst[i].class. The class code key 'M':{} in this example matches the class: 'M' defined in the previous example.
+
+**`hidedatasetexpression:true`**
+
+Only apply when “dataset” is provided.
+If set to true, will not display the gene expression panel accompanying the dataset, and will only show mutation data over the gene/protein.
+
+**`hidegenecontrol:true`**
+
+If set to true, will hide the control buttons atop the coordinate ruler when showing a gene.
+
+**`hidegenelegend:true`**
+
+If set to true, will hide all legends when showing a gene (mutation class, mutation origin, protein domains)
+
+**`hide_dsHandles:true`**
+
+If set to true, will hide the dataset buttons next to the “Zoom IN” button on the top row.
+
+## GenomePaint
+
+GenomePaint is a type of track that can function in both genome browser and gene view. [Learn more](https://viz.stjude.cloud/tools/genomepaint).
+
+**`datasetqueries:[ {dataset, querykey, … } ]`**
+
+This launches one or multiple official GenomePaint tracks, available for this genome.
+[See this tutorial for launching custom track](https://docs.google.com/document/d/1ZnPZKSSajWyNISSLELMozKxrZHQbdxQkkkQFnxw6zTs/edit#heading=h.k8aosi1ye7no).
+
+Requires “block:true” to be set.
+
+The track is a combination of mutation, CNV, LOH, SV/fusion, FPKM etc. Works with gene view and genome browser view. 
+
+Each JSON object defines a track backed by a GenomePaint dataset, along with customization options.
+
+`dataset: STR`
+
+`querykey: STR`
+
+* Points to the official dataset available from this genome.
+
+
+Following parameters will change the default behavior of the track.
+
+`singlesample: {}`
+
+    singlesample:{
+       name: STR,
+       waterfall:{
+          inuse: true
+       }
+    }
+
+
+`isfull: BOOL`
+
+`isdense: BOOL`
+
+Defines if to show in “dense” or “expanded” mode, works for multi-sample.
+This overrides the default setting on the dataset.
+
+`sampleAttribute:{}`
+
+    sampleAttribute:{
+       "cancer_type": {
+           hiddenvalues: [ "NBL", "RB" ]
+       }
+    }
+
+Optional. If provided, will filter out samples if they match with the given sample attribute key and values.
+
+`vcf:{}`
+
+* hiddenclass: [ 'M', 'N', … ]
+  * See hlaachange for list of SNV/indel classes
+
+`.hide_cnvgain:true`
+
+`.hide_cnvloss:true`
+
+* Setting to true to hide either gain or loss
+
+`cnv:{}`
+
+* hidden:1
+* upperlengthlimit: 0
+
+
+`loh:{}`
+
+* hidden:1
+* upperlengthlimit: 0
+  * Set to 0 to show all LOH segments
+
+`sv:{}`
+
+* hidden:1
+
+`fusion:{}`
+
+* hidden:1
+
+`itd:{}`
+
+* hidden:1
+
+`sampleset:[]`
+
+    sampleset:[
+       { name:'Group1', samples:['sample1','sample2', … ] },
+       { name:'Group2', samples:['sampleA','sampleB', … ] }
+    }
+
+* Optional. Provides one or more groups of samples to limit the view only to these samples.
+
+`fixedgeneexpression:[]`
+
+Add one or multiple [""fixed genes"](https://docs.google.com/document/d/1owXUQuqw5hBHFERm0Ria7anKtpyoPBaZY_MCiXXf5wE/edit#heading=h.3dgmipke721r) to the gene expression panel.
+Example value: [{gene:'STIL'},{gene:'CMPK1'}]
+
+`getallsamples: true`
+
+* To show all samples by default. Effect is samples without genomic variations in the current view range will still show with their available gene expression data.
+* This feature works for all custom tracks. For official track, if its backend configuration does not allow it, the flag will be ignored.
+
+
+
+
+
+
+
+
 
 
 
