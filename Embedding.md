@@ -110,7 +110,7 @@ Tracks must be declared as JSON objects, [as defined in this tutorial](https://d
 
 **`tkjsonfile:'path/to/file.json'`**
 
-Load a set of tracks and facet tables from a JSON file hosted at the <TP> directory. The JSON data structure is the same as the [URL parameter of the same name](https://docs.google.com/document/d/1e0JVdcf1yQDZst3j77Xeoj_hDN72B6XZ1bo_cAd2rss/edit#heading=h.pkybixxj4p6).
+Load a set of tracks and facet tables from a JSON file hosted at the <TP> directory. The JSON data structure is the same as the [URL parameter of the same name](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
 
 
 **`legendimg:{}`**
@@ -170,7 +170,69 @@ Will change the default position.
 
 **`hlregion=region1,region2,...`**
 
-To highlight the given regions. Requirements defined here.
+To highlight the given regions. [[Requirements defined here](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
+
+## Genome browser API
+
+By executing “runproteinpaint()” in your embedding code, it will return a promise and resolve to an object with the attribute “block”. The block attribute is the genome browser object which provides the following methods so you can manipulate the genome browser through your code.
+
+**`Changing view range`**
+
+    runproteinpaint({ block:true, …  })
+    .then(_=>{
+      _.block.jump_1basedcoordinate('chr1:222-333')
+      // above will enforce a minimum 400bp range
+      // alternatively, use {chr,start} to zoom in to finest level
+      _.block.jump_1basedcoordinate({chr:'chr1',start:222})
+    })
+
+**`Highlight a region`**
+
+    runproteinpaint({ block:true, …  })
+    .then(_=>{
+      _.block.highlight_1basedcoordinate('chr1:222-333')
+    })
+
+
+**`Only show specific tracks for a track type`**
+
+All the other tracks of the same type will be turned hidden.
+
+    runproteinpaint({ block:true, …  })
+    .then(_=>{
+      _.block.showTrackByFile([
+         {type:’bam’,file:’path/to/file1.bam’},
+         {... another file}
+      ]}
+    })
+
+
+**`Show given tracks`**
+
+    runproteinpaint({ block:true, …  })
+    .then(_=>{
+      _.block.turnOnTrack([
+         {type:’bam’,file:’path/to/file1.bam’},
+         {... another file}
+      ]}
+    })
+
+
+**`Hide given tracks`**
+ 
+    runproteinpaint({ block:true, …  })
+    .then(_=>{
+      _.block.turnOffTrack([
+         {type:’bam’,file:’path/to/file1.bam’},
+         {... another file}
+      ]}
+    })
+
+
+
+
+
+
 
 
 
