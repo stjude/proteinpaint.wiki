@@ -441,6 +441,126 @@ Example value: [{gene:'STIL'},{gene:'CMPK1'}]
 * To show all samples by default. Effect is samples without genomic variations in the current view range will still show with their available gene expression data.
 * This feature works for all custom tracks. For official track, if its backend configuration does not allow it, the flag will be ignored.
 
+**`mdssamplescatterplot:{ dataset:'xxx' }`**
+
+Launches the sample scatterplot view from a GenomePaint datasets as well as for custom data. For official datasets [See example](https://proteinpaint.stjude.org/examples/svcnv.scatter.html).
+For specifications for official as well as custom dataset see this [documentation](https://docs.google.com/document/d/1XHi_WqVdarUNbc_ESMEBp2l-zwhnGcIfiBWA5n2omZQ/edit?usp=sharing).
+
+
+**`mdssurvivalplot:{}`**
+
+Launches a set of Kaplan-Meier plots from a GenomePaint dataset, with customizations for each plot.
+Only available for official datasets. [View instructions](https://docs.google.com/document/d/19k9_Z-DxN8WRD4yJEw7f9yCEzSGZj98n97-bV3MRlmE/edit?usp=sharing).
+
+**`display_termdb:{}`**
+
+Launch termdb. [Refer to termdb document](https://docs.google.com/document/d/1uESIx4U6Dg02k8mDcT6PBhcq_3OuabctF-01PEsgjS4/edit#).
+
+**`samplematrix:{}`**
+
+Using an official dataset ([example](https://proteinpaint.stjude.org/F/hg19/pediatric.mds.example/matrix.nbl.KM.html)):
+
+    samplematrix:{
+      genome:'hg19',
+      dslabel:'Pediatric2',
+      ismutation_allsymbolic:true,
+      limitsamplebyeitherannotation:[ { key:'diagnosis_short', value:'NBL' } ],
+      features:[
+        {
+           label:'MYCN',
+           ismutation:1,
+           querykeylst:['svcnv','snvindel'],
+           width:50,
+           position:'chr2:16079110-16087476',
+           snvindel:{
+             excludeclasses:{snv:1,Intron:1,E:1,mnv:1,Utr3:1,Utr5:1}
+           }
+        },
+        { … another feature … }
+      ]
+    }
+
+Using a custom dataset (to add example):
+
+    samplematrix:{
+      genome:'hg38',
+      iscustom:true,
+      querykey2tracks:{
+        svcnv:{
+          type:'mdssvcnv',
+         url:'https://pecan.stjude.cloud/static/hg38/tcga-gdc/DLBC/TCGA_DLBC.CNV.gz',
+        },
+        vcf:{
+          type:'mdsvcf',
+         url:'https://pecan.stjude.cloud/static/hg38/tcga-gdc/DLBC/TCGA_DLBC.vcf.gz'
+        }
+      },
+      features:[
+        {
+          label:'CDKN2A/B',
+          ismutation:1,
+          querykeylst:['svcnv','vcf'],
+          width:50,
+          position:'chr9:21843776-22119276',
+          snvindel:{excludeclasses:{Intron:1}}
+        },
+        { … another feature … }
+      ]
+    }
+
+## Prediction of motif change caused by mutation
+
+Refer to the [fimo API](https://docs.google.com/document/d/1bxZayscFHnFQIbVJgOiKALOyFmVThZ_0QsJ8iyizVAo/edit?usp=sharing).
+
+## Differential gene expression viewer
+
+**`mavolcanoplot:{}`**
+
+Will launch the differential gene expression viewer that renders the data in MA-plot and Volcano-plot.
+Keys: 
+
+* **input:”... … ”**
+  * A long string of differential gene expression data.
+* **url:”...”**
+  * The URL of a single text file of the differential gene expression data, based on [format specification](https://docs.google.com/document/d/1gEhywyMzMQRM10NFvsObw1yDSWxVY7pxYjsQ2-nd6x4/edit?usp=sharing).
+* **dataname:"whatever"**
+  * Name of the dataset
+* **tracks:[ ]**
+  * Optional. Provides a set of tracks to be displayed over the selected gene when clicking a gene in the MA/Volcano plot.
+  * Supported tracks:
+    * bigWig
+    * Stranded bigWig
+    * [Refer to this tutorial for declaring tracks](https://docs.google.com/document/d/1ZnPZKSSajWyNISSLELMozKxrZHQbdxQkkkQFnxw6zTs/edit?usp=sharing)
+  * This requires the values in the “gene” column of the differential expression file to be valid gene names, so that the genomic position can be derived based on the gene name for launching the genome browser.
+
+
+**Note for browsing stranded bigWig tracks on DNANexus:**
+
+The bigWig format file must be named as following to be recognized:
+
+* *.posStrand.bw
+* *.negStrand.bw
+
+## Fusion editor
+
+**`fusioneditor:{}`**
+Will launch the [Fusion Editor](https://drive.google.com/open?id=1DRVzE_WenG490eRYB7VGFOygtSqtF5L97rhK0HOUCNY), value is an object, keys:
+* input:”... … ”
+  * A long string of fusion gene data (from CICERO output). \n as line break, tab separates columns, first line is header, refer to [Format specification](https://drive.google.com/open?id=1klDZ0MHVkQTW2-lCu_AvpRE4_FcbhdB-yI17wNdPaOM)
+* urls:[ URL1, URL2, ... ]
+  * List of URLs of text files as input, format of each file should match specification: [Format specification](https://drive.google.com/open?id=1klDZ0MHVkQTW2-lCu_AvpRE4_FcbhdB-yI17wNdPaOM)
+  * “urls” will be ignored if “input” is set.
+* dataname
+  * Name of this dataset
+* uionly:true
+  * ...
+
+Example:
+[https://proteinpaint.stjude.org/examples/fusioneditor.html](https://proteinpaint.stjude.org/examples/fusioneditor.html)
+
+
+
+
 
 
 
