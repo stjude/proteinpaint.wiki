@@ -194,7 +194,7 @@ Will change the default position.
 
 **`hlregion=region1,region2,...`**
 
-To highlight the given regions. [[Requirements defined here](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
+To highlight the given regions. [Requirements defined here](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
 
 ## [Genome browser API](#table-of-contents)
 
