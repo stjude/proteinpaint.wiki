@@ -1,6 +1,20 @@
 # Embed ProteinPaint in your website in 3 seconds
 
-## Quick start
+## Table of Contents
+
+* [Quick start](#Quick-start)
+* [Required parameters](#Required-parameters)
+* [Genome browser view](#Genome-browser-view)
+* [Gene view](#Gene-view)
+* [GenomePaint](#GenomePaint)
+* [Prediction of motif change caused by mutation](#Prediction-of-motif-change-caused-by-mutation)
+* [Differential gene expression viewer](#Differential-gene-expression-viewer)
+* [Fusion editor](#Fusion-editor)
+* [Study view](#Study-view)
+* [Other parameters](#Other-parameters)
+* [App Instance Tracking](#App-Instance-Tracking)
+
+## [Quick start](#table-of-contents)
 Create an HTML file with following content and display it in the web browser to see embedding in action:
 
 <html>
@@ -42,7 +56,7 @@ The JavaScript function `runproteinpaint()` accepts an object as input, which co
 Parameter names are case-sensitive.
 
 
-## Required parameters:
+## [Required parameters](#table-of-contents)
 
 **`holder:<dom>`**
 
@@ -64,7 +78,7 @@ Value is boolean, if true, will hide the default page header.
 
 Name of the reference genome
 
-## Genome browser view
+## [Genome browser view](#table-of-contents)
 
     runproteinpaint({
 	host:'https://proteinpaint.stjude.org',
@@ -154,7 +168,7 @@ TODO support in URL parameter
 Provide both “chr” and “start” keys to zoom into a nucleotide, at the finest possible resolution. Optionally, define “stop”.
 
 
-## URL parameters
+## [URL parameters](#table-of-contents)
 
 Example:
 
@@ -172,7 +186,7 @@ Will change the default position.
 
 To highlight the given regions. [[Requirements defined here](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
 
-## Genome browser API
+## [Genome browser API](#table-of-contents)
 
 By executing “runproteinpaint()” in your embedding code, it will return a promise and resolve to an object with the attribute “block”. The block attribute is the genome browser object which provides the following methods so you can manipulate the genome browser through your code.
 
@@ -229,7 +243,7 @@ All the other tracks of the same type will be turned hidden.
     })
 
 
-## Gene view
+## [Gene view](#table-of-contents)
 
 **`Defining a gene`**
 
@@ -336,7 +350,7 @@ If set to true, will hide all legends when showing a gene (mutation class, mutat
 
 If set to true, will hide the dataset buttons next to the “Zoom IN” button on the top row.
 
-## GenomePaint
+## [GenomePaint](#table-of-contents)
 
 GenomePaint is a type of track that can function in both genome browser and gene view. [Learn more](https://viz.stjude.cloud/tools/genomepaint).
 
@@ -508,11 +522,11 @@ Using a custom dataset (to add example):
       ]
     }
 
-## Prediction of motif change caused by mutation
+## [Prediction of motif change caused by mutation](#table-of-contents)
 
 Refer to the [fimo API](https://docs.google.com/document/d/1bxZayscFHnFQIbVJgOiKALOyFmVThZ_0QsJ8iyizVAo/edit?usp=sharing).
 
-## Differential gene expression viewer
+## [Differential gene expression viewer](#table-of-contents)
 
 **`mavolcanoplot:{}`**
 
@@ -541,7 +555,7 @@ The bigWig format file must be named as following to be recognized:
 * *.posStrand.bw
 * *.negStrand.bw
 
-## Fusion editor
+## [Fusion editor](#table-of-contents)
 
 **`fusioneditor:{}`**
 Will launch the [Fusion Editor](https://drive.google.com/open?id=1DRVzE_WenG490eRYB7VGFOygtSqtF5L97rhK0HOUCNY), value is an object, keys:
@@ -558,7 +572,7 @@ Will launch the [Fusion Editor](https://drive.google.com/open?id=1DRVzE_WenG490e
 Example:
 [https://proteinpaint.stjude.org/examples/fusioneditor.html](https://proteinpaint.stjude.org/examples/fusioneditor.html)
 
-## Study view
+## [Study view](#table-of-contents)
 
 **`studyview:{}`**
 (this part is being updated)
@@ -588,7 +602,7 @@ Loads a study view from a server-side JSON file.
 Value is the JSON file path starting from <TP> path.
 [Visit here for JSON file format](https://drive.google.com/open?id=121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE)
 
-## Other parameters
+## [Other parameters](#table-of-contents)
 
 **`base_zindex:100`**
 
@@ -628,7 +642,7 @@ An array of strings, each referring to the type of error message to suppress. Th
 * (may add to this list)
 
 
-## App Instance Tracking
+## [App Instance Tracking](#table-of-contents)
 
 A runproteinpaint() call will return the main Proteinpaint app instance that was created for rendering tracks in that function call. Besides the main app instance, separate renderer app instances may be created for each track or view, and these renderer instances are tracked in instanceTracker.
 
