@@ -5,6 +5,8 @@
 * [Quick start](#Quick-start)
 * [Required parameters](#Required-parameters)
 * [Genome browser view](#Genome-browser-view)
+  * [URL parameters](#URL-parameters)
+  * [Genome browser API](#Genome-browser-API)
 * [Gene view](#Gene-view)
 * [GenomePaint](#GenomePaint)
 * [Prediction of motif change caused by mutation](#Prediction-of-motif-change-caused-by-mutation)
