@@ -14,6 +14,10 @@
 * [Other parameters](#Other-parameters)
 * [App Instance Tracking](#App-Instance-Tracking)
 
+
+
+
+
 ## [Quick start](#table-of-contents)
 Create an HTML file with following content and display it in the web browser to see embedding in action:
 
