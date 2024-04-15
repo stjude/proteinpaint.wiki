@@ -61,7 +61,7 @@ Create an HTML file with following content and display it in the web browser to 
     </html>
 
 
-View this example live at [https://proteinpaint.stjude.org/examples/bigwig.html](https://proteinpaint.stjude.org/examples/bigwig.html)
+View this example live at [https://proteinpaint.stjude.org/?appcard=bigwig](https://proteinpaint.stjude.org/?appcard=bigwig)
 
 The JavaScript function `runproteinpaint()` accepts an object as input, which contains key-value pairs to do many things such as launching components and customizing looks.
 
@@ -112,7 +112,7 @@ Name of the reference genome
 	]
     })
 
-View this example live at [https://proteinpaint.stjude.org/examples/bigwig.html](https://proteinpaint.stjude.org/examples/bigwig.html) 
+View this example live at [https://proteinpaint.stjude.org/?appcard=bigwig](https://proteinpaint.stjude.org/?appcard=bigwig). Click on Examples and click on the Code button. 
 
 **`block:true`**
 
@@ -173,7 +173,6 @@ Note that the genome browser will force a minimum 400 bp range centered on the i
 `positionbygene:'crebbp'`
 
 A gene name or RefSeq accession may be given instead of “position” (genomic coordinate). Gene name is case insensitive.
-TODO support in URL parameter
 
 `chr:'chr?',start:12345,`
 
@@ -197,6 +196,8 @@ Will change the default position.
 **`hlregion=region1,region2,...`**
 
 To highlight the given regions. [Requirements defined here](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
+
+For more information about URL parameters, please [refer to the wiki page.](https://github.com/stjude/proteinpaint/wiki/URL-parameters)
 
 ## [Genome browser API](#table-of-contents)
 
