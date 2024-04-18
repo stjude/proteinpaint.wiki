@@ -72,5 +72,9 @@ Notes:
 * Interactions can be intra- or inter-chromosomal.
 * Genomic positions are 1-based. Start and stop can be the same position.
 
+# Running the Hi-C track
+## From a URL
+Please see the [Hi-C URL parameter documentation](https://github.com/stjude/proteinpaint/wiki/URL-parameters#hi-c). All URL parameters are documented on [this wiki page](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
+
 
 
