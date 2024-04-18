@@ -1,5 +1,7 @@
 Page under development
 
+For examples of the Hi-C track, please visit the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic) on our homepage.
+
 # Track data formats
 A genomic interaction track can draw data from one of three sources:
 1. Juicebox *.hic file, for Hi-C experiments. [Learn about juicebox](https://github.com/theaidenlab/Juicebox)
