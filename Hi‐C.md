@@ -1,5 +1,3 @@
-Page under development
-
 For examples of the Hi-C track, please visit the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic) on our homepage.
 
 # Track data formats
