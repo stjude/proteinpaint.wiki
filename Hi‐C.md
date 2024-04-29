@@ -75,6 +75,15 @@ Notes:
 * Genomic positions are 1-based. Start and stop can be the same position.
 
 # Running the Hi-C track
+## From user interface
+* Navigate to the [ProteinPaint homepage](https://proteinpaint.stjude.org/)
+* Select the appropriate genome assembly from the drop down in the header. Click on the genome browser button to the right. 
+* Click “Tracks” > “Add custom track” > “Interaction”
+* Select your data type from the radio buttons. Then fill in required information to add the track and display
+
+## Embedded in website
+Please see the examples in the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic). Click on the Code button to see the `runproteinpaint()` call. Please see [the documentation on embedding](https://github.com/stjude/proteinpaint/wiki/Embedding) for more information.
+
 ## From a URL
 Please see the [Hi-C URL parameter documentation](https://github.com/stjude/proteinpaint/wiki/URL-parameters#hi-c). All URL parameters are documented on [this wiki page](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
 
