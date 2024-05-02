@@ -126,10 +126,17 @@ Example: [https://proteinpaint.stjude.org/?block=on&genome=hg19&bigwigfile=BigWi
 `mds3bcffile=name,path/to/file.vcf.gz`
 
 
-Provide one or more bgzipped and tabix-indexed BCF tracks. Requires [VCF 4.2 format](https://samtools.github.io/hts-specs/VCFv4.2.pdf). Each in the form of “name,path-or-url”, all joined by commas.
+Provide one bgzipped and tabix-indexed BCF tracks. Requires [VCF 4.2 format](https://samtools.github.io/hts-specs/VCFv4.2.pdf). Each in the form of “name,path-or-url”, all joined by commas.
 
 
 Example: https://proteinpaint.stjude.org/?genome=hg38&gene=kras&mds3bcffile=custom,hg38/clinvar.hg38.bcf.gz
+
+`mds3bcfurl=name,http://host/path/file.gz,http://host/path2/file.gz.csi`
+
+Provide one above-mentioned bcf file that is remotely hosted. The index file URL is optional and only required when it's hosted from a different place.
+
+
+Example: https://proteinpaint.stjude.org/?genome=hg38&gene=p53&mds3bcfurl=remote,https://proteinpaint.stjude.org/ppdemo/hg38/bcf/test.bcf.gz
 
 
 <br>
