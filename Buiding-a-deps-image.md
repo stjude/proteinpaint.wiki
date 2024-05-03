@@ -1,5 +1,3 @@
-# Buiding a deps image
-
 The deps image is placed in:
 `proteinpaint/container/deps`
 
