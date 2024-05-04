@@ -53,6 +53,40 @@ cd container
 ```
 It requires minimal `serverconfig.json` in the container dir.
 
+Example minimal serverconfig.json in the container dir
+```json
+{
+   "tpmasterdir": "...",
+   "port": 3000,
+   "genomes": [
+      {
+         "name": "hg19",
+         "species": "human",
+         "file": "./genome/hg19.js",
+         "datasets": [
+            {
+               "name": "ClinVar",
+               "jsfile": "./dataset/clinvar.hg19.js"
+            }
+         ]
+      },
+      {
+         "name": "hg38",
+         "species": "human",
+         "file": "./genome/hg38.js",
+         "datasets": [
+            {
+               "name": "ClinVar",
+               "jsfile": "./dataset/clinvar.hg38.js"
+            }
+         ]
+      }
+   ],
+   "backend_only": false,
+   "URL": "http://localhost:3456"
+}
+```
+
 In case everything works as expected locally, release a new deps image using [CI action. ](https://github.com/stjude/proteinpaint/actions/workflows/CD-publish-deps-image.yml):
 
 In case the build is successful, update the  
