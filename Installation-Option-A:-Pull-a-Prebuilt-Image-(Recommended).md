@@ -1,7 +1,9 @@
-This may be the easiest option to get started. However, it may require more Docker know-how
+This may be the easiest option to get started. However, it may require more Docker know-how.
 for customization.
 
 ### Installation
+
+Make sure, the docker client is running.
 
 ```bash
 TAG=latest # can change to a version number like 2.11.2
