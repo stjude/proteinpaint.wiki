@@ -13,7 +13,6 @@ docker pull $IMAGE_NAME
 # download the run helper scripts
 wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/run.sh
 wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/validateConfig.js
-wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/verify.js
 chmod a+x *
 
 ```
