@@ -13,6 +13,7 @@ docker pull $IMAGE_NAME
 # download the run helper scripts
 wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/run.sh
 wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/createPPNetwork.sh
+wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/verify.sh
 wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/validateConfig.js
 chmod a+x *
 
