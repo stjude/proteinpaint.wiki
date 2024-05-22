@@ -29,20 +29,12 @@ Test serverconfig.json
         {
            "name": "hg19",
            "species": "human",
-           "file": "./genome/hg19.js",
-           "blat": {
-              "host": "127.0.0.1",
-              "port": "1235"
-           }
+           "file": "./genome/hg19.js"
         },
         {
            "name": "hg38",
            "species": "human",
-           "file": "./genome/hg38.js",
-           "blat": {
-              "host": "127.0.0.1",
-              "port": "1235"
-           }
+           "file": "./genome/hg38.js"
         }
      ],
      "tpmasterdir": "path/to/tp_dir_path",
