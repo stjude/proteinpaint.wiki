@@ -19,7 +19,7 @@ wget https://raw.githubusercontent.com/stjude/proteinpaint/master/utils/public-s
 chmod a+x *
 ```
 
-Download support files (such as appropriate reference genome files) using the command ./public-support-files-download.sh 
+Download support files (such as appropriate reference genome files) using the command `./public-support-files-download.sh`. 
 
 ### Usage
 To test, make sure that your current working directory has
