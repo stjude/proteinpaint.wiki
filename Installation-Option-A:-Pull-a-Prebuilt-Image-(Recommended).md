@@ -23,15 +23,9 @@ Download support files (such as appropriate reference genome files) using the co
 
 Test serverconfig.json
 ```
-{
-     "debugmode": true,
-     "features": {
-        "bamScoreJsPlot": true,
-        "bamScoreRplot": true,
-        "indel_read_alignment_scores": false,
-        "bigwig_rust": true
-      },
-      "genomes": [
+  {
+       "debugmode": true,
+       "genomes": [
         {
            "name": "hg19",
            "species": "human",
