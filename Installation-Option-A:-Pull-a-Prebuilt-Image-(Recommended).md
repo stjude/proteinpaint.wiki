@@ -40,8 +40,8 @@ Test serverconfig.json
           "datasets": []
        }
     ],
-    "tpmasterdir": "/Users/rpaul1/pp_data",
-    "cachedir": "/Users/rpaul1/pp_data/gdc_bams",
+    "tpmasterdir": "/path/to/tp_dir",
+    "cachedir": "/path/to/cache_dir",
     "URL": "http://localhost:3456",
     "gfClient": "/home/root/pp/tools/gfClient",
     "port": 3000,
