@@ -21,6 +21,45 @@ chmod a+x *
 
 Download support files (such as appropriate reference genome files) using the command `./public-support-files-download.sh`. 
 
+Test serverconfig.json
+```
+{
+     "debugmode": true,
+     "features": {
+        "bamScoreJsPlot": true,
+        "bamScoreRplot": true,
+        "indel_read_alignment_scores": false,
+        "bigwig_rust": true
+      },
+      "genomes": [
+        {
+           "name": "hg19",
+           "species": "human",
+           "file": "./genome/hg19.js",
+           "blat": {
+              "host": "127.0.0.1",
+              "port": "1235"
+           }
+        },
+        {
+           "name": "hg38",
+           "species": "human",
+           "file": "./genome/hg38.js",
+           "blat": {
+              "host": "127.0.0.1",
+              "port": "1235"
+           }
+        }
+     ],
+     "tpmasterdir": "path/to/tp_dir_path",
+     "cachedir": "path/to/tp_dir_cache",
+     "port": 3000,
+     "URL": "http://localhost:3456",
+     "backend_only": false
+  }
+```
+
+
 ### Usage
 To test, make sure that your current working directory has
 - a serverconfig.json which has
