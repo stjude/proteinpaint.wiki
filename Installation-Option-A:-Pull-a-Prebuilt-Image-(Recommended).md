@@ -15,16 +15,18 @@ wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/run.
 wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/createPPNetwork.sh
 wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/verify.sh
 wget https://raw.githubusercontent.com/stjude/proteinpaint/master/container/validateConfig.js
+wget https://raw.githubusercontent.com/stjude/proteinpaint/master/utils/public-support-files-download.sh
 chmod a+x *
-
 ```
+
+Download support files (such as appropriate reference genome files) using the command ./public-support-files-download.sh 
 
 ### Usage
 To test, make sure that your current working directory has
 - a serverconfig.json which has
   - a `tpmasterdir` entry, for the absolute path to the data directory
   - a `"URL": "http://localhost:[PORT]"` entry (default PORT=3456, can be set to any valid, non-conflicting numeric port value)
-- an optional dataset folder, containing js files of any serverconfig.genomes.datasets[] entryvthat is not already included in proteinpaint/server/dataset 
+- an optional dataset folder, containing js files of any serverconfig.genomes.datasets[] entryvthat is not already included in proteinpaint/server/dataset   
 
 ```bash
 ./run.sh $IMAGE_NAME
