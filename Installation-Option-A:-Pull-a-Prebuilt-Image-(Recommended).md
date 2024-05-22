@@ -23,26 +23,30 @@ Download support files (such as appropriate reference genome files) using the co
 
 Test serverconfig.json
 ```
-  {
-       "debugmode": true,
-       "genomes": [
-        {
-           "name": "hg19",
-           "species": "human",
-           "file": "./genome/hg19.js"
-        },
-        {
-           "name": "hg38",
-           "species": "human",
-           "file": "./genome/hg38.js"
-        }
-     ],
-     "tpmasterdir": "path/to/tp_dir_path",
-     "cachedir": "path/to/tp_dir_cache",
-     "port": 3000,
-     "URL": "http://localhost:3456",
-     "backend_only": false
-  }
+{
+    "debugmode": true,
+    "defaultgenome": "hg38",
+    "genomes": [
+       {
+          "name": "hg19",
+          "species": "human",
+          "file": "./genome/hg19.js",
+          "datasets": []
+       },
+       {
+          "name": "hg38",
+          "species": "human",
+          "file": "./genome/hg38.js",
+          "datasets": []
+       }
+    ],
+    "tpmasterdir": "/Users/rpaul1/pp_data",
+    "cachedir": "/Users/rpaul1/pp_data/gdc_bams",
+    "URL": "http://localhost:3456",
+    "gfClient": "/home/root/pp/tools/gfClient",
+    "port": 3000,
+    "backend_only": false
+}
 ```
 
 
