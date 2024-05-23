@@ -107,7 +107,7 @@ Notes:
 ## [Embedded in website](#table-of-contents)
 Please see the examples in the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic). Click on the Code button to see the `runproteinpaint()` call. Please see [the documentation on embedding](https://github.com/stjude/proteinpaint/wiki/Embedding) for more information.
 
-## [From a URL](#table-of-contents)
+## From a URL
 Please see the [Hi-C URL parameter documentation](https://github.com/stjude/proteinpaint/wiki/URL-parameters#hi-c). All URL parameters are documented on [this wiki page](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
 
 ## [runproteinpaint function](#table-of-contents)
