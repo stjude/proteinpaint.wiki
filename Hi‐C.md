@@ -8,7 +8,7 @@
 
 * [Embedded in website](#Embedded-in-website) 
 
-* [runproteinpaint function](runproteinpaint-function)
+* [runproteinpaint function](#runproteinpaint-function)
 
 * [Parameters](#Parameters)
 
