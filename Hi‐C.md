@@ -106,7 +106,7 @@ The `runproteinpaint()` function in ProteinPaint is used to create different vie
 
 
 
-<img width="1571" alt="Screenshot 2024-05-23 at 7 01 26 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/7e459cbd-dffc-46b0-982a-d55d18e12523">
+<img width="1559" alt="Screenshot 2024-05-23 at 7 01 26 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/49d29f4d-1220-4759-b461-f9cc3dac0539">
 
 
 
@@ -120,7 +120,8 @@ The `runproteinpaint()` function in ProteinPaint is used to create different vie
 });
 
 
-<img width="1020" alt="Screenshot 2024-05-23 at 7 02 10 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/0eed0e1c-4245-4e45-9bf4-b4f04aa37769">
+<img width="1015" alt="Screenshot 2024-05-23 at 7 02 10 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/d9df8fa6-f6b1-47c2-b098-635e3c8ad565">
+
 
 
 
@@ -132,7 +133,8 @@ The `runproteinpaint()` function in ProteinPaint is used to create different vie
     }
 });
 
-<img width="1397" alt="Screenshot 2024-05-23 at 7 02 48 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/4643b90b-cb17-454c-b18e-9c42c21babad">
+<img width="1382" alt="Screenshot 2024-05-23 at 7 02 48 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/c61993b0-4a1e-48b0-955a-7dac8200c566">
+
 
 
 
