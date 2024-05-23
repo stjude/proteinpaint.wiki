@@ -1,10 +1,10 @@
 # Table of Contents
 
-Track data formats
+* [Track data formats](#track-data-formats)
 
-Juicebox Hi-C
+* [Juicebox Hi-C](#juicebox-Hi-C)
 
-BED-like file
+* [BED-like file](#BED-like file)
 
 Embedded in website
 
@@ -25,13 +25,13 @@ User interface
 
 For examples of the Hi-C track, please visit the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic) on our homepage.
 
-## Track data formats
+## [Track data formats](#table-of-contents)
 A genomic interaction track can draw data from one of three sources:
 1. Juicebox *.hic file, for Hi-C experiments. [Learn about juicebox](https://github.com/theaidenlab/Juicebox)
 2. BED file, compressed and indexed
 3. Copy-paste text data
 
-## Juicebox Hi-C
+## [Juicebox Hi-C](#table-of-contents)
 This is a required data format for Hi-C interaction matrix information. The resulting file (*.hic) is a binary file. The file can be hosted using a publicly-accessible URL, or under the <TP> directory of the ProteinPaint server.
 
 ## BED-like file
@@ -104,13 +104,13 @@ Notes:
 * Click “Tracks” > “Add custom track” > “Interaction”
 * Select your data type from the radio buttons. Then fill in required information to add the track and display
 
-## Embedded in website
+## [Embedded in website](#table-of-contents)
 Please see the examples in the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic). Click on the Code button to see the `runproteinpaint()` call. Please see [the documentation on embedding](https://github.com/stjude/proteinpaint/wiki/Embedding) for more information.
 
-## From a URL
+## [From a URL](#table-of-contents)
 Please see the [Hi-C URL parameter documentation](https://github.com/stjude/proteinpaint/wiki/URL-parameters#hi-c). All URL parameters are documented on [this wiki page](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
 
-## runproteinpaint() function
+## [runproteinpaint() function](#table-of-contents)
 
 The `runproteinpaint()` function in ProteinPaint is used to create different views of genomic data. Here's how you can create the genome (whole genome), chromosome pair (intra or inter-chromosomal), and detailed views (zoomed-in views of chromosome pair):
 
@@ -171,7 +171,7 @@ runproteinpaint({
 Please replace 'hg19', 'chr1', 'chr2', and the start and stop positions with the actual values for your data. Also, remember to include any other necessary parameters for your specific use case.
 
 
-### Parameters: 
+### [Parameters](#table-of-contents) 
 
 `parseurl`: This is a boolean value that determines whether ProteinPaint should parse the URL for parameters. If set to true, ProteinPaint will look for parameters in the URL.
 
@@ -199,7 +199,7 @@ Here's a brief explanation of these two options:
 
 
 
-## User interface:
+## [User interface](#table-of-contents)
 
 ### ProteinPaint Hi-C Data Visualization Tutorial
 This tutorial will guide you through the process of visualizing Hi-C data using the ProteinPaint tool. We will be using the following URL for this tutorial:
