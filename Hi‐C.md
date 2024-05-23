@@ -4,15 +4,15 @@
 
 * [Juicebox Hi-C](#juicebox-Hi-C)
 
-* [BED-like file](#BED-like file)
+* [BED-like file](#BED-like-file)
 
-Embedded in website
+* [Embedded in website](#Embedded-in-website) 
 
-runproteinpaint() function
+* [runproteinpaint function](runproteinpaint-function)
 
-Parameters
+* [Parameters](#Parameters)
 
-User interface
+* [User interface](#User-interface)
 
 
 
@@ -110,7 +110,7 @@ Please see the examples in the [Hi-C card](https://proteinpaint.stjude.org/?appc
 ## [From a URL](#table-of-contents)
 Please see the [Hi-C URL parameter documentation](https://github.com/stjude/proteinpaint/wiki/URL-parameters#hi-c). All URL parameters are documented on [this wiki page](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
 
-## [runproteinpaint() function](#table-of-contents)
+## [runproteinpaint function](#table-of-contents)
 
 The `runproteinpaint()` function in ProteinPaint is used to create different views of genomic data. Here's how you can create the genome (whole genome), chromosome pair (intra or inter-chromosomal), and detailed views (zoomed-in views of chromosome pair):
 
