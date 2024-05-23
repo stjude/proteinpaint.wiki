@@ -1,6 +1,31 @@
+# Table of Contents
+
+Track data formats
+
+Juicebox Hi-C
+
+BED-like file
+
+Embedded in website
+
+runproteinpaint() function
+
+Parameters
+
+User interface
+
+
+
+
+
+
+
+
+***
+
 For examples of the Hi-C track, please visit the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic) on our homepage.
 
-# Track data formats
+## Track data formats
 A genomic interaction track can draw data from one of three sources:
 1. Juicebox *.hic file, for Hi-C experiments. [Learn about juicebox](https://github.com/theaidenlab/Juicebox)
 2. BED file, compressed and indexed
@@ -93,17 +118,17 @@ The `runproteinpaint()` function in ProteinPaint is used to create different vie
 
 
 ```
-    runproteinpaint({
-    holder: document.getElementById('aaa'),
-    parseurl: true,
-    noheader: true,
-    hic: {
+runproteinpaint({
+  holder: document.getElementById('aaa'),
+  parseurl: true,
+  noheader: true,
+  hic: {
         genome: 'hg19',
         file: "proteinpaint_demo/hg19/hic/hic_demo.hic",
         enzyme:"MboI"
     }
 });
-
+```
 
 
 <img width="1294" alt="Screenshot 2024-05-23 at 7 01 26 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/4cb99e37-ff9d-4278-b24f-01e1311d84b0">
@@ -121,7 +146,7 @@ The `runproteinpaint()` function in ProteinPaint is used to create different vie
     }
 });
 ```
-```
+
 
 
 <img width="743" alt="Screenshot 2024-05-23 at 7 02 10 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/ad886682-298a-4149-83c7-546eeba721b1">
