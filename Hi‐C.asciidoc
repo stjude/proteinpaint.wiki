@@ -197,4 +197,5 @@ When you click on a specific region in the Chromosomal View, the visualization w
 ### Step 6: Interacting with the Visualization (Detailed view)
 From the Detailed View, you can switch to the Horizontal View. This view provides a linear, horizontal representation of the genomic region, which can be useful for seeing the distribution of interactions along the length of the region. The resolution of the view can be adjusted and it goes up to Fragments. You can also use the options in the user interface to adjust the view, normalization method, matrix type, min and max cut off and values arc view.
 
+<img width="1271" alt="Screenshot 2024-05-23 at 8 42 24 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/71e91fbf-95d2-4404-90a1-10f6e3abd7ba">
 
