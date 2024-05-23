@@ -92,7 +92,7 @@ The `runproteinpaint()` function in ProteinPaint is used to create different vie
 1. `Genome View`: To create a genome view, you need to specify the genome parameter in the hic object. The genome parameter should be set to the genome version you want to visualize (e.g., 'hg19').
 
 
-
+```
     runproteinpaint({
     holder: document.getElementById('aaa'),
     parseurl: true,
@@ -104,6 +104,8 @@ The `runproteinpaint()` function in ProteinPaint is used to create different vie
     }
 });
 
+
+
 <img width="1294" alt="Screenshot 2024-05-23 at 7 01 26 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/4cb99e37-ff9d-4278-b24f-01e1311d84b0">
 
 
@@ -112,13 +114,14 @@ The `runproteinpaint()` function in ProteinPaint is used to create different vie
 
 2. `Chromosome pair View`: To create a Chromosome pair view, you need to specify the position1 and position2 parameters in the hic object. These parameters should be set to the chromosome pairs you want to visualize (e.g., 'chr1' and 'chr2'). 
 
-
+```
     hic: {
         position1: 'chr1',
         position2: 'chr2'
     }
 });
-
+```
+```
 
 
 <img width="743" alt="Screenshot 2024-05-23 at 7 02 10 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/ad886682-298a-4149-83c7-546eeba721b1">
@@ -127,11 +130,13 @@ The `runproteinpaint()` function in ProteinPaint is used to create different vie
 
 3. `Detailed View`: To create a detailed view, you need to specify the position1 and position2 parameters in the hic object with the start and stop positions of the regions you want to visualize on each chromosome.
 
+```
     hic: {
         position1: "chr8:125470045-130470044",
         position2: "chr4:172643663-177643662"
     }
 });
+```
 
 
 <img width="1115" alt="Screenshot 2024-05-23 at 7 02 48 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/e25d1d11-e5f3-4914-8a31-ecf87d213366">
