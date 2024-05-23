@@ -85,5 +85,114 @@ Please see the examples in the [Hi-C card](https://proteinpaint.stjude.org/?appc
 ## From a URL
 Please see the [Hi-C URL parameter documentation](https://github.com/stjude/proteinpaint/wiki/URL-parameters#hi-c). All URL parameters are documented on [this wiki page](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
 
+## runproteinpaint() function
+
+The `runproteinpaint()` function in ProteinPaint is used to create different views of genomic data. Here's how you can create the genome (whole genome), chromosome pair (intra or inter-chromosomal), and detailed views (zoomed-in views of chromosome pair):
+
+1. `Genome View`: To create a genome view, you need to specify the genome parameter in the hic object. The genome parameter should be set to the genome version you want to visualize (e.g., 'hg19').
+
+
+
+    runproteinpaint({
+    holder: document.getElementById('aaa'),
+    parseurl: true,
+    noheader: true,
+    hic: {
+        genome: 'hg19',
+        file: "proteinpaint_demo/hg19/hic/hic_demo.hic",
+        enzyme:"MboI"
+    }
+});
+
+
+
+<img width="1571" alt="Screenshot 2024-05-23 at 7 01 26 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/7e459cbd-dffc-46b0-982a-d55d18e12523">
+
+
+
+2. `Chromosome pair View`: To create a Chromosome pair view, you need to specify the position1 and position2 parameters in the hic object. These parameters should be set to the chromosome pairs you want to visualize (e.g., 'chr1' and 'chr2'). 
+
+
+    hic: {
+        position1: 'chr1',
+        position2: 'chr2'
+    }
+});
+
+
+<img width="1020" alt="Screenshot 2024-05-23 at 7 02 10 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/0eed0e1c-4245-4e45-9bf4-b4f04aa37769">
+
+
+
+3. `Detailed View`: To create a detailed view, you need to specify the position1 and position2 parameters in the hic object with the start and stop positions of the regions you want to visualize on each chromosome.
+
+    hic: {
+        position1: "chr8:125470045-130470044",
+        position2: "chr4:172643663-177643662"
+    }
+});
+
+<img width="1397" alt="Screenshot 2024-05-23 at 7 02 48 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/4643b90b-cb17-454c-b18e-9c42c21babad">
+
+
+
+Please replace 'hg19', 'chr1', 'chr2', and the start and stop positions with the actual values for your data. Also, remember to include any other necessary parameters for your specific use case.
+
+
+### Parameters: 
+
+`parseurl`: This is a boolean value that determines whether ProteinPaint should parse the URL for parameters. If set to true, ProteinPaint will look for parameters in the URL.
+
+`noheader`: This is a boolean value that determines whether ProteinPaint should display a header. If set to true, no header will be displayed.
+
+`hic`: This is an object that contains parameters for the Hi-C data visualization.
+
+`genome`: This is the genome version to be visualized. Common values include 'hg19', 'hg38', etc.
+
+`file`: This is the path to the Hi-C data file. The file path must be under the 'tp' folder. For example, "tp/proteinpaint_demo/hg19/hic/hic_demo.hic". Alternatively, you can provide the Hi-C data via a URL. To do this, replace the file property with a url property, and set its value to the URL of the Hi-C data.
+
+
+`enzyme`: This is the restriction enzyme used in the Hi-C experiment. Common values include 'MboI', 'HindIII', 'NcoI', 'NlaIII', etc. The available enzymes depend on the data in your Hi-C file.
+
+`position1` and `position2`: These are the regions to be visualized. They should be in the format "chr:start-stop", where "chr" is the chromosome, and "start" and "stop" are the start and stop positions of the region.
+
+The `state argument` in the runproteinpaint() function is an object that allows you to specify the initial state of the ProteinPaint visualization. This includes settings for the `normalization method (nmeth)` and the `matrix type (matrixType)`, among other options.
+
+Here's a brief explanation of these two options:
+
+
+`nmeth`: This option allows you to specify the normalization method to be used for the Hi-C data. The value should be a string that matches one of the available normalization methods in ProteinPaint. Common values include 'NONE', 'VC', 'VC_SQRT', 'KR', etc. The default value is 'NONE', which means no normalization is applied.
+
+`matrixType`: This option allows you to specify the type of matrix to be used for the Hi-C data. The value should be a string that matches one of the available matrix types in ProteinPaint. Common values include 'observed', 'oe', 'expected', etc. The default value is 'observed'.
+
+
+
+## User interface:
+
+### ProteinPaint Hi-C Data Visualization Tutorial
+This tutorial will guide you through the process of visualizing Hi-C data using the ProteinPaint tool. We will be using the following URL for this tutorial:
+
+### Step 1: Accessing the Visualization
+Open the above URL in your web browser. This will take you directly to a specific Hi-C data visualization on the ProteinPaint tool. The parameters for this visualization are specified in the URL.
+
+### Step 2: Understanding the URL Parameters
+The URL contains several parameters that define the visualization:
+
+genome=hg19: This sets the genome version to 'hg19'.
+hicfile=files/hg19/nbl-hic/hic_NB69.inter.hic: This sets the path to the Hi-C data file.
+enzyme=MboI: This sets the restriction enzyme used in the Hi-C experiment to 'MboI'.
+
+### Step 3: Exploring the User Interface
+Once the page is loaded, you will see a whole-genome view of the Hi-C data. This view shows the interaction frequencies between different regions of the genome.
+
+### Step 4: Interacting with the Visualization (Genome view)
+You can interact with this visualization by clicking on different parts of it. Clicking on a specific region will zoom in on that region and show a more detailed view of the interaction frequencies. This can be either an inter-chromosomal view (showing interactions between different chromosomes) or an intra-chromosomal view (showing interactions within the same chromosome).
+
+
+### Step 5: Interacting with the Visualization (Chromosomal view)
+When you click on a specific region in the Chromosomal View, the visualization will switch to the Detailed View. This view provides a more detailed look at the interactions within the selected region. In the Detailed View, you can see the specific interactions between different parts of the selected region. You can also use the options in the user interface to adjust the view, normalization method, matrix type, and min and max cut off values.
+
+### Step 6: Interacting with the Visualization (Detailed view)
+From the Detailed View, you can switch to the Horizontal View. This view provides a linear, horizontal representation of the genomic region, which can be useful for seeing the distribution of interactions along the length of the region. The resolution of the view can be adjusted and it goes up to Fragments. You can also use the options in the user interface to adjust the view, normalization method, matrix type, min and max cut off and values arc view.
 
 
