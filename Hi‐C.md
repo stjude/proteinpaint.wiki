@@ -34,7 +34,7 @@ A genomic interaction track can draw data from one of three sources:
 ## [Juicebox Hi-C](#table-of-contents)
 This is a required data format for Hi-C interaction matrix information. The resulting file (*.hic) is a binary file. The file can be hosted using a publicly-accessible URL, or under the <TP> directory of the ProteinPaint server.
 
-## BED-like file
+## [BED-like file](#table-of-contents)
 Example: 
 ```
 chr1    713192  714392  chr1    1091970 1094482 1
