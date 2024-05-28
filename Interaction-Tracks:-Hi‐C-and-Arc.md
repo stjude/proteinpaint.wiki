@@ -194,7 +194,7 @@ In the tracks array, add an object with the `hicstraw` type. Unlike the example 
 ### App
 Please see examples from the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic) by clicking the `Code` button. 
 
-`hic:{...}`: This argument launches the hic app with the genome, chromosome, and detail views. Note the track code is launched from the `tklst` argument. 
+`hic:{...}`: This argument launches the hic app with the genome, chromosome, and detail views. 
 
 `.genome`: This is the genome version to be visualized. Common values include 'hg19', 'hg38', etc.
 
