@@ -8,7 +8,7 @@
 
 * [Embedded in website](#Embedded-in-website) 
 
-* [Parameters](#Parameters)
+* [Runproteinpaint Parameters](#Runproteinpaint-Parameters)
 
 * [User interface](#User-interface)
 
@@ -23,10 +23,10 @@ A genomic interaction track can draw data from one of three sources:
 3. Copy-paste text data
 
 ## [Juicebox Hi-C](#table-of-contents)
-This is a required data format for Hi-C interaction matrix information. The resulting file (*.hic) is a binary file. The file can be hosted using a publicly-accessible URL, or under the <TP> directory of the ProteinPaint server.
+This is a required data format for Hi-C interaction matrix information. The resulting file (*.hic) is a binary file. The file can be hosted using a publicly-accessible URL, or under the <TP> directory of the ProteinPaint server. Please note an Arc track can also be created from a .hic file. 
 
 ## [BED-like file](#table-of-contents)
-Create a bed-like file to display the arc track. 
+Create a bed-like file to display the Arc track. 
 Example: 
 ```
 chr1    713192  714392  chr1    1091970 1094482 1
@@ -65,7 +65,7 @@ This generates two files, “sortedfile.gz” and “sortedfile.gz.tbi”.
 To host this track, put both files under the same directory on a web server and obtain URL to the .gz file. Alternatively, put both files under the <TP> directory of the ProteinPaint server and obtain path to the .gz file.
 
 ## Text data, copy & paste
-Data can also be copied and pasted via the genome browser. Click on Tracks -> Add custom Track -> Interaction
+Data can also be copied and pasted via the genome browser to create an Arc track. Click on Tracks -> Add custom Track -> Interaction
 Example: 
 ```
 chr5	98725000	98750000	chr5	99675000	99700000	0,255,255	12.0
@@ -104,7 +104,7 @@ Please see the [Hi-C URL parameter documentation](https://github.com/stjude/prot
 Please see the examples in the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic). Click on the Code button to see the `runproteinpaint()` call. Please see [the documentation on embedding](https://github.com/stjude/proteinpaint/wiki/Embedding) for more information. 
 
 ### Genome View 
-To create a genome view, specify the genome parameter in the hic object. The genome parameter should be set to the genome version matching the reference in the file (e.g., 'hg19').
+To create a genome view, specify the genome parameter in the hic object (see code below). The genome parameter should be set to the genome version matching the reference in the file (e.g., 'hg19').
 
 
 ```
@@ -157,7 +157,42 @@ Example:
 <img width="1115" alt="Screenshot 2024-05-23 at 7 02 48 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/e25d1d11-e5f3-4914-8a31-ecf87d213366">
 
 
-### [Parameters](#table-of-contents) 
+## [Runproteinpaint Parameters](#table-of-contents) 
+
+### Track
+Please see examples from the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic) and [Arc Track card](https://proteinpaint.stjude.org/?appcard=arc) by clicking the `Code` button. 
+
+_Hic:_
+In the `tracks` array, add an object with the `hicstraw` type. See a description of the available arguments in the example below:
+```
+{
+    type: "hicstraw", //Required. 
+    file: "proteinpaint_demo/hg19/hic/hic_demo.hic", //Either .file or .url must be present to fun the track
+    name: "Hi-C Demo", //Optional. The track name to show to the left
+    percentile_max: 95, //Optional. Determines the maximum value to display as a percentile of the data.
+    mincutoff: 1, // Optional. The minimum value to show.
+    pyramidup: 1, //Optional. 1 or true indicates points the heatmap up. 0 or false points the heatmap down.
+    enzyme: "MboI", //Optional. Choose a restriction enzyme
+    normalizationmethod: "VC" //Optional. Choose a normalization method present in the file
+}
+```
+
+_Arc:_
+In the tracks array, add an object with the `hicstraw` type. Unlike the example above, include `mode_arc:true` and `mode_hm:false` in the object. Here's an example:
+```
+{
+    type: "hicstraw",
+    bedfile: "proteinpaint_demo/hg19/arc/mango.gz",
+    name: "Arc Track Demo",
+    percentile_max: 99,
+    mode_arc: true,
+    mode_hm: false
+}
+```
+
+
+### App
+Please see examples from the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic) by clicking the `Code` button. 
 
 `hic:{...}`: This argument launches the hic app with the genome, chromosome, and detail views. Note the track code is launched from the `tklst` argument. 
 
