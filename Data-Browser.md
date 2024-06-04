@@ -1,6 +1,4 @@
-This document describes the function, and usage of the data browser UI app. The UI is designed to validate data architecture and values for custom cohorts.
-
-** Only the data dictionary is available at this time. Additional data types will be added in increments. **
+The Data Browser UI is designed to validate data architecture and values for custom cohorts.
 
 # File Formats
 The data browser UI accepts user inputs for a data dictionary.
@@ -9,8 +7,9 @@ The data browser UI accepts user inputs for a data dictionary.
 The data dictionary section produces the tree of terms from either a phenotree or simplified dictionary format. The app auto detects the format. 
 
 Data requirements for both formats: 
-All term_ids must be unique
-Terms must not appear in different levels of the same parent branch. For example in the phenotree format, term C and term D in this branch
+1. All term_ids must be unique.
+2. Terms must not appear in different levels of the same parent branch. For example in the phenotree format, term C and term D in this branch
+
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-129fdb53-7fff-62e4-88ac-4dcf2a0407d6"><div dir="ltr" style="margin-left:87.75pt;" align="left">
 Level_1 | Level_2 | Level_3 | Level_4
 -- | -- | -- | --
@@ -38,10 +37,8 @@ Optional. Creates the hierarchy (i.e. tree branches). Order left to right, from 
 Optional. Specify term labels, show/hide, etc. options for individual terms in a JSON format. Example: {"1":{"label":"Yes"}, "0":{"label":"No"}}
 
 Options: 
-Label: STR. 
-Required. Value will be displayed as the label in the charts
-uncomputable: true/false
-Optional. True removes from term from chart displays
+* Label: STR. Required. Value will be displayed as the label in the charts
+* uncomputable: true/false. Optional. True removes from term from chart displays
 
 Below is a copied example of a tab delimited phenotree.
 
@@ -105,8 +102,6 @@ wgs_sequenced	gps	Whole Genome Sequencing	categorical	1=Yes;
 snp6_genotyped	gps	Affymetrix Genome-Wide Human SNP Array 6.0	categorical	1=Yes; 0=No; -994=N/A: CCSS
 wgs_curated	gps	Whole Genome Sequencing Curated Variant Calls	categorical	1=Yes; -9999=Pending review
 
-
-
 Data requirements: 
 
 The parent_id for grandparents at the start of the branch is root. For example, the parent ids for this branch: root, term_1, term_2, and term_3.
@@ -129,6 +124,7 @@ The terms appear in a collapsible list, shown in the example below. The terms wi
 
 Terms shown as clickable blue pills are linked to data. The example below depicts a collapsible list with blue pills and white, non data linked terms.
 
+<img width="337" alt="Screenshot 2024-06-04 at 10 50 26 AM" src="https://github.com/stjude/proteinpaint/assets/20135430/44c3e612-ee1d-4ac5-970e-120c2e57803a">
 
 **Clicking on a blue pill reveals a bar chart of the data linked to that term. A beige menu on the left side provides options to configure the bar chart.
 
