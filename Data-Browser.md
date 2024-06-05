@@ -102,11 +102,13 @@ Optional. value labels or the term separated by a semicolon. E.g. 1=Yes; 2=No
 
 Below is an example of a tab delimited data dictionary.
 
+<meta charset="utf-8"><div dir="ltr" style="margin-left:87.75pt;" align="left"><pre><code>
 term_id	parent_id	name	type	values
 gps	root	Genomic Profiling Status	non graphable	
 wgs_sequenced	gps	Whole Genome Sequencing	categorical	1=Yes;
 snp6_genotyped	gps	Affymetrix Genome-Wide Human SNP Array 6.0	categorical	1=Yes; 0=No; -994=N/A: CCSS
 wgs_curated	gps	Whole Genome Sequencing Curated Variant Calls	categorical	1=Yes; -9999=Pending review
+</code></pre></div></b>
 
 Data requirements: 
 
