@@ -1,10 +1,7 @@
 The Data Browser UI is designed to validate data architecture and values for custom cohorts.
 
 # File Formats
-The data browser UI accepts user inputs for a data dictionary.
-
-## Data Dictionary
-The data dictionary section produces the tree of terms from either a phenotree or simplified dictionary format. The app auto detects the format. 
+The data browser UI accepts user inputs for a data dictionary. The app auto detects either a phenotree or terms table format. 
 
 Data requirements for both formats: 
 1. All term_ids must be unique.
@@ -76,7 +73,7 @@ term A | term B | term C
 </div></b>
 Both Level_1 and Level_2 columns are complete.
 
-## Simplified Dictionary
+## Terms table
 Tab delimited file with the following columns:
 ### term_id: STR
 Required.
@@ -129,3 +126,6 @@ Terms shown as clickable blue pills are linked to data. The example below depict
 **Clicking on a blue pill reveals a bar chart of the data linked to that term. A beige menu on the left side provides options to configure the bar chart.
 
 **Linking sample annotation data is in development. At present, clicking on a blue pill will show an error. 
+
+# User Interface
+The form is available from [the Data Browser card](https://proteinpaint.stjude.org/?appcard=databrowser) on our homepage.
