@@ -1,4 +1,4 @@
-The Data Browser UI is designed to validate data architecture and values for custom cohorts.
+The [Data Browser UI](https://proteinpaint.stjude.org/?appcard=databrowser) is designed to validate data architecture and values for custom cohorts.
 
 # File Formats
 The data browser UI accepts user inputs for a data dictionary. The app auto detects either a phenotree or terms table format. 
