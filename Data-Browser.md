@@ -4,7 +4,7 @@ The [Data Browser UI](https://proteinpaint.stjude.org/?appcard=databrowser) is d
 The data browser UI accepts user inputs for a data dictionary. The app auto detects either a phenotree or terms table format. 
 
 Data requirements for both formats: 
-1. All term_ids must be unique.
+1. All term_ids must be _unique_.
 2. Terms must not appear in different levels of the same parent branch. For example in the phenotree format, term C and term D in this branch
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-129fdb53-7fff-62e4-88ac-4dcf2a0407d6"><div dir="ltr" style="margin-left:87.75pt;" align="left">
