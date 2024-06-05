@@ -24,12 +24,17 @@ term A | term C | term D | -
 
 ## Phenotree
 Tab delimited file with the following columns:
+
 ### Variable: STR
 Required. variable (i.e. ids) for each term
-### Types: STR
+
+### Type: STR
 Required. Types are integer, float, and categorical. 
+
 ### Level_[##]: STR
-Optional. Creates the hierarchy (i.e. tree branches). Order left to right, from highest to lowest, no extraneous columns in between, and with the naming convention: Level_[##]. 
+Optional. Creates the hierarchy (i.e. tree branches). Order left to right, from highest to lowest, no extraneous columns in between, and with 
+the naming convention: Level_[##]. 
+
 ### Categories: JSON
 Optional. Specify term labels, show/hide, etc. options for individual terms in a JSON format. Example: {"1":{"label":"Yes"}, "0":{"label":"No"}}
 
@@ -75,12 +80,16 @@ Both Level_1 and Level_2 columns are complete.
 
 ## Terms table
 Tab delimited file with the following columns:
+
 ### term_id: STR
 Required.
+
 ### parent_id: STR
 Required. Immediate parent ID
+
 ### name: STR 
 Required. Label for the term
+
 ### type: STR
 Required.
 * non-graphible: applies to parent terms without values
@@ -113,19 +122,15 @@ term_4 | term_3 | Term 4
 
 </div></b>
 
-# Usage
+# User Interface
 
-Submitting a dictionary and sample** files for a custom cohort displays a new UI with a suite of tools to explore the data. First the dictionary will appear. 
+The user interface is available from [the Data Browser card](https://proteinpaint.stjude.org/?appcard=databrowser) on our homepage.
+Submitting the dictionary file for a custom cohort displays a new UI with a suite of tools to explore the data. First the dictionary will appear. 
 
 The terms appear in a collapsible list, shown in the example below. The terms with white background are not linked to any data but show terms underneath by clicking on the ‘+’. Think of these terms as headers and subheaders for the collapsible list. 
 
-Terms shown as clickable blue pills are linked to data. The example below depicts a collapsible list with blue pills and white, non data linked terms.
+Terms shown as clickable blue pills are intended to link to data. The example below depicts a collapsible list with blue pills and white, non data linked terms.
 
 <img width="337" alt="Screenshot 2024-06-04 at 10 50 26 AM" src="https://github.com/stjude/proteinpaint/assets/20135430/44c3e612-ee1d-4ac5-970e-120c2e57803a">
 
-**Clicking on a blue pill reveals a bar chart of the data linked to that term. A beige menu on the left side provides options to configure the bar chart.
-
-**Linking sample annotation data is in development. At present, clicking on a blue pill will show an error. 
-
-# User Interface
-The form is available from [the Data Browser card](https://proteinpaint.stjude.org/?appcard=databrowser) on our homepage.
+**Clicking on a blue pill will show an error. 
