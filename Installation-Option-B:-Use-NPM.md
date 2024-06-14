@@ -1,3 +1,7 @@
+*** DEPRECATED as of 2024 ****
+
+Please use the Docker image
+
 This installation option will require [npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
 It will hide the details of pulling a prebuilt Docker image or building an image from a Dockerfile. It will also
 hide which scripts are called to run a Docker image.
