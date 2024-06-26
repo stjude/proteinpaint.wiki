@@ -81,6 +81,7 @@ Optional. Specify genomic regions.
 
 Coordinates are 0-based, example
   * ?block=on&genome=hg19&position=chr1:1234-5678
+
 Optionally, append a second region separated by semicolon. E.g. position=chr1:1234-5678;chr2:123-456
 The second region is shown in a secondary panel that is scrolled independently from the first region.
 
@@ -88,6 +89,7 @@ The second region is shown in a secondary panel that is scrolled independently f
 
 Value is multiple regions joined by comma. All regions are shown in one view and are scroll together.
   * ?block=on&genome=hg19&regions=chr1:111-222,chr2:333-444
+
 Experimental feature: there is a bug of incorrect genomic ruler rendering when providing multiple regions.
 
 `hlregion=chr:start-stop,...`
