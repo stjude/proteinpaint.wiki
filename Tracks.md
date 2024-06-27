@@ -4,31 +4,31 @@
 * Submit tracks by launching a genome browser, see below:
 * All text values are case-sensitive.
 
-### Table of contents
-* Use these color names
-* Example
-* Gallery
-* Attributes applicable to all track types
-* Track: bigWig for numerical data
-* Track: a pair of bigWig for data from forward and reverse strands
-* Track: JSON-BED
-* Track: genomic profile combined with gene expression value (PGV)
-* Track: splice junction
-* Track: VCF
-* Track: bampile
-* Track: aicheck
-* Track: GenomePaint
-* Track: mdsjsonfile (custom GenomePaint dataset)
-* Track: ASE, single-sample
-* Track: Hi-C
+### [Table of contents](#Table-of-contents)
+* [Use these color names](#Use-these-color-names)
+* [Example](#Example)
+* [Gallery](#Gallery)
+* [Attributes applicable to all track types](#Attributes-applicable-to-all-track-types)
+* [Track: bigWig for numerical data](#Track:bigWig-for-numerical-data)
+* [Track: a pair of bigWig for data from forward and reverse strands]
+* [Track: JSON-BED]
+* [Track: genomic profile combined with gene expression value (PGV)]
+* [Track: splice junction]
+* [Track: VCF]
+* [Track: bampile]
+* [Track: aicheck]
+* [Track: GenomePaint]
+* [Track: mdsjsonfile (custom GenomePaint dataset)]
+* [Track: ASE, single-sample]
+* [Track: Hi-C]
 
-### Use these color names
+### [Use these color names](#Table-of-contents)
 Common names such as red, green: https://en.wikipedia.org/wiki/Web_colors 
 #FF0000
 rgb(255,0,0)
 rgba(255,0,0,.5)
 
-### Example
+### [Example](#Table-of-contents)
 Go to https://proteinpaint.stjude.org/ , launch hg19 genome browser and paste in following JSON text to add two tracks:
 
     [
@@ -41,11 +41,11 @@ View or debug JSON with https://jsonlint.com/
 The JSON track objects can be used with [embedding API](https://docs.google.com/document/d/1KNx4pVCKd4wgoHI4pjknBRTLrzYp6AL_D-j6MjcQSvQ/edit#).
 
 
-### Gallery
+### [Gallery](#Table-of-contents)
 https://proteinpaint.stjude.org/
 
 
-### Attributes applicable to all track types 
+### [Attributes applicable to all track types](#Table-of-contents)
 Example:
     {
         "name":"name of the track",
@@ -80,7 +80,7 @@ Example:
 * "hidden": 1
   * If set, the track will be hidden by default and can be found in the track menu (by clicking the “Tracks” button)
 
-### Track: bigWig for numerical data 
+### [Track: bigWig for numerical data](#Table-of-contents) 
 Example:
 
     {
@@ -121,7 +121,7 @@ bigWig track attributes:
 * dotplotfactor
   * Value is positive integer e.g. 5 or 10. When applied, will request 5 or 10 times more data points from a bigWig track and plot each point as a dot, rather than bars. A use case is checking (large-scale) CNV from DNA sequencing coverage track
 
-### Track: a pair of bigWig for data from forward and reverse strands
+### [Track: a pair of bigWig for data from forward and reverse strands](#Table-of-contents)
 Example: https://proteinpaint.stjude.org/examples/bigwig.stranded.html
 
 For showing stranded RNA-seq coverage data as a pair of bigWig tracks, with forward strand on top and reverse strand on bottom.
@@ -161,7 +161,7 @@ Note: for stranded bigwig files using all positive values for both strands (e.g.
 
 If the reverse strand bigwig track has been prepared to have negative values, then no need to apply the -1 normalizing factor.
 
-### Track: JSON-BED 
+### [Track: JSON-BED](#Table-of-contents) 
 Example: https://proteinpaint.stjude.org/examples/bedj.html
 
 The JSON-BED track for annotating genomic features, e.g. genes.
@@ -169,13 +169,13 @@ The JSON-BED track for annotating genomic features, e.g. genes.
 [Full specification of the JSON-BED track format](https://drive.google.com/open?id=1GP81rer7YEb0RpIej2XXfx-k7SCAL1Od9At_oczf06A).
 
 
-### Track: genomic profile combined with gene expression value (PGV) 
+### [Track: genomic profile combined with gene expression value (PGV)](#Table-of-contents) 
 Example: https://proteinpaint.stjude.org/examples/pgv.html 
 
 [Read more about the PGV track](https://drive.google.com/open?id=1yrRpDUZWSRGuCa0snGwRuo721WRHgdYTX7GWIsZ_fSY)
 
 
-### Track: splice junction
+### [Track: splice junction](#Table-of-contents)
 Example: https://proteinpaint.stjude.org/examples/junction.html
 
     {
@@ -224,7 +224,7 @@ In the .tracks[ ], add one object for each member track.
 When combining multiple junction tracks, each track can contain one or multiple samples.
 
 
-### Track: bampile
+### [Track: bampile](#Table-of-contents)
 Bampile track can be used to examine the very rare alleles from a high-depth (capture-based) DNA sequencing experiment. Example of bampile track:
 
     {
@@ -248,13 +248,13 @@ Bampile track can be used to examine the very rare alleles from a high-depth (ca
 * usegrade
   * Name of the grade to use
 
-### Track: aicheck
+### [Track: aicheck](#Table-of-contents)
 Example: https://proteinpaint.stjude.org/examples/aicheck.html
 
 [Read the aicheck track tutorial.](https://docs.google.com/document/d/1dZIOoLLbQE-kmZ31Ia_5cud30d9UeRodP4hRCSw3HII/edit?usp=sharing)
 
 
-### Track: GenomePaint
+### [Track: GenomePaint](#Table-of-contents)
 Example: https://proteinpaint.stjude.org/examples/svcnv.html  
 
 This launches a custom GenomePaint track. To access official tracks, see [embedding API](https://docs.google.com/document/d/1KNx4pVCKd4wgoHI4pjknBRTLrzYp6AL_D-j6MjcQSvQ/edit#heading=h.jibbdhrfuw7f).
@@ -285,7 +285,7 @@ Following attributes can be applied in the track object as [detailed in the Embe
 * cnv:{}
 * sampleset:[]
 
-(TODO) To supply sample assay tracks for a custom GenomePaint track, use the “sample2assaytrack” attribute. The value is an object of key-value pairs, where keys are sample names, and values are lists of assay tracks available for that sample.
+To supply sample assay tracks for a custom GenomePaint track, use the “sample2assaytrack” attribute. The value is an object of key-value pairs, where keys are sample names, and values are lists of assay tracks available for that sample.
 
 
 A derivative of the “mdssvcnv” track is the multi-sample ASE track.
@@ -312,7 +312,7 @@ Example: https://proteinpaint.stjude.org/examples/ase.html
         },
     }
 
-### Track: mdsjsonfile (custom GenomePaint dataset)
+### [Track: mdsjsonfile (custom GenomePaint dataset)](#Table-of-contents)
 The track object contains one single attribute:
 
     {
@@ -321,7 +321,7 @@ The track object contains one single attribute:
 
 Refer to the ["mdsjson" format specification](https://docs.google.com/document/d/1_eUrRsR9D-6AD5buNe30tmGICU-B3w67nz-XjpjnDyI/edit#heading=h.yffb8o4s1az4).
 
-### Track: ASE, single-sample
+### [Track: ASE, single-sample](#Table-of-contents)
 Example: https://proteinpaint.stjude.org/examples/ase.single.html 
 
 This carries on-the-fly ASE analysis for a single sample.
@@ -338,7 +338,7 @@ This track can be built standalone, or spawned from a multi-sample track (a spec
     },
 
 
-### Track: Hi-C
+### [Track: Hi-C](#Table-of-contents)
 Defines the [Interaction track](https://docs.google.com/document/u/0/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit).
 
     {
