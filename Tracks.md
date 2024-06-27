@@ -13,7 +13,7 @@
 * [Track: a pair of bigWig for data from forward and reverse strands](#track-a-pair-of-bigWig-for-data-from-forward-and-reverse-strands)
 * [Track: JSON-BED](#track-JSON-BED)
 * [Track: genomic profile combined with gene expression value (PGV)](#Track-genomic-profile-combined-with-gene-expression-value-PGV)
-* [Track: splice junction](#Track-splice junction)
+* [Track: splice junction](#Track-splice-junction)
 * [Track: VCF](#Track-VCF)
 * [Track: bampile](#Track-bampile)
 * [Track: aicheck](#Track-aicheck)
