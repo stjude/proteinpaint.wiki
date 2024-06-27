@@ -80,6 +80,44 @@ Example:
 * "hidden": 1
   * If set, the track will be hidden by default and can be found in the track menu (by clicking the “Tracks” button)
 
+### Track: bigWig for numerical data 
+Example:
 
+    {
+    	    "name": "track name",
+	    "type": "bigwig",
+	    "file": "targetRNAcoverage/SJNBL017066_D1.bw",
+	    "scale": {
+		    "min": 0,
+		    "max": 100
+	    },
+	    "height": 100
+    }
+Live example: https://proteinpaint.stjude.org/examples/bigwig.html
+
+bigWig track attributes:
+
+* scale : { }
+  * min
+  * max
+    * Set a fixed scale range of the Y axis
+ * percentile
+   * Value is integer from 1 to 99, representing a percentile of all the data in the view range
+   * Overrides min/max
+ * auto
+   * Value is simply “1” for “on”.
+   * Set automatic scale, will override all other settings in “scale”
+* height
+ * Bar plot height in number of pixels.
+ * If height is below 10, the track will be rendered as heatmap.
+* pcolor
+ * Bar color of the positive values
+* pcolor2
+ * Rendering color for data points above Y axis maximum value.
+* ncolor
+ * Bar color of negative values
+* ncolor2
+ * Rendering color for data points below Y axis minimum value
+* dotplotfactor
 
 
