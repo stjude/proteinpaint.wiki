@@ -238,14 +238,115 @@ Bampile track can be used to examine the very rare alleles from a high-depth (ca
 [Read the bampile file format.](https://docs.google.com/document/d/1ZS0v_t1WvZ4NX8LRhWRM9twl-M3IZt7b4tRCPKyYW1M/edit?usp=sharing)
 
 * fineheight
- * Height of the bar plot at bottom showing low-frequency alleles, the Y scale uses a cutoff value as defined by “fineymax”
+  * Height of the bar plot at bottom showing low-frequency alleles, the Y scale uses a cutoff value as defined by “fineymax”
 * allheight
- * Height of the bar plot at top showing frequency of all alleles with automatic scale for coverage
+  * Height of the bar plot at top showing frequency of all alleles with automatic scale for coverage
 * midpad
- * Padding distance between top and bottom bar plots
+  * Padding distance between top and bottom bar plots
 * fineymax
- * Y scale used by the bottom bar plot
+  * Y scale used by the bottom bar plot
 * usegrade
- * Name of the grade to use
+  * Name of the grade to use
+
+### Track: aicheck
+Example: https://proteinpaint.stjude.org/examples/aicheck.html
+
+[Read the aicheck track tutorial.](https://docs.google.com/document/d/1dZIOoLLbQE-kmZ31Ia_5cud30d9UeRodP4hRCSw3HII/edit?usp=sharing)
 
 
+### Track: GenomePaint
+Example: https://proteinpaint.stjude.org/examples/svcnv.html  
+
+This launches a custom GenomePaint track. To access official tracks, see [embedding API](https://docs.google.com/document/d/1KNx4pVCKd4wgoHI4pjknBRTLrzYp6AL_D-j6MjcQSvQ/edit#heading=h.jibbdhrfuw7f).
+
+    {
+      "name": "track name",
+      "type": "mdssvcnv",
+      "file": "path/to/svcnv.gz",
+      "checkexpressionrank":{
+         "file":"hg38/tcga-gdc/SKCM/TCGA_SKCM.fpkm.gz"
+      }
+      "checkvcf":{
+          "file":"hg38/tcga-gdc/SKCM/TCGA_SKCM.vcf.gz"
+      }
+    }
+
+Read the [GenomePaint tutorial](https://drive.google.com/open?id=1owXUQuqw5hBHFERm0Ria7anKtpyoPBaZY_MCiXXf5wE).
+
+You can replace “file” with “url” in above 3 places.
+
+Following attributes can be applied in the track object as [detailed in the Embedding API](https://docs.google.com/document/d/1KNx4pVCKd4wgoHI4pjknBRTLrzYp6AL_D-j6MjcQSvQ/edit#heading=h.jibbdhrfuw7f).
+* singlesample:{}
+* isfull:true / isdense:true
+* sampleAttribute:{}
+* vcf:{}
+* hide_cnvgain:true
+* hide_cnvloss:true
+* cnv:{}
+* sampleset:[]
+
+(TODO) To supply sample assay tracks for a custom GenomePaint track, use the “sample2assaytrack” attribute. The value is an object of key-value pairs, where keys are sample names, and values are lists of assay tracks available for that sample.
+
+
+A derivative of the “mdssvcnv” track is the multi-sample ASE track.
+
+Example: https://proteinpaint.stjude.org/examples/ase.html
+
+    { 
+        type:'mdssvcnv',
+        name:'Multi-sample ASE analysis',
+        checkvcf:{
+             file:'hg19/TARGET/DNA/test/oct3/sorted.vcf.gz',
+        },
+        checkrnabam:{
+             samples:{
+                  SJALL015260_D1: {
+                       file:'hg19/TARGET/RNAbam/SJALL015260_D1.bam',
+                       totalreads: 83388794,
+                  },
+             SJALL015643_D1: {
+                  file:'hg19/TARGET/RNAbam/SJALL015643_D1.bam',
+                  totalreads: 103477133,
+             },
+             … more BAM files … 
+        },
+    }
+
+### Track: mdsjsonfile (custom GenomePaint dataset)
+The track object contains one single attribute:
+
+    {
+      "mdsjsonfile": "path/to/your/dataset.json"
+    }
+
+Refer to the ["mdsjson" format specification](https://docs.google.com/document/d/1_eUrRsR9D-6AD5buNe30tmGICU-B3w67nz-XjpjnDyI/edit#heading=h.yffb8o4s1az4).
+
+### Track: ASE, single-sample
+Example: https://proteinpaint.stjude.org/examples/ase.single.html 
+
+This carries on-the-fly ASE analysis for a single sample.
+This track can be built standalone, or spawned from a multi-sample track (a special mode of mdssvcnv track)
+
+
+    {
+        type:'ase',
+        name:'My sample ASE',
+        samplename:'my_sample_name',
+        rnabamfile:'path/to/sample.rnaseq.bam',
+        rnabamtotalreads: 103477133,
+        vcffile:'path/to/SJALL015643_D1.gz',
+    },
+
+
+### Track: Hi-C
+Defines the [Interaction track](https://docs.google.com/document/u/0/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit).
+
+    {
+    	    name:"NALM6 in-situ Hi-C",
+	    type:"hicstraw",
+	    file:"files/hg19/nalm6/hic_Nalm6.inter.hic",
+	    percentile_max:95,
+	    mincutoff:0,
+	    pyramidup:1,
+	    enzyme:"MboI"
+    }
