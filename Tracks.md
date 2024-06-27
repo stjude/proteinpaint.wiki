@@ -9,18 +9,18 @@
 * [Example](#Example)
 * [Gallery](#Gallery)
 * [Attributes applicable to all track types](#Attributes-applicable-to-all-track-types)
-* [Track: bigWig for numerical data](#Track:bigWig-for-numerical-data)
-* [Track: a pair of bigWig for data from forward and reverse strands]
-* [Track: JSON-BED]
-* [Track: genomic profile combined with gene expression value (PGV)]
-* [Track: splice junction]
-* [Track: VCF]
-* [Track: bampile]
-* [Track: aicheck]
-* [Track: GenomePaint]
-* [Track: mdsjsonfile (custom GenomePaint dataset)]
-* [Track: ASE, single-sample]
-* [Track: Hi-C]
+* [Track: bigWig for numerical data](#Track-bigWig-for-numerical-data)
+* [Track: a pair of bigWig for data from forward and reverse strands](#track-a-pair-of-bigWig-for-data-from-forward-and-reverse-strands)
+* [Track: JSON-BED](#track-JSON-BED)
+* [Track: genomic profile combined with gene expression value (PGV)](#Track-genomic-profile-combined-with-gene-expression-value-PGV)
+* [Track: splice junction](#Track-splice junction)
+* [Track: VCF](#Track-VCF)
+* [Track: bampile](#Track-bampile)
+* [Track: aicheck](#Track-aicheck)
+* [Track: GenomePaint](#Track-GenomePaint)
+* [Track: mdsjsonfile (custom GenomePaint dataset)](#Track-mdsjsonfile-custom-GenomePaint-dataset)
+* [Track: ASE, single-sample](#Track-ASE-single-sample)
+* [Track: Hi-C](#Track-Hi-C)
 
 ### [Use these color names](#Table-of-contents)
 Common names such as red, green: https://en.wikipedia.org/wiki/Web_colors 
