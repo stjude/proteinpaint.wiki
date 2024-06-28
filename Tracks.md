@@ -7,7 +7,6 @@
 ### [Table of contents](#Table-of-contents)
 * [Use these color names](#Use-these-color-names)
 * [Example](#Example)
-* [Gallery](#Gallery)
 * [Attributes applicable to all track types](#Attributes-applicable-to-all-track-types)
 * [Track: bigWig for numerical data](#Track-bigWig-for-numerical-data)
 * [Track: a pair of bigWig for data from forward and reverse strands](#track-a-pair-of-bigWig-for-data-from-forward-and-reverse-strands)
@@ -46,9 +45,6 @@ View or debug JSON with https://jsonlint.com/
 
 The JSON track objects can be used with [embedding API](https://docs.google.com/document/d/1KNx4pVCKd4wgoHI4pjknBRTLrzYp6AL_D-j6MjcQSvQ/edit#).
 
-
-### [Gallery](#Table-of-contents)
-https://proteinpaint.stjude.org/
 
 
 ### [Attributes applicable to all track types](#Table-of-contents)
