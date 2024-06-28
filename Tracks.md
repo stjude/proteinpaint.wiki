@@ -360,7 +360,7 @@ Defines the [Interaction track](https://docs.google.com/document/u/0/d/1MQ0Z_AD5
 
 ### ProteinPaint JSON-BED track format
 
-`File format`
+**File format**
 
 A track file requires at least 3 columns, separated by tab:
 
@@ -373,21 +373,15 @@ Each line is a genomic feature. Using a file with only the first 3 columns will 
 
 https://proteinpaint.stjude.org/?genome=hg19&block=1&bedjurl=test,https://pecan.stjude.cloud/static/proteinpaint_demo/hg19/misc/rmsk.bed3.gz
 
-
 Using JSON objects at the 4th column allows to richly describe the genomic features, which offers better flexibility compared to fixed columns of BED format and its variants. See section 3 about JSON object specification.
 
+**Prepare and use a track **
 
 
-    {
-	    name:"NALM6 in-situ Hi-C",
-	    type:"hicstraw",
-	    file:"files/hg19/nalm6/hic_Nalm6.inter.hic",
-	    percentile_max:95,
-	    mincutoff:0,
-	    pyramidup:1,
-	    enzyme:"MboI"
-    }
-
+    $ sort -k1,1 -k2,2n [file] > [file.sorted]
+    $ mv [file.sorted] [file]
+    $ bgzip [file]
+    $ tabix -p bed [file].gz
 
 To host the track on a web server: put both .gz and .gz.tbi files at the same directory on the web server. Obtain the URL to the .gz file and submit it to the browser.
 
