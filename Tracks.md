@@ -354,3 +354,71 @@ Defines the [Interaction track](https://docs.google.com/document/u/0/d/1MQ0Z_AD5
 	    pyramidup:1,
 	    enzyme:"MboI"
     }
+
+
+### ProteinPaint JSON-BED track format
+
+`File format`
+
+A track file requires at least 3 columns, separated by tab:
+
+Chromosome
+Start position (0-based)
+Stop position (not including the ending base)
+Stringified JSON object, *this is optional*.
+
+Each line is a genomic feature. Using a file with only the first 3 columns will produce a “barebone” rendering of the data.
+
+https://proteinpaint.stjude.org/?genome=hg19&block=1&bedjurl=test,https://pecan.stjude.cloud/static/proteinpaint_demo/hg19/misc/rmsk.bed3.gz
+
+
+Using JSON objects at the 4th column allows to richly describe the genomic features, which offers better flexibility compared to fixed columns of BED format and its variants. See section 3 about JSON object specification.
+
+
+
+    {
+	    name:"NALM6 in-situ Hi-C",
+	    type:"hicstraw",
+	    file:"files/hg19/nalm6/hic_Nalm6.inter.hic",
+	    percentile_max:95,
+	    mincutoff:0,
+	    pyramidup:1,
+	    enzyme:"MboI"
+    }
+
+
+To host the track on a web server: put both .gz and .gz.tbi files at the same directory on the web server. Obtain the URL to the .gz file and submit it to the browser.
+
+To host the track on ProteinPaint server: put both .gz and .gz.tbi files at the same directory under the <TP> directory. Obtain the relative path to the .gz file and submit it to the browser.
+
+Alternatively, a [bigbed file](https://genome.ucsc.edu/goldenpath/help/bigBed.html) could be used as source file and will be parsed into JSON-BED format: 
+To host the track on a web server: put the bigbed file at the same directory on the web server. Obtain the URL to the bigbed file and submit it to the browser.
+
+To host the track on ProteinPaint server: put bigbed file at the same directory under the <TP> directory. Obtain the relative path to the bigbed file and submit it to the browser.
+
+
+
+JSON object for a BED item
+The content is a string representation of an object (key-value pairs). Examples:
+
+
+    {"name":"CTCF1","strand":"+"}
+
+    {"name":"MIR6859-1","isoform":"NR_106918","strand":"-","exon":[[17368,17436]],"rnalen":68}
+
+
+
+Format requirements:
+* No line breaks in the JSON text
+* Must include braces {}
+* Use double quotes for strings
+* Don’t use quotes for numerical values
+* Keys are case-sensitive
+* Following names cannot be used as keys and will be ignored:
+  * chr
+  * start
+  * stop
+  * canvas
+
+See full JSON spec at http://json.org/
+
