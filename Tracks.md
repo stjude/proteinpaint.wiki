@@ -6,7 +6,6 @@
 
 ### [Table of contents](#Table-of-contents)
 * [Use these color names](#Use-these-color-names)
-* [Example](#Example)
 * [Attributes applicable to all track types](#Attributes-applicable-to-all-track-types)
 * [Track: bigWig for numerical data](#Track-bigWig-for-numerical-data)
 * [Track: a pair of bigWig for data from forward and reverse strands](#track-a-pair-of-bigWig-for-data-from-forward-and-reverse-strands)
@@ -33,7 +32,7 @@ Common names such as red, green: https://en.wikipedia.org/wiki/Web_colors
 rgb(255,0,0)
 rgba(255,0,0,.5)
 
-### [Example](#Table-of-contents)
+`Example`
 Go to https://proteinpaint.stjude.org/ , launch hg19 genome browser and paste in following JSON text to add two tracks:
 
     [
