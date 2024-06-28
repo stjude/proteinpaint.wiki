@@ -14,7 +14,7 @@
 * [Track: JSON-BED](#track-JSON-BED)
 * [Track: genomic profile combined with gene expression value (PGV)](#Track-genomic-profile-combined-with-gene-expression-value-PGV)
 * [Track: splice junction](#Track-splice-junction)
-* [Track: VCF](#Track-VCF)
+* [Track: MDS3](#Track-MDS3)
 * [Track: bampile](#Track-bampile)
 * [Track: aicheck](#Track-aicheck)
 * [Track: GenomePaint](#Track-GenomePaint)
@@ -230,6 +230,10 @@ In the .tracks[ ], add one object for each member track.
 When combining multiple junction tracks, each track can contain one or multiple samples.
 
 
+### [Track: MDS3](#Table-of-contents)
+
+Example: https://proteinpaint.stjude.org/?genome=hg38&gene=kras&mds3bcffile=BCF_Demo,hg38/clinvar.hg38.bcf.gz
+
 ### [Track: bampile](#Table-of-contents)
 Bampile track can be used to examine the very rare alleles from a high-depth (capture-based) DNA sequencing experiment. Example of bampile track:
 
@@ -358,7 +362,7 @@ Defines the [Interaction track](https://docs.google.com/document/u/0/d/1MQ0Z_AD5
     }
 
 
-### ProteinPaint JSON-BED track format
+### [Track: JSON-BED track format](#Table-of-contents)
 
 **File format**
 
@@ -375,7 +379,7 @@ https://proteinpaint.stjude.org/?genome=hg19&block=1&bedjurl=test,https://pecan.
 
 Using JSON objects at the 4th column allows to richly describe the genomic features, which offers better flexibility compared to fixed columns of BED format and its variants. See section 3 about JSON object specification.
 
-**Prepare and use a track **
+**Prepare and use a track**
 
 
     $ sort -k1,1 -k2,2n [file] > [file.sorted]
@@ -395,6 +399,7 @@ To host the track on ProteinPaint server: put bigbed file at the same directory 
 
 
 **JSON object for a BED item**
+
 The content is a string representation of an object (key-value pairs). Examples:
 
 
