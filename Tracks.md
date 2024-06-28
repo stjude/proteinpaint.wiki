@@ -21,6 +21,8 @@
 * [Track: mdsjsonfile (custom GenomePaint dataset)](#Track-mdsjsonfile-custom-GenomePaint-dataset)
 * [Track: ASE, single-sample](#Track-ASE-single-sample)
 * [Track: Hi-C](#Track-Hi-C)
+* [Track: JSON-BED track format](#Track-JSON-BED-track-format)
+
 
 <br>
 <br>
