@@ -400,7 +400,7 @@ To host the track on ProteinPaint server: put bigbed file at the same directory 
 
 
 
-JSON object for a BED item
+**JSON object for a BED item**
 The content is a string representation of an object (key-value pairs). Examples:
 
 
@@ -529,3 +529,39 @@ Value is string or integer. Value must be a key of the “categories” attribut
 
 Experimental fix to filter bed items by isoform, so that certain bed items will be shown under a specific isoform. Value is an isoform accession.
 
+**Declaring a track as a JSON object**
+
+    {
+    "type":"bedj",
+    "name":"gene track”,
+    "file":"anno/gencode.v24.hg19.gz",
+    "stackheight":14,
+    "stackspace":1
+    }
+
+
+* **stackheight:20**
+  * Height of rows in number of pixels. All rows share the same height.
+  * For gene tracks, this height will be the thickness of coding exons, while UTRs and noncoding exons will have height reduced by 4 pixels.
+* **stackspace:1**
+  * Spacing distance between rows.
+* **color:”blue”**
+  * Track rendering color for lines, boxes, and text labels.
+  * Per-item color defined in the track file will override this setting. 
+* **onerow:true**
+  * Value is “1” for true.
+  * Forces all items in the view range to be displayed in the same row, and item names will be hidden.
+  * Useful for making compact representation of certain tracks, e.g. chromHMM.
+  * Delete this attribute to cancel the effect.
+* **categories:{}**
+  * List of categories, each item in the track will belong to one category and will be colored accordingly
+  * {“1”:{“color”:”red”,”label”:”type 1”}, “2”:{“color”:”blue”,”label”:”type 2”}, … }
+* **translatecoding:1**
+  * Will translate genes when the resolution is fine enough. This requires the .coding[] attribute in the JSON objects of BED items.
+* **itemurl_appendname: URL**
+  * Allows clicking on an item from the track and open up a URL customized by the name of that item; item’s name will be appended to the end of   the URL as the value of a parameter.
+  * Example: given URL of “[http://google.com?query=](http://google.com/?query=)”. When clicked on an item named “HOX”, this URL will be   *       * triggered: [http://google.com?query=HOX](http://google.com/?query=HOX)
+* **hideItemNames: true**
+  * Do not show item names in the track
+* **filterByName: “Item1\nItem2”**
+  * Multiple item names joined by line break. Will only show given items in the track.
