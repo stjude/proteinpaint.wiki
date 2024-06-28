@@ -422,3 +422,90 @@ Format requirements:
 
 See full JSON spec at http://json.org/
 
+
+`"name": STR`
+Value is a string.
+For genes, “name” is gene symbol.
+When “itemurl_appendname” is specified, “name” is required to enable clicking on an item from track display and trigger a URL.
+
+`"isoform": STR`
+Gene isoform accession, e.g. NM_000546 or ENST00000269305
+Both name and isoform can appear in the tooltip when hovering cursor over the track display.
+
+`"strand": STR`
+“+” or “-”.
+Unstranded if not provided.
+
+`"exon":[]`
+Array of two-number arrays, e.g. [[665562,665731],[665277,665335],[661138,665184]].
+Must be present for genes.
+All positions are 0-based.
+The stop position of an exon is the nucleotide next to the last exonic nucleotide, similar to the UCSC BED format.
+
+* For coding genes: Value should be a union of UTRs and CDS.
+* For noncoding genes: Value should be all exons.
+* Exons in this array are ordered from 5’ to 3’.
+* Despite the presence of “utr5”, “utr3”, “coding”, “intron” attributes, the “exon” attribute is still required.
+
+`"intron":[]`
+Same format as “exon[]”.
+Required for native gene tracks.
+The stop position of an intron is the first nucleotide in the exon.
+
+`"utr5":[]`
+Same format as “exon[]”.
+Required for any 5’ UTRs in coding genes.
+
+`"utr3":[]`
+Same format as “exon[]”.
+Required for any 3’ UTRs in coding genes.
+
+`"rnalen": INT`
+Base-pair length of RNA transcript.
+Required for all genes.
+
+`"cdslen": INT`
+Base-pair length of coding region length of an mRNA transcript.
+Required for coding genes.
+Will include nucleotides from incomplete codon as defined by startCodonFrame.
+Do not use for noncoding genes.
+
+`"codingstart": INT`
+Genomic position of the smaller boundary of the coding sequence.
+Required for coding gene.
+Do not use for noncoding gene.
+
+`"codingstop": INT`
+Genomic position of the bigger boundary of the coding sequence.
+Required for coding gene.
+
+`"startCodonFrame": 1/2`
+Tells how many nucleotides the “start codon” of this transcript should be shifted for translation.
+In the case of [IGKC](https://proteinpaint.stjude.org/?genome=hg38&gene=igkc), startCodonFrame=1 means it will borrow 1 nt from the previous IGKJ exons. So the first two nucleotides of IGKC will not be translated when looking at IGKJ alone.
+
+`"coding":[ [start,stop], … ]`
+Same as “exon[]”, for coding exons only.
+Set “translatecoding” to true in the track object to enable gene translation according to the coding exons as well as coding frame defined by the “coding:[]” attribute. The translation can happen when the browser is at sufficient resolution.
+The first element will include nucleotides from incomplete codon as defined by startCodonFrame.
+
+`"description": STR`
+Some text, e.g. gene function.
+
+`"color": STR`
+Rendering color of this item. Use follow color names:
+Names such as “red” “green” listed in https://en.wikipedia.org/wiki/Web_colors
+#FF0000
+rgb(255,0,0)
+
+`"exon2color": [ { start, stop, color }, … ]`
+Optional.
+Each element: { start, stop, color }
+Start and stop are 0-based.
+This will override the item color for the matching exon from “exon[]” array.
+
+`"category": STR`
+Value is string or integer. Value must be a key of the “categories” attribute of the track object.
+
+`"isoformonly": STR`
+Experimental fix to filter bed items by isoform, so that certain bed items will be shown under a specific isoform. Value is an isoform accession.
+
