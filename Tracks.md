@@ -33,6 +33,7 @@ rgb(255,0,0)
 rgba(255,0,0,.5)
 
 `Example`
+
 Go to https://proteinpaint.stjude.org/ , launch hg19 genome browser and paste in following JSON text to add two tracks:
 
     [
