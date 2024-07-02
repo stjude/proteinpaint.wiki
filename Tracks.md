@@ -9,7 +9,6 @@
 * [Attributes applicable to all track types](#Attributes-applicable-to-all-track-types)
 * [Track: bigWig for numerical data](#Track-bigWig-for-numerical-data)
 * [Track: a pair of bigWig for data from forward and reverse strands](#track-a-pair-of-bigWig-for-data-from-forward-and-reverse-strands)
-* [Track: JSON-BED](#track-JSON-BED)
 * [Track: genomic profile combined with gene expression value (PGV)](#Track-genomic-profile-combined-with-gene-expression-value-PGV)
 * [Track: splice junction](#Track-splice-junction)
 * [Track: MDS3](#Track-MDS3)
@@ -162,13 +161,6 @@ For showing stranded RNA-seq coverage data as a pair of bigWig tracks, with forw
 Note: for stranded bigwig files using all positive values for both strands (e.g. sequencing read coverage), a “normalization value” of -1 should be applied to the reverse strand, so the bars will point down.
 
 If the reverse strand bigwig track has been prepared to have negative values, then no need to apply the -1 normalizing factor.
-
-### [Track: JSON-BED](#Table-of-contents) 
-Example: https://proteinpaint.stjude.org/examples/bedj.html
-
-The JSON-BED track for annotating genomic features, e.g. genes.
-
-[Full specification of the JSON-BED track format](https://drive.google.com/open?id=1GP81rer7YEb0RpIej2XXfx-k7SCAL1Od9At_oczf06A).
 
 
 ### [Track: genomic profile combined with gene expression value (PGV)](#Table-of-contents) 
