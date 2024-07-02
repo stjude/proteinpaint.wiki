@@ -95,7 +95,7 @@ Example:
 	    },
 	    "height": 100
     }
-Live example: https://proteinpaint.stjude.org/examples/bigwig.html
+Live example: https://proteinpaint.stjude.org/?block=on&genome=hg19&bigwigfile=BigWig_Demo,proteinpaint_demo/hg19/bigwig/file.bw
 
 bigWig track attributes:
 
