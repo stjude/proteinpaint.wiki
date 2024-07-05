@@ -42,7 +42,7 @@ Go to https://proteinpaint.stjude.org/ , launch hg19 genome browser and paste in
 
 View or debug JSON with https://jsonlint.com/ 
 
-The JSON track objects can be used with [embedding API](https://docs.google.com/document/d/1KNx4pVCKd4wgoHI4pjknBRTLrzYp6AL_D-j6MjcQSvQ/edit#).
+The JSON track objects can be used with [embedding API](https://github.com/stjude/proteinpaint/wiki/Embedding).
 
 
 
@@ -88,47 +88,53 @@ Example:
 `"hidden": 1`
 * If set, the track will be hidden by default and can be found in the track menu (by clicking the “Tracks” button)
 
+
+
+
 ### [Track: bigWig for numerical data](#Table-of-contents) 
-Example: https://proteinpaint.stjude.org/examples/bigwig.html
+
+Example: https://proteinpaint.stjude.org/?block=on&genome=hg19&bigwigfile=BigWig_Demo,proteinpaint_demo/hg19/bigwig/file.bw
 
 
     {
     	    "name": "track name",
 	    "type": "bigwig",
-	    "file": "targetRNAcoverage/SJNBL017066_D1.bw",
+	    "file": "proteinpaint_demo/hg19/bigwig/file.bw",
 	    "scale": {
 		    "min": 0,
 		    "max": 100
 	    },
 	    "height": 100
     }
-Live example: https://proteinpaint.stjude.org/examples/bigwig.html
 
 bigWig track attributes:
 
-* scale : { }
-  * min
-  * max
-    * Set a fixed scale range of the Y axis
-  * percentile
-    * Value is integer from 1 to 99, representing a percentile of all the data in the view range
-    * Overrides min/max
-  * auto
-    * Value is simply “1” for “on”.
-    * Set automatic scale, will override all other settings in “scale”
-* height
-  * Bar plot height in number of pixels.
-  * If height is below 10, the track will be rendered as heatmap.
-* pcolor
-  * Bar color of the positive values
-* pcolor2
-  * Rendering color for data points above Y axis maximum value.
-* ncolor
-  * Bar color of negative values
-* ncolor2
-  * Rendering color for data points below Y axis minimum value
-* dotplotfactor
-  * Value is positive integer e.g. 5 or 10. When applied, will request 5 or 10 times more data points from a bigWig track and plot each point as a dot, rather than bars. A use case is checking (large-scale) CNV from DNA sequencing coverage track
+`scale: {}`
+* `min:number`
+* `max:number`
+  * Set a fixed scale range of the Y axis
+* `percentile:number`
+  * Value is integer from 1 to 99, representing a percentile of all the data in the view range. Overrides min/max
+* `auto:1`
+  * Set automatic scale, will override all other settings in “scale”
+`height:number`
+* Bar plot height in number of pixels. If height is below 10, the track will be rendered as heatmap.
+
+`pcolor:str`
+* Bar color of the positive values
+
+`pcolor2:str`
+* Rendering color for data points above Y axis maximum value.
+
+`ncolor:str`
+* Bar color of negative values
+
+`ncolor2:str`
+* Rendering color for data points below Y axis minimum value
+
+`dotplotfactor:int`
+* Value is positive integer e.g. 5 or 10. When applied, will request 5 or 10 times more data points from a bigWig track and plot each point as a dot, rather than bars. A use case is checking (large-scale) CNV from DNA sequencing coverage track
+
 
 ### [Track: a pair of bigWig for data from forward and reverse strands](#Table-of-contents)
 Example: https://proteinpaint.stjude.org/examples/bigwig.stranded.html
@@ -319,13 +325,13 @@ Example: https://proteinpaint.stjude.org/examples/ase.html
     }
 
 ### [Track: mdsjsonfile (custom GenomePaint dataset)](#Table-of-contents)
+Note this track type is deprecated. Use mds3 instead.
 The track object contains one single attribute:
 
     {
       "mdsjsonfile": "path/to/your/dataset.json"
     }
 
-Refer to the ["mdsjson" format specification](https://docs.google.com/document/d/1_eUrRsR9D-6AD5buNe30tmGICU-B3w67nz-XjpjnDyI/edit#heading=h.yffb8o4s1az4).
 
 ### [Track: ASE, single-sample](#Table-of-contents)
 Example: https://proteinpaint.stjude.org/examples/ase.single.html 
@@ -345,7 +351,7 @@ This track can be built standalone, or spawned from a multi-sample track (a spec
 
 
 ### [Track: Hi-C](#Table-of-contents)
-Defines the [Interaction track](https://docs.google.com/document/u/0/d/1MQ0Z_AD5moDmaSx2tcn7DyVKGp49TS63pO0cceGL_Ns/edit).
+Defines the [Interaction track](https://github.com/stjude/proteinpaint/wiki/Interaction-Tracks:-Hi%E2%80%90C-and-Arc).
 
     {
     	    name:"NALM6 in-situ Hi-C",
