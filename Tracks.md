@@ -58,28 +58,35 @@ Example:
         “bottompad”:5
     }
 
-* "name": STR
-  * A string as track name
-* "type": `<type>`
-  * Typecode of the track. Allowed values are:
-    * bigwig
-    * bigwigstranded
-    * bedj
-    * profilegenevalue
-    * junction
-    * vcf
-    * bampile
-* "file": STR
-* "url": STR
-* "indexURL": STR
-  * Either “file” or “url” should be provided, but not both. When using “file”, provide the relative path to the track file starting from <TP> directory as is configured on the ProteinPaint server.
-  * When using URL for tabix-indexed files, by default it requires the index file to share URL with the .gz file. When it’s not sharing the URL, the attribute “indexURL” must be used to provide the URL of the index file.
-* "toppad": INT
-  * Number of pixels as the padding space on the top, default: 5
-* "bottompad": INT
-  * Number of pixels as the padding space at the bottom, default: 5
-* "hidden": 1
-  * If set, the track will be hidden by default and can be found in the track menu (by clicking the “Tracks” button)
+`"name": STR`
+* A string as track name
+
+`"type": STR`
+* Typecode of the track. Allowed values are:
+  * bigwig
+  * bigwigstranded
+  * bedj
+  * profilegenevalue
+  * junction
+  * mds3
+  * bam
+  * bampile
+  * hicstraw
+
+`"file": STR`
+`"url": STR`
+`"indexURL": STR`
+* Either “file” or “url” should be provided, but not both. When using “file”, provide the relative path to the track file starting from <TP> directory as is configured on the ProteinPaint server.
+* When using URL for tabix-indexed files, by default it requires the index file to share URL with the .gz file. When it’s not sharing the URL, the attribute “indexURL” must be used to provide the URL of the index file.
+
+`"toppad": INT`
+* Number of pixels as the padding space on the top, default: 5
+
+`"bottompad": INT`
+* Number of pixels as the padding space at the bottom, default: 5
+
+`"hidden": 1`
+* If set, the track will be hidden by default and can be found in the track menu (by clicking the “Tracks” button)
 
 ### [Track: bigWig for numerical data](#Table-of-contents) 
 Example: https://proteinpaint.stjude.org/examples/bigwig.html
