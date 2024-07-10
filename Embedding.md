@@ -5,6 +5,7 @@
 * [Quick start](#Quick-start)
 * [Required parameters](#Required-parameters)
 * [Genome browser view](#Genome-browser-view)
+  * [Defining view range](#Defining-view-range)
   * [URL parameters](#URL-parameters)
   * [Genome browser API](#Genome-browser-API)
 * [Gene view](#Gene-view)
@@ -118,6 +119,10 @@ View this example live at [https://proteinpaint.stjude.org/?appcard=bigwig](http
 
 Value is “true”. By setting this attribute it will require the “genome” to be set.
 
+**`width:INT`**
+
+Optional width of the genome browser in number of pixels.
+
 **`nativetracks:'RefGene'`**
 
 Show one or more native tracks. The tracks must be available from this genome on this ProteinPaint server. Value can be following:
@@ -163,7 +168,9 @@ An optional name for this legend.
 
 Required. Provide the path of a PNG image file from the “tp/” directory.
 
-**`Defining view range`**
+
+
+### [Defining view range](#table-of-contents)
 
 `position:'chr1:22222-33333'`
 
