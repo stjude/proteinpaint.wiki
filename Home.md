@@ -1,7 +1,6 @@
 # ProteinPaint 
 
-ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It was initially designed to visualize cancer coding mutations ([Nature Genetics 2016](https://www.nature.com/articles/ng.3466)), and later expanded to support more genomic data types from cancer ([Cancer Cell 2021](https://www.sciencedirect.com/science/article/pii/S1535610820306590)). At the core it is a genome browser to run different tracks on, and visualize diverse types of molecular and omics data at a genomic locus. Lately we're also focusing on population science, implementing data dictionaries, sample filtering, and biostatistics analysis, in the [Survivorship portal]( https://aacrjournals.org/cancerdiscovery/article/doi/10.1158/2159-8290.CD-23-1441/742905/St-Jude-Survivorship-Portal-sharing-and-analyzing). We also developed the [ProteinPaint BAM track](https://academic.oup.com/bioinformatics/article/39/5/btad300/7152275?login=true)
- for read alignment visualization and variant genotyping.
+ProteinPaint is a data visualization platform publicly accessible at https://proteinpaint.stjude.org/. It was originally a cancer mutation visualization tool ([Nature Genetics 2016](https://www.nature.com/articles/ng.3466), [Cancer Cell 2021](https://www.sciencedirect.com/science/article/pii/S1535610820306590)). It is rapidly evolving into a codebase for data portals, focusing on sharing and integrating multi-modal datasets from diverse biomedical cohort studies, such as the [St. Jude Survivorship portal]( https://survivorship.stjude.cloud/). ProteinPaint's visualization tools are also integrated in the NIH [Genomic Data Commons portal](https://portal.gdc.cancer.gov/analysis_page?app=).
 
 ## Customer References
 [Installation](https://docs.google.com/document/d/1tkEHG_vYtT-OifPV-tlPeWQUMsEd3aWAKf5ExOT8G34/edit): installation documentation for customers 
@@ -23,8 +22,4 @@ ProteinPaint it's a public web service at https://proteinpaint.stjude.org/. It w
 - [Survival Plot](Survival-plot)
 - [Violin Plot](Violin-plot)
 
-
-## Posters
-
-- [Survivorship portal poster for KIDS2023](images/sjlife-gav-kids23.pdf)
 
