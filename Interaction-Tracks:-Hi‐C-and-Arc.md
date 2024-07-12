@@ -16,6 +16,8 @@
 
 * [Interpreting Hi-C and Arc Interaction Tracks](#interpreting-Hi-C-and-arc-interaction-tracks)
 
+* [Conclusion](#conclusion)
+
 ***
 
 For examples of the Hi-C track, please visit the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic) on our homepage. Please visit the [Arc card](https://proteinpaint.stjude.org/?appcard=arc) for examples of the Arc track, also on our homepage. 
@@ -272,3 +274,7 @@ This view provides a linear, horizontal representation of the genomic region, wh
 ## [Interpreting Hi-C and Arc Interaction Tracks](#table-of-contents)
 
 Once you've loaded a Hi-C or Arc track, you'll see a series of arcs representing genomic interactions. Each arc connects two genomic regions that interact with each other. The height of the arc corresponds to the frequency of the interaction - higher arcs represent more frequent interactions.
+
+
+## [Conclusion](#table-of-contents)
+Hi-C and Arc interaction tracks are powerful tools for visualizing genomic structure. By understanding how to access and interpret these tracks, you can gain valuable insights into the three-dimensional organization of genomes. 
