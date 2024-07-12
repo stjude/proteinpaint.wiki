@@ -184,7 +184,7 @@ Example: https://proteinpaint.stjude.org/examples/pgv.html
 
 
 ### [Track: splice junction](#Table-of-contents)
-Example: https://proteinpaint.stjude.org/examples/junction.html
+Example: https://proteinpaint.stjude.org/?block=on&genome=hg19&junctionfile=RNA%20splice%20junction,proteinpaint_demo/hg19/junction/file.gz
 
     {
 	    "type": "junction",
