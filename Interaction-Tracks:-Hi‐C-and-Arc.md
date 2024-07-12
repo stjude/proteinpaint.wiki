@@ -14,6 +14,8 @@
 
 * [User interface](#User-interface)
 
+* [Interpreting Hi-C and Arc Interaction Tracks](#interpreting-Hi-C-and-arc-interaction-tracks)
+
 ***
 
 For examples of the Hi-C track, please visit the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic) on our homepage. Please visit the [Arc card](https://proteinpaint.stjude.org/?appcard=arc) for examples of the Arc track, also on our homepage. 
@@ -266,3 +268,7 @@ This view provides a linear, horizontal representation of the genomic region, wh
 
 <img width="1271" alt="Screenshot 2024-05-23 at 8 42 24 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/71e91fbf-95d2-4404-90a1-10f6e3abd7ba">
 
+
+## [Interpreting Hi-C and Arc Interaction Tracks](#table-of-contents)
+
+Once you've loaded a Hi-C or Arc track, you'll see a series of arcs representing genomic interactions. Each arc connects two genomic regions that interact with each other. The height of the arc corresponds to the frequency of the interaction - higher arcs represent more frequent interactions.
