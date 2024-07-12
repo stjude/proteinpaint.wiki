@@ -8,6 +8,8 @@
 
 * [BED-like file](#BED-like-file)
 
+* [Running the Hi-C track](#running-the-Hi-C-track)
+
 * [Embedded in website](#Embedded-in-website) 
 
 * [Runproteinpaint Parameters](#Runproteinpaint-Parameters)
@@ -105,7 +107,7 @@ Notes:
 * Interactions can be intra- or inter-chromosomal.
 * Genomic positions are 1-based. Start and stop can be the same position.
 
-# Running the Hi-C track
+# [Running the Hi-C track](#table-of-contents)
 
 ## Accessing Hi-C and Arc Interaction Tracks
 Follow these steps to access the Hi-C and Arc interaction tracks:
