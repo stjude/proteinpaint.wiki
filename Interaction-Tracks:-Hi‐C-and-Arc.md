@@ -18,7 +18,8 @@
 
 For examples of the Hi-C track, please visit the [Hi-C card](https://proteinpaint.stjude.org/?appcard=hic) on our homepage. Please visit the [Arc card](https://proteinpaint.stjude.org/?appcard=arc) for examples of the Arc track, also on our homepage. 
 
-##[Introduction to Hi-C and Arc Interaction Tracks](#table-of-contents)
+## [Introduction to Hi-C and Arc Interaction Tracks](#table-of-contents)
+
 Hi-C and Arc interaction tracks are powerful tools for visualizing the three-dimensional structure of the genome.
 
 Hi-C Tracks: Hi-C is a method that allows for the study of the three-dimensional architecture of genomes by coupling proximity-based ligation with massively parallel sequencing. The Hi-C tracks on ProteinPaint represent the frequency of interaction between different parts of the genome.
