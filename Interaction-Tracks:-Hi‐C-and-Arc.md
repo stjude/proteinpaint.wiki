@@ -273,7 +273,19 @@ This view provides a linear, horizontal representation of the genomic region, wh
 
 ## [Interpreting Hi-C and Arc Interaction Tracks](#table-of-contents)
 
-Once you've loaded a Hi-C or Arc track, you'll see a series of arcs representing genomic interactions. Each arc connects two genomic regions that interact with each other. The height of the arc corresponds to the frequency of the interaction - higher arcs represent more frequent interactions.
+Once you've successfully loaded a Hi-C or Arc track on the ProteinPaint server, you'll be presented with a visual representation of genomic interactions. This section will guide you through understanding these visualizations.
+
+### Understanding the Arcs
+The primary visual elements in both Hi-C and Arc tracks are arcs. Each arc represents an interaction between two genomic regions. The start and end points of the arc correspond to these interacting regions on the genome.
+
+### Frequency of Interactions
+The height of each arc is not arbitrary. It corresponds to the frequency of the interaction it represents. Higher arcs indicate more frequent interactions between the genomic regions they connect. This frequency is determined based on the data from the Hi-C or other chromatin conformation capture experiments.
+
+### Color Coding
+Depending on the specific settings of your ProteinPaint server, the arcs may also be color-coded. This color coding can provide additional information about the interactions, such as the strength of the interaction, the type of interaction, or other experiment-specific data. Be sure to refer to the legend or the specific documentation for your dataset to understand what these colors represent.
+
+### Interactions and Genomic Structure
+The interactions represented by these arcs can provide valuable insights into the three-dimensional structure of the genome. Regions that frequently interact are likely to be close to each other in the physical structure of the chromosome. By studying these interactions, researchers can gain insights into the spatial organization of the genome and how this organization affects gene regulation, genetic diseases, and other important biological processes.
 
 
 ## [Conclusion](#table-of-contents)
