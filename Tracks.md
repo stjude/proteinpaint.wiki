@@ -261,7 +261,7 @@ Bampile track can be used to examine the very rare alleles from a high-depth (ca
   * Name of the grade to use
 
 ### [Track: aicheck](#Table-of-contents)
-Example: https://proteinpaint.stjude.org/examples/aicheck.html
+Example: https://proteinpaint.stjude.org/?appcard=ai
 
 [Read the aicheck track tutorial.](https://docs.google.com/document/d/1dZIOoLLbQE-kmZ31Ia_5cud30d9UeRodP4hRCSw3HII/edit?usp=sharing)
 
