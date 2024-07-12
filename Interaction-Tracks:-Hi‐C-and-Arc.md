@@ -102,11 +102,16 @@ Notes:
 * Genomic positions are 1-based. Start and stop can be the same position.
 
 # Running the Hi-C track
-## From user interface
-* Navigate to the [ProteinPaint homepage](https://proteinpaint.stjude.org/)
+
+## Accessing Hi-C and Arc Interaction Tracks
+Follow these steps to access the Hi-C and Arc interaction tracks:
+
+* Navigate to the [ProteinPaint server](https://proteinpaint.stjude.org/) and load your data.
 * Select the appropriate genome assembly from the drop down in the header. Click on the genome browser button to the right. 
-* Click “Tracks” > “Add custom track” > “Interaction”
-* Select the data type from the radio buttons. Then fill in required information to add the track and display
+* Click on the "Tracks" button located in the top menu (“Tracks” > “Add custom track” > “Interaction”).
+* From the dropdown menu, select either "Add Hi-C Track" or "Add Arc Track" depending on your needs.
+* A popup window will appear. Here, choose the dataset you wish to visualize.
+
 
 ## From a URL
 Please see the [Hi-C URL parameter documentation](https://github.com/stjude/proteinpaint/wiki/URL-parameters#hi-c). All URL parameters are documented on [this wiki page](https://github.com/stjude/proteinpaint/wiki/URL-parameters).
