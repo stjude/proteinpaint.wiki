@@ -141,6 +141,9 @@ Example: https://proteinpaint.stjude.org/?block=on&genome=hg19&bigwigfile=BigWig
 
 For showing stranded RNA-seq coverage data as a pair of bigWig tracks, with forward strand on top and reverse strand on bottom.
 
+<img width="1020" alt="Screenshot 2024-07-15 at 9 39 00 AM" src="https://github.com/user-attachments/assets/b9730fec-e749-4877-84d3-78382ed4693a">
+
+
     {
 	    "name": "stranded RNA-seq coverage",
 	    "type": "bigwigstranded",
