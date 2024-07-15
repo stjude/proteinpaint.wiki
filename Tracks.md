@@ -532,7 +532,7 @@ To supply sample assay tracks for a custom GenomePaint track, use the “sample2
 
 A derivative of the “mdssvcnv” track is the multi-sample ASE track.
 
-Example: https://proteinpaint.stjude.org/examples/ase.html
+Example: https://proteinpaint.stjude.org/?appcard=ase
 
     { 
         type:'mdssvcnv',
@@ -608,6 +608,11 @@ A track file requires at least 3 columns, separated by tab:
 Each line is a genomic feature. Using a file with only the first 3 columns will produce a basic rendering of genomic segments.
 
 https://proteinpaint.stjude.org/?genome=hg19&block=1&bedjfile=test,proteinpaint_demo/hg19/misc/rmsk.bed3.gz
+
+<img width="1151" alt="Screenshot 2024-07-15 at 9 36 02 AM" src="https://github.com/user-attachments/assets/9e1a1766-59ef-43ff-be33-2d3b44380c91">
+
+
+
 
 Using JSON objects at the 4th column allows to richly describe the genomic features, which offers better flexibility compared to fixed columns of BED format and its variants. See section 3 about JSON object specification.
 
