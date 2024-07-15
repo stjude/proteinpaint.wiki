@@ -640,6 +640,7 @@ Genomic example:
     value: 0.5
 },
 ``` 
+Please see the chart on `dt` values below to decide which value to use. 
 
 Protein example: 
 ```
@@ -698,6 +699,27 @@ Function argument is an object with following keys:
 **`onloadalltk_always:(block)=>{...}`**
 
 Provide a callback that will run when the genome browser instance is updated and rendered every time. Argument is the “block” instance.
+
+**`dt`**
+
+A common parameter is `dt`. Please refer to this chart on which dt value to use
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-129fdb53-7fff-62e4-88ac-4dcf2a0407d6"><div dir="ltr" style="margin-left:87.75pt;" align="left">
+Item | Value
+-- | --
+snv indel | 1
+fusion rna |  2
+gene expression | 3
+cnv | 4
+sv | 5
+itd |  6
+del | 7
+nloss | 8
+closs | 9
+loh | 10
+metabolite intensity | 11
+
+</div></b>
 
 
 **`suppressErrors: []`**
