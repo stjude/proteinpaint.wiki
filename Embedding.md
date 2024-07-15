@@ -14,6 +14,7 @@
 * [Differential gene expression viewer](#Differential-gene-expression-viewer)
 * [Fusion editor](#Fusion-editor)
 * [Study view](#Study-view)
+* [Disco](#Disco)
 * [Other parameters](#Other-parameters)
 * [App Instance Tracking](#App-Instance-Tracking)
 
@@ -622,6 +623,9 @@ Loads a study view from a server-side JSON file.
 Value is the JSON file path starting from <TP> path.
 [Visit here for JSON file format](https://drive.google.com/open?id=121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE)
 
+## [Disco](#table-of-contents)
+Loads the disco plot from either custom data or target a sample from a dataset. Please see the `runproteinpaint()` calls from the [Disco plot examples](https://proteinpaint.stjude.org/?appcard=disco).
+
 ## [Other parameters](#table-of-contents)
 
 **`base_zindex:100`**
@@ -740,7 +744,6 @@ An object with keys by rendererType and values of the corresponding renderer ins
   * .getSchema(): obtain the heatmap configuration to recover the heatmap as currently rendered, given the same input files
 * pb: (TODO) a pie-bar aka pie charts renderer instance
 * sk: (TODO) a Sankey aka ribbon graph renderer instance
-* disco: (TODO) a Disco aka Circos renderer instance
 * sv: (TODO) a survival plot renderer instance
 
 
