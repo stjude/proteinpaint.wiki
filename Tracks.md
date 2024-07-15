@@ -181,7 +181,7 @@ If the reverse strand bigwig track has been prepared to have negative values, th
 
 
 ### [Track: genomic profile combined with gene expression value (PGV)](#Table-of-contents) 
-Example: https://proteinpaint.stjude.org/examples/pgv.html 
+Example: https://proteinpaint.stjude.org/?appcard=pgv 
 
 
 The PGV track is a combination of genomic profiling results and gene-level numerical values over a set of samples.
@@ -567,7 +567,7 @@ The track object contains one single attribute:
 
 
 ### [Track: ASE, single-sample](#Table-of-contents)
-Example: https://proteinpaint.stjude.org/examples/ase.single.html 
+Example: https://proteinpaint.stjude.org/?appcard=ase 
 
 This carries on-the-fly ASE analysis for a single sample.
 This track can be built standalone, or spawned from a multi-sample track (a special mode of mdssvcnv track)
