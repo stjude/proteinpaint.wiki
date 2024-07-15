@@ -220,7 +220,7 @@ The file has four columns:
 
 Each line represents a numerical value for a gene in a sample. The gene chromosome positions are for indexing purpose.
 
-The gene-value track should be compressed and indexed, and hosted in the same way as the [JSON-BED track](https://drive.google.com/open?id=1GP81rer7YEb0RpIej2XXfx-k7SCAL1Od9At_oczf06A).
+The gene-value track should be compressed and indexed, and hosted in the same way as the [JSON-BED track](#Track-JSON-BED-track-format).
 
 ### Track format with single type of gene-value
 
