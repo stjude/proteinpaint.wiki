@@ -624,7 +624,48 @@ Value is the JSON file path starting from <TP> path.
 [Visit here for JSON file format](https://drive.google.com/open?id=121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE)
 
 ## [Disco](#table-of-contents)
-Loads the disco plot from either custom data or target a sample from a dataset. Please see the `runproteinpaint()` calls from the [Disco plot examples](https://proteinpaint.stjude.org/?appcard=disco).
+Loads the disco plot from either custom data or target a sample from a dataset. 
+
+### Custom data:
+**`mlst`**
+An array of objects. Objects may either detail the genomic position or protein characteristics. 
+
+Genomic example: 
+```
+{
+    dt: 4,
+    chr: "chr1",
+    start: 1,
+    stop: 100000000,
+    value: 0.5
+},
+``` 
+
+Protein example: 
+```
+{
+    alt: "T",
+    chr: "chr1",
+    class: "M",
+    dt: 1,
+    gene: "H3F3A",
+    isoform: "NM_002107",
+    mname: "K28M",
+    position: 226252135,
+    ref: "A"
+},
+```
+### Datasets:
+In the disco object, define the dataset, genome, and sample id to launch the plot. Here's an example: 
+```
+disco: {
+    dslabel: "GDC",
+    genome: "hg38",
+    sample_id: "TCGA-85-7710-01A"
+}
+```
+
+Please see the `runproteinpaint()` calls from the [Disco plot examples](https://proteinpaint.stjude.org/?appcard=disco).
 
 ## [Other parameters](#table-of-contents)
 
