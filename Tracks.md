@@ -137,7 +137,7 @@ bigWig track attributes:
 
 
 ### [Track: a pair of bigWig for data from forward and reverse strands](#Table-of-contents)
-Example: https://proteinpaint.stjude.org/?block=on&genome=hg19&bigwigfile=BigWig_Demo,proteinpaint_demo/hg19/strandedbigwig/sense.bw
+Example: https://proteinpaint.stjude.org/?block=on&genome=hg19&bigwigfile=BigWig_Demo,proteinpaint_demo/hg19/bigwig/file.bw
 
 For showing stranded RNA-seq coverage data as a pair of bigWig tracks, with forward strand on top and reverse strand on bottom.
 
