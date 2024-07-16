@@ -4,6 +4,11 @@
 * Submit tracks by launching a genome browser, see below:
 * All text values are case-sensitive.
 
+
+![custom track workflow](https://github.com/user-attachments/assets/db53fba4-a978-46c2-820e-d84ced1ca1d5)
+
+
+
 ### [Table of contents](#Table-of-contents)
 * [Use these color names](#Use-these-color-names)
 * [Attributes applicable to all track types](#Attributes-applicable-to-all-track-types)
