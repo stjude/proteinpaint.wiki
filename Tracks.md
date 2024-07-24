@@ -668,6 +668,81 @@ This track can be built standalone, or spawned from a multi-sample track (a spec
         vcffile:'path/to/SJALL015643_D1.gz',
     },
 
+The pediatric tumor gene expression is annotated with the ASE status. This is indicated using bar colors:
+
+
+<img width="769" alt="Screenshot 2024-07-24 at 3 08 00 PM" src="https://github.com/user-attachments/assets/9d2af455-875a-477e-b74b-59c915f88621">
+
+Hover over a bar to see details about the ASE status.
+
+<img width="602" alt="Screenshot 2024-07-24 at 3 09 22 PM" src="https://github.com/user-attachments/assets/3d11871f-16e7-4a1f-b7d5-5b801f7afae6">
+
+At the bottom of the tooltip, the ASE call is further explained with four fields:
+
+* **#SNPs heterozygous in DNA**
+  * Total number of heterozygous SNPs in tumor genome over the gene body of this gene, as determined by tumor DNA sequencing
+
+
+* **#SNPs showing ASE in RNA**
+  * Number of such heterozygous markers showing mono-allelic expression. A binomial test with p-value cutoff is used to determine if one heterozygous SNP sufficiently deviates from 50%, if so this SNP is “ASE”. There should be 0 ASE SNPs for bi-allelic expressing genes, and >=1 for mono-allelic expressing genes.
+
+
+* **Mean delta of ASE SNPs**
+  * Mean value of (BAF-0.5) for all the markers. BAF: RNA B-allele frequency
+
+
+* **Q-value**
+  * First, the binomial p-values of all ASE SNPs for a gene are combined into one value using geometric mean; then, the combined p-values for all genes from a tumor are multiple-test corrected, to obtain this q-value for each gene.
+
+
+GenomePaint uses a decision tree to determine the ASE status of a gene in a sample (mono-allelic, bi-allelic, uncertain). To customize the cutoff values, click the gene label and select “Customize ASE/OHE parameters”:
+
+
+<img width="284" alt="Screenshot 2024-07-24 at 3 13 34 PM" src="https://github.com/user-attachments/assets/97097ba3-9704-45a8-a7ae-b68385a2a5c4">
+
+In the ASE decision tree, three cutoff values are customizable:
+
+<img width="261" alt="Screenshot 2024-07-24 at 3 14 08 PM" src="https://github.com/user-attachments/assets/cf3f667f-b3cf-4d9b-a5d7-0f0fb67dcbad">
+
+For ASE, values for number of heterozygous SNPs, number of ASE SNPs, mean delta, and q-value are precomputed (Cis-X, Yu et. al., in submission) and cannot be recomputed on-the-fly.
+
+### “Automatic” genes
+While you pan and zoom the view range, genes update automatically on the right in the expression column. It always shows the first gene in the view range.
+
+When you zoom out and there are multiple genes in the view range, you may want to view some other gene rather than the default leftmost one. Click on the gene label on top of the rank axis and find a list of gene names from the view range. Choose a gene to change. By choosing a gene here, whenever this gene is in the view range, it will always be shown irrespective of its order of appearance.
+
+
+<img width="161" alt="Screenshot 2024-07-24 at 3 15 21 PM" src="https://github.com/user-attachments/assets/72c3b404-2e3f-440d-a5ce-042239c4468c">
+
+### “Fixed” genes
+GenomePaint allows you to show the expression of multiple genes side-by-side:
+
+<img width="244" alt="Screenshot 2024-07-24 at 3 15 52 PM" src="https://github.com/user-attachments/assets/4256d291-0626-4960-baa5-da5355cb5705">
+
+The gene on the left is “automatic”. The gene on right is added by user, and will be always shown irrespective of the view range, hence the fixed genes.
+
+To add a fixed gene, click the gene label on top of the automatic expression rank axis to show the menu. Type into the search box on top of the menu to find matching gene names:
+
+
+<img width="165" alt="Screenshot 2024-07-24 at 3 16 00 PM" src="https://github.com/user-attachments/assets/e9945124-50da-4252-a74d-84ab45ad7e87">
+
+
+Select a gene from the list, and its expression rank will appear as a new column. More than 1 fixed genes can be added. The samples are aligned for both automatic and fixed genes.
+
+To remove a fixed gene, click the gene label and select “Remove”.
+
+<img width="304" alt="Screenshot 2024-07-24 at 3 16 05 PM" src="https://github.com/user-attachments/assets/d998c196-93ab-453f-9119-95ec997660f5">
+
+As an example, while browsing the recurrently duplicated NOTCH1 MYC enhancer locus in TALL, the distal target gene MYC is not in view range, thus its expression is not shown automatically.
+
+
+<img width="809" alt="Screenshot 2024-07-24 at 3 16 10 PM" src="https://github.com/user-attachments/assets/f46f2c77-31af-47ba-a761-461295ec8c7b">
+
+By adding MYC as a “fixed gene”, its expression is shown for TALL tumors with enhancer duplication:
+
+<img width="869" alt="Screenshot 2024-07-24 at 3 16 16 PM" src="https://github.com/user-attachments/assets/829371a2-ac9e-462c-ae1c-c8f6f7b1982e">
+
+
 
 ### [Track: Hi-C](#Table-of-contents)
 Defines the [Interaction track](https://github.com/stjude/proteinpaint/wiki/Interaction-Tracks:-Hi%E2%80%90C-and-Arc).
