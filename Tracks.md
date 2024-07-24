@@ -671,13 +671,17 @@ This track can be built standalone, or spawned from a multi-sample track (a spec
 The pediatric tumor gene expression is annotated with the ASE status. This is indicated using bar colors:
 
 
-<img width="769" alt="Screenshot 2024-07-24 at 3 08 00 PM" src="https://github.com/user-attachments/assets/9d2af455-875a-477e-b74b-59c915f88621">
+<img width="700" alt="Screenshot 2024-07-24 at 3 08 00 PM" src="https://github.com/user-attachments/assets/9d2af455-875a-477e-b74b-59c915f88621">
+
 
 Hover over a bar to see details about the ASE status.
 
+
 <img width="602" alt="Screenshot 2024-07-24 at 3 09 22 PM" src="https://github.com/user-attachments/assets/3d11871f-16e7-4a1f-b7d5-5b801f7afae6">
 
+
 At the bottom of the tooltip, the ASE call is further explained with four fields:
+
 
 * **#SNPs heterozygous in DNA**
   * Total number of heterozygous SNPs in tumor genome over the gene body of this gene, as determined by tumor DNA sequencing
@@ -700,11 +704,13 @@ GenomePaint uses a decision tree to determine the ASE status of a gene in a samp
 
 <img width="284" alt="Screenshot 2024-07-24 at 3 13 34 PM" src="https://github.com/user-attachments/assets/97097ba3-9704-45a8-a7ae-b68385a2a5c4">
 
+
 In the ASE decision tree, three cutoff values are customizable:
 
 <img width="261" alt="Screenshot 2024-07-24 at 3 14 08 PM" src="https://github.com/user-attachments/assets/cf3f667f-b3cf-4d9b-a5d7-0f0fb67dcbad">
 
 For ASE, values for number of heterozygous SNPs, number of ASE SNPs, mean delta, and q-value are precomputed (Cis-X, Yu et. al., in submission) and cannot be recomputed on-the-fly.
+
 
 ### “Automatic” genes
 While you pan and zoom the view range, genes update automatically on the right in the expression column. It always shows the first gene in the view range.
@@ -714,10 +720,13 @@ When you zoom out and there are multiple genes in the view range, you may want t
 
 <img width="161" alt="Screenshot 2024-07-24 at 3 15 21 PM" src="https://github.com/user-attachments/assets/72c3b404-2e3f-440d-a5ce-042239c4468c">
 
+
 ### “Fixed” genes
 GenomePaint allows you to show the expression of multiple genes side-by-side:
 
+
 <img width="244" alt="Screenshot 2024-07-24 at 3 15 52 PM" src="https://github.com/user-attachments/assets/4256d291-0626-4960-baa5-da5355cb5705">
+
 
 The gene on the left is “automatic”. The gene on right is added by user, and will be always shown irrespective of the view range, hence the fixed genes.
 
@@ -731,7 +740,9 @@ Select a gene from the list, and its expression rank will appear as a new column
 
 To remove a fixed gene, click the gene label and select “Remove”.
 
+
 <img width="304" alt="Screenshot 2024-07-24 at 3 16 05 PM" src="https://github.com/user-attachments/assets/d998c196-93ab-453f-9119-95ec997660f5">
+
 
 As an example, while browsing the recurrently duplicated NOTCH1 MYC enhancer locus in TALL, the distal target gene MYC is not in view range, thus its expression is not shown automatically.
 
