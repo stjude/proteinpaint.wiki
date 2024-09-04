@@ -413,12 +413,17 @@ https://proteinpaint.stjude.org/?gdcbamslice=1&gdc_id=83da8958-a18d-4843-a451-ed
 
 ## [Internal Use](#table-of-contents)
 
-`appcard=<jsonfilename>`
+`appcard=<json file name || partial or complete card name>`
 
 **For internal use: Render a track or app sandbox from the app drawer with the json file name. 
 
-URL format: 
-	?appcard=bigwig
+Acceptable URL formats for the JSON BED card: 
+	?appcard=bedj OR ?appcard=JSON OR ?appcard=JSON BED
+
+To open a specific example, use `&example=<example name>
+
+Example: Open the Numeric Filter example in the JSON BED card
+	?appcard=bed&example=Numeric Filter
 
 Examples: 
  * BigWig: https://proteinpaint.stjude.org/?appcard=bigwig
