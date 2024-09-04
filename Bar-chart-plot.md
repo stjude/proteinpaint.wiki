@@ -1,0 +1,1 @@
+The bar chart serves as the default summary visualization for discrete variables. By overlaying the plot with a secondary term, users can generate a stratified bar chart for comparative analysis. The 'divide by' function further segments the data by category, enabling straightforward comparisons between distinct groups.
