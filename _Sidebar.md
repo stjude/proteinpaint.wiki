@@ -1,10 +1,9 @@
 * [Home](https://github.com/stjude/proteinpaint/wiki)
 * Installation
-   * [Buiding a deps image](https://github.com/stjude/proteinpaint/wiki/Buiding-a-deps-image)
+   * [Building a deps image](https://github.com/stjude/proteinpaint/wiki/Buiding-a-deps-image)
    * [Installation Option A: Pull a Prebuilt Image (Recommended)](https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended))
    * [Installation Option B: Use NPM](https://github.com/stjude/proteinpaint/wiki/Installation-Option-B:-Use-NPM)
    * [Installation Option C: Build from Source](https://github.com/stjude/proteinpaint/wiki/Installation-Option-C:-Build-from-Source)
-   * 
 * Usage
    * [Embedding](https://github.com/stjude/proteinpaint/wiki/Embedding)
    * [URL parameters](https://github.com/stjude/proteinpaint/wiki/URL-parameters)
