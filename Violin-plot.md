@@ -1,1 +1,1 @@
-The violin plot displays the distribution of continuous variables in a highly configurable format. 
+The violin plot presents the distribution of continuous variables in a versatile and highly customizable format. Users may select between kernel density estimation (KDE) or histogram methods and toggle between linear or logarithmic scales. A range of controls, including adjustments for height, color, etc., are provided to ensure a tailored visualization experience. 
