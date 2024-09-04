@@ -11,7 +11,7 @@
    * [Automated Change Log](https://github.com/stjude/proteinpaint/wiki/Automated-Change-Log)
    * [Pull Request Checklist](https://github.com/stjude/proteinpaint/wiki/Pull-Request-Checklist)
 * Plots
-   * [Barchart](https://github.com/stjude/proteinpaint/wiki/Barchart-plot)
+   * [Bar chart plot](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot)
    * [Matrix](https://github.com/stjude/proteinpaint/wiki/Matrix)
    * [Scatter plot](https://github.com/stjude/proteinpaint/wiki/Scatter-plot)
    * [Summary plot](https://github.com/stjude/proteinpaint/wiki/Summary-plot)
