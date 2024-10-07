@@ -89,9 +89,10 @@ Example minimal serverconfig.json in the container dir
 
 In case everything works as expected locally, release a new deps image using [CI action. ](https://github.com/stjude/proteinpaint/actions/workflows/CD-publish-deps-image.yml):
 
-In case the build is successful, update the  
 
 `https://github.com/stjude/proteinpaint/actions/workflows/CD-publish-deps-image.yml`
+
+In case the build is successful, the deps image versions are updated inside of:  
 
 `proteinpaint/container/ppfull/Dockerfile`
 
