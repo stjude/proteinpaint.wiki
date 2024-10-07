@@ -105,9 +105,9 @@ and:
 `ARG VERSION=NEW_VERSION`
 
 
-Read the new version [github repo](https://github.com/stjude/proteinpaint/pkgs/container/ppfull). 
+It's possible to read the new version here: [github repo](https://github.com/stjude/proteinpaint/pkgs/container/ppfull). 
 
-Merge to master and start a new release using [the github action](https://github.com/stjude/proteinpaint/actions/workflows/CD-create-release.yml).
+Start a new release using [the github action](https://github.com/stjude/proteinpaint/actions/workflows/CD-create-release.yml).
 
 
 
