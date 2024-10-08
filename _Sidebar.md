@@ -19,6 +19,7 @@
    * [Violin plot](https://github.com/stjude/proteinpaint/wiki/Violin-plot)
 * [Tracks](https://github.com/stjude/proteinpaint/wiki/Tracks)
    * [Interaction Tracks: Hi‐C and Arc](https://github.com/stjude/proteinpaint/wiki/Interaction-Tracks:-Hi%E2%80%90C-and-Arc)
+   * [Mds3 Lollipop](https://github.com/stjude/proteinpaint/wiki/Mds3-Lollipop)
    * [Track list and Facet Table](https://github.com/stjude/proteinpaint/wiki/Track-list-and-Facet-Table)
 * Apps
    * [Data Browser](https://github.com/stjude/proteinpaint/wiki/Data-Browser)
