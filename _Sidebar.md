@@ -4,12 +4,12 @@
    * [Installation Option A: Pull a Prebuilt Image (Recommended)](https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended))
    * [Installation Option B: Use NPM](https://github.com/stjude/proteinpaint/wiki/Installation-Option-B:-Use-NPM)
    * [Installation Option C: Build from Source](https://github.com/stjude/proteinpaint/wiki/Installation-Option-C:-Build-from-Source)
-* Usage
-   * [Embedding](https://github.com/stjude/proteinpaint/wiki/Embedding)
-   * [URL parameters](https://github.com/stjude/proteinpaint/wiki/URL-parameters)
 * Development
    * [Automated Change Log](https://github.com/stjude/proteinpaint/wiki/Automated-Change-Log)
    * [Pull Request Checklist](https://github.com/stjude/proteinpaint/wiki/Pull-Request-Checklist)
+* Usage
+   * [Embedding](https://github.com/stjude/proteinpaint/wiki/Embedding)
+   * [URL parameters](https://github.com/stjude/proteinpaint/wiki/URL-parameters)
 * Plots
    * [Bar chart plot](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot)
    * [Matrix](https://github.com/stjude/proteinpaint/wiki/Matrix)
