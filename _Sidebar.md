@@ -1,29 +1,29 @@
 * [Home](https://github.com/stjude/proteinpaint/wiki)
 * Installation
-   * [Building a deps image](https://github.com/stjude/proteinpaint/wiki/Buiding-a-deps-image)
-   * [Installation Option A: Pull a Prebuilt Image (Recommended)](https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended))
-   * [Installation Option B: Use NPM](https://github.com/stjude/proteinpaint/wiki/Installation-Option-B:-Use-NPM)
-   * [Installation Option C: Build from Source](https://github.com/stjude/proteinpaint/wiki/Installation-Option-C:-Build-from-Source)
+  * [Building a deps image](https://github.com/stjude/proteinpaint/wiki/Buiding-a-deps-image)
+  * [Installation Option A: Pull a Prebuilt Image (Recommended)](https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended))
+  * [Installation Option B: Use NPM](https://github.com/stjude/proteinpaint/wiki/Installation-Option-B:-Use-NPM)
+  * [Installation Option C: Build from Source](https://github.com/stjude/proteinpaint/wiki/Installation-Option-C:-Build-from-Source)
 * Development
-   * [Automated Change Log](https://github.com/stjude/proteinpaint/wiki/Automated-Change-Log)
-   * [Pull Request Checklist](https://github.com/stjude/proteinpaint/wiki/Pull-Request-Checklist)
+  * [Automated Change Log](https://github.com/stjude/proteinpaint/wiki/Automated-Change-Log)
+  * [Pull Request Checklist](https://github.com/stjude/proteinpaint/wiki/Pull-Request-Checklist)
 * Usage
-   * [Embedding](https://github.com/stjude/proteinpaint/wiki/Embedding)
-   * [URL parameters](https://github.com/stjude/proteinpaint/wiki/URL-parameters)
+  * [Embedding](https://github.com/stjude/proteinpaint/wiki/Embedding)
+  * [URL parameters](https://github.com/stjude/proteinpaint/wiki/URL-parameters)
 * Plots
-   * [Bar chart plot](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot)
-   * [Matrix](https://github.com/stjude/proteinpaint/wiki/Matrix)
-   * [Scatter plot](https://github.com/stjude/proteinpaint/wiki/Scatter-plot)
-   * [Summary plot](https://github.com/stjude/proteinpaint/wiki/Summary-plot)
-   * [Survival plot](https://github.com/stjude/proteinpaint/wiki/Survival-plot)
-   * [Violin plot](https://github.com/stjude/proteinpaint/wiki/Violin-plot)
+  * [Bar chart plot](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot)
+  * [Matrix](https://github.com/stjude/proteinpaint/wiki/Matrix)
+  * [Scatter plot](https://github.com/stjude/proteinpaint/wiki/Scatter-plot)
+  * [Summary plot](https://github.com/stjude/proteinpaint/wiki/Summary-plot)
+  * [Survival plot](https://github.com/stjude/proteinpaint/wiki/Survival-plot)
+  * [Violin plot](https://github.com/stjude/proteinpaint/wiki/Violin-plot)
 * [Tracks](https://github.com/stjude/proteinpaint/wiki/Tracks)
-   * [Interaction Tracks: Hi‐C and Arc](https://github.com/stjude/proteinpaint/wiki/Interaction-Tracks:-Hi%E2%80%90C-and-Arc)
-   * [Mds3 Lollipop](https://github.com/stjude/proteinpaint/wiki/Mds3-Lollipop)
-   * [Track list and Facet Table](https://github.com/stjude/proteinpaint/wiki/Track-list-and-Facet-Table)
+  * [Interaction Tracks: Hi‐C and Arc](https://github.com/stjude/proteinpaint/wiki/Interaction-Tracks:-Hi%E2%80%90C-and-Arc)
+  * [Mds3 Lollipop](https://github.com/stjude/proteinpaint/wiki/Mds3-Lollipop)
+  * [Track list and Facet Table](https://github.com/stjude/proteinpaint/wiki/Track-list-and-Facet-Table)
 * Apps
-   * [Data Browser](https://github.com/stjude/proteinpaint/wiki/Data-Browser)
+  * [Data Browser](https://github.com/stjude/proteinpaint/wiki/Data-Browser)
 * Publications
-   * [St. Jude Survivorship Portal Data Releases](https://github.com/stjude/proteinpaint/wiki/St.-Jude-Survivorship-Portal-Data-Releases)
+  * [St. Jude Survivorship Portal Data Releases](https://github.com/stjude/proteinpaint/wiki/St.-Jude-Survivorship-Portal-Data-Releases)
 
 
