@@ -1,4 +1,10 @@
-# Overview
+### [Table of contents](#Table-of-contents)
+* [Overview](#Overview)
+* [Skewer data and rendering](#Skewer-data-and-rendering)
+* [Other customizations](#Other-customizations)
+
+
+# [Overview](#Table-of-contents)
 Same configurations may be applied for both official and custom tracks.
 ```
 runpp({
@@ -42,7 +48,7 @@ mOverlay = {
   data: [ {pos,alleles,r2} ] // r2 values for variants from the view range
 }
 ```
-# Skewer data and rendering
+# [Skewer data and rendering](#Table-of-contents)
 Data types renderable in the “skewer” track, including SNV/indels, and fusion/SV breakpoints.
 
 ## Highlighting data points
@@ -186,7 +192,7 @@ legend: {
 }
 ```
 
-# Other customizations
+# [Other customizations](#Table-of-contents)
 ## tk.filter0={}
 Provide a JSON object to be used when querying GDC API.
 ```
