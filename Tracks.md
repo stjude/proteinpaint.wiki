@@ -98,7 +98,7 @@ Example:
    * `"className": STR` creates the legend label to the left of the custom mutation
    * Define all the customizations using the class code in `"classes": {}`
       * `"label": STR` is the label used in the visualization and the legend
-      * `"color": STR` the color within the visualization and legend
+      * `"color": STR` the color within the visualization and legend, Use [web color names](https://en.wikipedia.org/wiki/Web_colors), HEX colors (e.g. #ff0000), or rgb color codes (e.g. rgb(255,0,0)). 
       * `"desc": STR` appears when clicking on the mutation in the legend
 * Example: 
 ```
