@@ -93,7 +93,26 @@ Example:
 `"hidden": 1`
 * If set, the track will be hidden by default and can be found in the track menu (by clicking the “Tracks” button)
 
-
+`"mclassOverride": {}`
+* Customize the appearance of mutations with the mclassOverride argument.
+   * `"className": STR` creates the legend label to the left of the custom mutation
+   * Define all the customizations using the class code in `"classes": {}`
+      * `"label": STR` is the label used in the visualization and the legend
+      * `"color": STR` the color within the visualization and legend
+      * `"desc": STR` appears when clicking on the mutation in the legend
+* Example: 
+```
+"mclassOverride": {
+    "className": "Amino Acid Phosphosite",
+    "classes":{
+        "M": {
+            "label": "Threonine",
+            "color": "#2874A6",
+            "desc": "phosphorylated amino acid"
+        }
+    }
+}
+``` 
 
 
 ### [Track: bigWig for numerical data](#Table-of-contents) 
