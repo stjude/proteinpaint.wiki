@@ -25,5 +25,7 @@
   * [Data Browser](https://github.com/stjude/proteinpaint/wiki/Data-Browser)
 * Publications
   * [St. Jude Survivorship Portal Data Releases](https://github.com/stjude/proteinpaint/wiki/St.-Jude-Survivorship-Portal-Data-Releases)
+* References
+  * [Mutation Class Codes](https://github.com/stjude/proteinpaint/wiki/Class-Mutations-Reference)
 
 
