@@ -38,6 +38,9 @@ the naming convention: Level_[##].
 ### Categories: JSON
 Optional. Specify term labels, show/hide, etc. options for individual terms in a JSON format. Example: {"1":{"label":"Yes"}, "0":{"label":"No"}}
 
+### Unit: String
+Optional. Specify the unit for numeric terms. Only applies to numeric terms.  
+
 Options: 
 * Label: STR. Required. Value will be displayed as the label in the charts
 * uncomputable: true/false. Optional. True removes from term from chart displays
@@ -45,12 +48,13 @@ Options:
 Below is a copied example of a tab delimited phenotree.
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-c82ca25c-7fff-f502-3ba1-02ff806b856f"><div dir="ltr" style="margin-left:-17.25pt;" align="left">
-Level_1 | Level_2 | Level_3 | Level_4 | Variable | type | Categories
--- | -- | -- | -- | -- | -- | --
-Genomic Profiling Status | Whole Genome Sequencing | - | - | wgs_sequenced | categorical | {"1":{"label":"Yes"}}
-Genomic Profiling Status | SNP Array 6.0 | - | - | snp6_genotyped | categorical | {"1":{"label":"Yes"}, "0":{"label":"No"}}
-Cancer- related Variables | Treatment | Alkylating Agents, mg/m2 | Cyclophosphamide | cyclophosphamide_5 | float | {"0":{"label":"not exposed;"}, "-8888":{"label":"exposed, dose unknown"}, "-9999":{"label":"unknown"} }
-Cancer- related Variables | Treatment | Alkylating Agents, mg/m2 | Cumulative Alkylating Agents | aaclassic_5 | float | {"0":{"label":"not exposed;"}, "-8888":{"label":"exposed, dose unknown"}, "-9999":{"label":"unknown exposure"} }
+Level_1 | Level_2 | Level_3 | Level_4 | Variable | type | Categories | Unit
+-- | -- | -- | -- | -- | -- | -- | --
+Genomic Profiling Status | Whole Genome Sequencing | - | - | wgs_sequenced | categorical | {"1":{"label":"Yes"}} | 
+Genomic Profiling Status | SNP Array 6.0 | - | - | snp6_genotyped | categorical | {"1":{"label":"Yes"}, "0":{"label":"No"}} | 
+Cancer- related Variables | Treatment | Alkylating Agents, mg/m2 | Cyclophosphamide | cyclophosphamide_5 | float | {"0":{"label":"not exposed;"}, "-8888":{"label":"exposed, dose unknown"}, "-9999":{"label":"unknown"} } | 
+Cancer- related Variables | Treatment | Alkylating Agents, mg/m2 | Cumulative Alkylating Agents | aaclassic_5 | float | {"0":{"label":"not exposed;"}, "-8888":{"label":"exposed, dose unknown"}, "-9999":{"label":"unknown exposure"} } | 
+Genomic Profiling Status | Age (years) at SNP Array 6.0 sample collection | - | - | snp6_sample_age | integer | {"-994":{"label":"N/A:CCSS"}} | years
 
 </div></b>
 
