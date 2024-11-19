@@ -31,6 +31,7 @@
 ## [Quick start](#table-of-contents)
 Create an HTML file with following content and display it in the web browser to see embedding in action:
 
+```html
 <html>
 <body>
 <script src="https://proteinpaint.stjude.org/bin/proteinpaint.js" charset="utf-8"></script>
@@ -61,7 +62,7 @@ Create an HTML file with following content and display it in the web browser to 
 
     </body>
     </html>
-
+```
 
 View this example live at [https://proteinpaint.stjude.org/?appcard=bigwig](https://proteinpaint.stjude.org/?appcard=bigwig)
 
