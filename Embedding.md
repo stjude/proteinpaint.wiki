@@ -215,7 +215,7 @@ For more information about URL parameters, please [refer to the wiki page.](http
 By executing “runproteinpaint()” in your embedding code, it will return a promise and resolve to an object with the attribute “block”. The block attribute is the genome browser object which provides the following methods so you can manipulate the genome browser through your code.
 
 **`Changing view range`**
-
+```js
     runproteinpaint({ block:true, …  })
     .then(_=>{
       _.block.jump_1basedcoordinate('chr1:222-333')
@@ -223,19 +223,20 @@ By executing “runproteinpaint()” in your embedding code, it will return a pr
       // alternatively, use {chr,start} to zoom in to finest level
       _.block.jump_1basedcoordinate({chr:'chr1',start:222})
     })
+```
 
 **`Highlight a region`**
-
+```js
     runproteinpaint({ block:true, …  })
     .then(_=>{
       _.block.highlight_1basedcoordinate('chr1:222-333')
     })
-
+```
 
 **`Only show specific tracks for a track type`**
 
 All the other tracks of the same type will be turned hidden.
-
+```js
     runproteinpaint({ block:true, …  })
     .then(_=>{
       _.block.showTrackByFile([
@@ -243,10 +244,10 @@ All the other tracks of the same type will be turned hidden.
          {... another file}
       ]}
     })
-
+```
 
 **`Show given tracks`**
-
+```js
     runproteinpaint({ block:true, …  })
     .then(_=>{
       _.block.turnOnTrack([
@@ -254,10 +255,10 @@ All the other tracks of the same type will be turned hidden.
          {... another file}
       ]}
     })
-
+```
 
 **`Hide given tracks`**
- 
+```js
     runproteinpaint({ block:true, …  })
     .then(_=>{
       _.block.turnOffTrack([
@@ -265,7 +266,7 @@ All the other tracks of the same type will be turned hidden.
          {... another file}
       ]}
     })
-
+```
 
 ## [Gene view](#table-of-contents)
 
@@ -282,7 +283,7 @@ To launch a gene-view with the given gene. Value can be gene symbol (TP53) or is
 Supply an ENSEMBL/GENCODE gene ID to be converted to the canonical isoform of this gene. E.g. for ENSG00000133703 (KRAS), it will be converted to the default isoform ENST00000256078 and used for gene view.
 
 The feature must be enabled in the genome configuration on the server side.
-
+```js
     mds3_ssm2canonicalisoform:{}
     runproteinpaint({
       genome:'hg38',
@@ -294,7 +295,7 @@ The feature must be enabled in the genome configuration on the server side.
         { type:'mds3', dslabel:'GDC' }
       ]
     })
-
+```
 Only for the NCI GDC API support on hg38.
 Requires the hg38 genome and the GDC dataset.
 Supply a SSM ID to look for the gene annotated to this mutation, the canonical isoform of the gene will be used for the gene view. In above example, the SSM is KRAS G12V mutation and will yield the canonical isoform of ENST00000256078 for gene view.
@@ -317,12 +318,12 @@ Provide the variants as string, join multiple mutation names by comma. Unmatched
 
 
 Alternatively, provide an array of mutations. Each mutation is described using a few attributes, of which “name” is used for matching. In case no match can be found, the unmatched ones will be shown as a new track, thus the purpose of “codon” and “class”.
-
+```js
     hlaachange: [
         { name:'V617F',codon:617,class:'missense'},
         { name:'new datapoint',codon:500,class:'nonsense'}
     ]
-
+```
 
 Value of “class” can be either class code or label. See below for supported classes.
 
@@ -340,7 +341,7 @@ For adding one or multiple sets of predefined variants. See example.
 **`mclassOverride:{}`**
 
 To change the label and color of class codes (defined above), use mclassOverride:
-
+```json
     mclassOverride: {
         className: 'My Classes',
         classes: {
@@ -351,7 +352,7 @@ To change the label and color of class codes (defined above), use mclassOverride
             … more customized class codes
         }
     }
-
+```
 
 If a value is provided for ‘className’, the value will appear on the left-hand side of the class labels in the legend instead of ‘CLASS’. If not provided, the default ‘CLASS’ label will appear.
 
@@ -399,14 +400,14 @@ Each JSON object defines a track backed by a GenomePaint dataset, along with cus
 Following parameters will change the default behavior of the track.
 
 `singlesample: {}`
-
+```js
     singlesample:{
        name: STR,
        waterfall:{
           inuse: true
        }
     }
-
+```
 
 `isfull: BOOL`
 
@@ -416,12 +417,13 @@ Defines if to show in “dense” or “expanded” mode, works for multi-sample
 This overrides the default setting on the dataset.
 
 `sampleAttribute:{}`
-
+```js
     sampleAttribute:{
        "cancer_type": {
            hiddenvalues: [ "NBL", "RB" ]
        }
     }
+```
 
 Optional. If provided, will filter out samples if they match with the given sample attribute key and values.
 
