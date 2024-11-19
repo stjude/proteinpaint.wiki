@@ -95,6 +95,7 @@ Name of the reference genome
 
 ## [Genome browser view](#table-of-contents)
 
+```js
     runproteinpaint({
 	host:'https://proteinpaint.stjude.org',
 	holder:document.getElementById('a'),
@@ -114,6 +115,7 @@ Name of the reference genome
 		},
 	]
     })
+```
 
 View this example live at [https://proteinpaint.stjude.org/?appcard=bigwig](https://proteinpaint.stjude.org/?appcard=bigwig). Click on Examples and click on the Code button. 
 
