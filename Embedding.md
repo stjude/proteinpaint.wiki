@@ -283,8 +283,9 @@ To launch a gene-view with the given gene. Value can be gene symbol (TP53) or is
 Supply an ENSEMBL/GENCODE gene ID to be converted to the canonical isoform of this gene. E.g. for ENSG00000133703 (KRAS), it will be converted to the default isoform ENST00000256078 and used for gene view.
 
 The feature must be enabled in the genome configuration on the server side.
+
+`mds3_ssm2canonicalisoform:{}`
 ```js
-    mds3_ssm2canonicalisoform:{}
     runproteinpaint({
       genome:'hg38',
       mds3_ssm2canonicalisoform:{
@@ -341,7 +342,7 @@ For adding one or multiple sets of predefined variants. See example.
 **`mclassOverride:{}`**
 
 To change the label and color of class codes (defined above), use mclassOverride:
-```json
+```js
     mclassOverride: {
         className: 'My Classes',
         classes: {
