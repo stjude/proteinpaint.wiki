@@ -7,6 +7,9 @@ The purpose of the deps image is to speed up the build process by already having
 In case a new binary, R library, Rust dependency, etc is added to the project, it should be added to the deps image: 
 `proteinpaint/container/deps`
 
+It's recommended to prune all the images before building the deps image:
+`docker system prune -a`
+
 To test the updated deps image locally, perform the following steps:
 `cd /container/deps`
 `./version.sh deps`
@@ -46,7 +49,7 @@ and:
 ```bash
 cd container
 ./pack.sh
-./build2.sh -z server
+./build2.sh -z server #in case server only build is tested, execute this and the following step, otherwise skip both.
 ./run.sh ppserver:NEW_VERSION # requires a serverconfig.json, read the NEW_VERSION from the list of docker images. 
 ./build2.sh -z full
 ./run.sh ppfull:NEW_VERSION # requires a serverconfig.json, read the NEW_VERSION from the list of docker images. 
