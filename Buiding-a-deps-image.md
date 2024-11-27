@@ -8,6 +8,7 @@ In case a new binary, R library, Rust dependency, etc is added to the project, i
 `proteinpaint/container/deps`
 
 It's recommended to prune all the images before building the deps image:
+
 `docker system prune -a`
 
 To test the updated deps image locally, perform the following steps:
