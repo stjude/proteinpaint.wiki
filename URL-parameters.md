@@ -5,6 +5,7 @@
   * [Individual track types](#Individual-track-types)
     * [BigWig](#BigWig)
     * [BCF/VCF](#BCFVCF)
+    * [Lollipop/CNV/Mds3 track](#LollipopCNVMds3-track)
     * [Splice Junction](#Splice-Junction)
     * [JSON BED](#JSON-BED)
     * [BAM](#BAM)
@@ -139,6 +140,24 @@ Provide one above-mentioned bcf file that is remotely hosted. The index file URL
 
 
 Example: https://proteinpaint.stjude.org/?genome=hg38&gene=p53&mds3bcfurl=remote,https://proteinpaint.stjude.org/ppdemo/hg38/bcf/test.bcf.gz
+
+
+
+### [Lollipop/CNV/Mds3 track](#table-of-contents)
+
+`mds3=<dslabel>`
+
+Launch a track with support for GDC API.
+Example: https://proteinpaint.stjude.org/?genome=hg38&gene=ENST00000407796&mds3=GDC 
+
+Genome browser example: https://proteinpaint.stjude.org/?genome=hg38&block=1&position=chr2:208248128-208248783&mds3=GDC 
+
+CNV-only example: https://proteinpaint.stjude.org/?genome=hg38&block=1&position=chr2:208248128-208248783&mds3=GDC&cnvOnly=1
+
+Optional params:
+`“token=”` parameter can be used to supply a GDC token to access controlled data. Without it, it will only access open-access data.
+filterObj=what
+cnvOnly=true
 
 
 <br>
@@ -309,12 +328,7 @@ TODO add example here.
 
 Launches a custom GenomePaint track using configurations defined in a JSON file. [See JSON file specification](https://docs.google.com/document/d/1_eUrRsR9D-6AD5buNe30tmGICU-B3w67nz-XjpjnDyI/edit?usp=sharing).
 
-`mds3=<dslabel>`
 
-Launch a track with support for GDC API.
-Example: https://proteinpaint.stjude.org/?genome=hg38&gene=ENST00000407796&mds3=GDC 
-
-Optionally, the `“token=”` parameter can be used to supply a GDC token to access controlled data. Without it, it will only access open-access data.
 
 <br>
 <br>
