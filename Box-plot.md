@@ -15,4 +15,4 @@ Users may increase the width of the overall box plot in pixels.
 Both the plot height and padding are in pixels. Changing either one changes the individual box plots. The padding refers to the space between the box plots. 
 
 ### Dark mode 
-Checking on the Dark mode adds a black background and changes all text to white. This particular useful for very light colors. 
+Checking on the Dark mode adds a black background and changes all text to white. This is particularly useful when the default plot colors are very light. 
