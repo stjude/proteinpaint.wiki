@@ -52,7 +52,7 @@ and:
 ```bash
 cd container
 ./pack.sh
-./build2.sh -z server #in case server only build is tested, execute this and the following step, otherwise skip both.
+./build2.sh -z full server #in case server only build is tested, execute this and the following step, otherwise skip both.
 ./run.sh ppserver:NEW_VERSION # requires a serverconfig.json, read the NEW_VERSION from the list of docker images. 
 ./build2.sh -z full
 ./run.sh ppfull:NEW_VERSION # requires a serverconfig.json, read the NEW_VERSION from the list of docker images. 
