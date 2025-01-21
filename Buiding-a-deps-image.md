@@ -47,6 +47,8 @@ and:
 
 
 ## Simulate the Docker build:
+## Remove all previous builds/images in docker manually before the following steps.
+
 ```bash
 cd container
 ./pack.sh
@@ -114,5 +116,11 @@ It's possible to read the new version here: [github repo](https://github.com/stj
 Start a new release using [the github action](https://github.com/stjude/proteinpaint/actions/workflows/CD-create-release.yml).
 
 
+## to check logs of the pp server side code run:
 
+docker logs pp 
+
+## to check logs of the same ppfull container on the production servers run:
+
+podman logs {pp-cont_name}
 
