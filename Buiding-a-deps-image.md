@@ -49,13 +49,23 @@ and:
 ## Simulate the Docker build:
 ## Remove all previous builds/images in docker manually before the following steps.
 
+For the full build (recommended), do the following:
+
 ```bash
 cd container
 ./pack.sh
-./build2.sh -z full server #in case server only build is tested, execute this and the following step, otherwise skip both.
-./run.sh ppserver:NEW_VERSION # requires a serverconfig.json, read the NEW_VERSION from the list of docker images. 
 ./build2.sh -z full
 ./run.sh ppfull:NEW_VERSION # requires a serverconfig.json, read the NEW_VERSION from the list of docker images. 
+```
+It requires minimal `serverconfig.json` in the container dir.
+
+For the server only build which doesn't include client code, do the following:
+
+```bash
+cd container
+./pack.sh
+./build2.sh -z server #in case server only build is tested, execute this and the following step, otherwise skip both.
+./run.sh ppserver:NEW_VERSION # requires a serverconfig.json, read the NEW_VERSION from the list of docker images. 
 ```
 It requires minimal `serverconfig.json` in the container dir.
 
