@@ -18,18 +18,20 @@ The steps are fully explained in sections below.
 
 ## Set up a ProteinPaint instance
 
+(Skip this step if this is taken care of by ProteinPaint team)
+
 See details at https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended)
 
-Once set up, the instance should be accessible from a URL referred to as https://domain/of/proteinpaintservice.
+Once set up, the instance should be accessible from a URL referred to as `https://domain/of/proteinpaintservice` in this document.
 
-This instance should host a dataset that will be embedded into the portal, identified as "Dataset_Label". Details are out of scope here.
+This instance should host a dataset that will be embedded into the portal, identified as `Dataset_Label` in this document.
 
 This instance should enable JWT access control on this dataset, by adding the following contents to the serverconfig.json file.
 
-```
+```JSON
   "dsCredentials":{
     "Dataset_Label": {
-      "termdb": {
+      "*": {
          "Data_Portal_Domain": {
            "type": "jwt",
            "secret": "my-secret",
@@ -46,7 +48,11 @@ This instance should enable JWT access control on this dataset, by adding the fo
    }
 ```
 
-Note Data_Portal_Domain above should be replaced with actual domain value.
+Notes:
+1. `Data_Portal_Domain` is a placeholder and should be replaced with actual domain value.
+2. Keys under Dataset_Label are ProteiPaint routes under control.
+  - `*` means all routes are controlled. No parts of the dataset will be accessible without the token.
+  - `termdb` only sample-level data are controlled. Aggregated results e.g. [barchart](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot) will be accessible without the token.
 
 
 ## Embed ProteinPaint in the data portal
@@ -60,7 +66,7 @@ Method 2: Use NPM module (TODO)
 An external data portal, not ProteinPaint, must create the token.
 The portal generates a payload (an JSON object) as below:
 
-```
+```json
 {
   "datasets":["Dataset_Label"]
 }
@@ -77,7 +83,7 @@ The data portal will need to make the token available on the client side for nex
 
 The data portal client side code will invoke ProteinPaint client side code bundle by calling:
 
-```
+```javascript
 runproteinpaint({
   host:"https://domain/of/proteinpaintservice",
   holder:<DIV DOM element>,
@@ -97,3 +103,16 @@ Required parameters of "runproteinpaint()":
 * holder: a DIV DOM element in which ProteinPaint will render the data visualizations
 * mass: a Javascript object to launch the visualization for the dataset identified as "Dataset_Label", as well as its accompanying genome name.
 * getDatasetAccessToken: a Javascript callback to return the token string
+
+# Role-based user access control
+
+The previous section enables "on-or-off" access. To finetune the access based on user's role, at the token payload, insert the "clientAuthResult" property.
+
+```json
+{
+  "datasets":["Dataset_Label"],
+  "clientAuthResult":{
+    "key":"a set of key-value pairs based on actual design"
+  } 
+}
+```
