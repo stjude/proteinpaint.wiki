@@ -8,7 +8,7 @@ When enabled, only client requests carrying a valid token will be allowed to acc
 * Data portal: a web page that embeds the ProteinPaint visualization in it.
   * In this document, the URL of the data portal is referred to as `https://<Data_Portal_Domain>`
 * ProteinPaint instance: a web service running the ProteinPaint container serving a dataset that will be shown on the data portal. 
-  * In this document, the URL of the ProteinPaint service is referred to as `https://<domain/of/proteinpaintservice>`
+  * In this document, the URL of the ProteinPaint service is referred to as `https://<ProteinPaint_Domain>`
   * The dataset hosted in ProteinPaint instance is referred to as `<Dataset_Label>`
 
 ## General steps
@@ -55,25 +55,35 @@ Notes:
 
 ## Embed ProteinPaint in the data portal
 
-Method 1: In the portal HTML, include `<script src="https://<domain/of/proteinpaintservice>/bin/proteinpaint.js" charset="utf-8"></script>`. This generates a global function called "runproteinpaint()".
+Method 1: In the portal HTML, include `<script src="https://<ProteinPaint_Domain>/bin/proteinpaint.js" charset="utf-8"></script>`. This generates a global function called "runproteinpaint()".
 
-Method 2: Use NPM module (TODO)
+Method 2: Use NPM module (TODO link to proteinpaint/client/README.md once instructions are added)
 
 ## Data portal creates token
 
-An external data portal, not ProteinPaint, must create the token.
+The data portal, not ProteinPaint, must create the token.
 The portal generates a payload (an JSON object) as below:
 
 ```json
 {
-  "datasets":["<Dataset_Label>"]
+  "datasets":["<Dataset_Label>"],
+  "email":"<email or user id>",
+  "ip":"<optional IP address>",
+  "iat":"<issued at time>",
+  "exp":"<expire time>"
 }
 ```
 
-In which "Dataset_Label" is the dataset identifier supported in the ProteinPaint instance backend and will be embedded in the data portal with access-controll.
+For standard payload claim keywords, visit: https://datatracker.ietf.org/doc/html/rfc7519#section-4.1
 
-The data portal will sign the toke with a secret that is shared with the ProteinPaint instance. 
-To increase security, a "time-based salt" can be used to randomize the secret while ensuring it is synced with ProteinPaint (TODO explain).
+ProteinPaint requires these custom claim keywords:
+* `datasets`: an array containing "<Dataset_Label>" string
+* `email`: for identifying the user
+* `ip`: for identifying the user
+
+The data portal will sign the token with a secret that is shared with the ProteinPaint instance.
+The shared key could either be a public key from asymmetric encryption, or a private key from symmetric encryption.
+This detail is automatically handled using JWT header.
 
 The data portal will need to make the token available on the client side for next step.
 
@@ -83,12 +93,12 @@ The data portal client side code will invoke ProteinPaint client side code bundl
 
 ```javascript
 runproteinpaint({
-  host:"https://domain/of/proteinpaintservice",
+  host:"https://<ProteinPaint_Domain>",
   holder:<DIV DOM element>,
   mass:{
     state:{
-      dslabel:"Dataset_Label",
-      genome:"Genome_Name"
+      dslabel:"<Dataset_Label>",
+      genome:"<Genome_Name>"
     }
   },
   getDatasetAccessToken:()=>{}
@@ -96,11 +106,11 @@ runproteinpaint({
 ```
 
 Required parameters of "runproteinpaint()":
-
-* host: the domain to access the ProteinPaint web service
+`
+* host: the domain to access the ProteinPaint web service, which is `https://<ProteinPaint_Domain>`
 * holder: a DIV DOM element in which ProteinPaint will render the data visualizations
-* mass: a Javascript object to launch the visualization for the dataset identified as "Dataset_Label", as well as its accompanying genome name.
-* getDatasetAccessToken: a Javascript callback to return the token string
+* mass: a Javascript object to launch the visualization for the dataset identified as "<Dataset_Label>", as well as its accompanying genome name. TODO link to embedding param page.
+* getDatasetAccessToken: Data portal should generate this Javascript callback function. The function has no parameter, is not async, and will return the token string
 
 # Role-based user access control
 
