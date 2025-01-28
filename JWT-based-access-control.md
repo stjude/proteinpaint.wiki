@@ -1,25 +1,26 @@
 # Introduction
-ProteinPaint employs the secure JSON web token (JWT) method to perform access control.
-When enabled, only client requests carrying a valid token will be allowed to access a dataset, otherwise the request is denied. 
+ProteinPaint employs the secure JSON web token (JWT) method to perform access control ensuring that only authenticated client requests that carry a valid token will be allowed to access a dataset, otherwise the request is denied. 
+By following these steps, you ensure that only authorized users with a valid JWT can access the dataset within ProteinPaint.
 
 ## Terminologies
 
-* JWT: see [https://jwt.io/](https://jwt.io/)
-* Data portal: a web page that embeds the ProteinPaint visualization in it.
+* JWT: JSON web-token, a URL-safe way to transfer information between parties as a JSON object. For more information, visit [https://jwt.io/](https://jwt.io/)
+* Data portal: a separate web application that embeds the ProteinPaint visualizations within its interface.
   * In this document, the URL of the data portal is referred to as `https://<Data_Portal_Domain>`
-* ProteinPaint instance: a web service running the ProteinPaint container serving a dataset that will be shown on the data portal. 
+* ProteinPaint instance: a web service running the ProteinPaint container serving datasets that will be visualized within the data portal. 
   * In this document, the URL of the ProteinPaint service is referred to as `https://<ProteinPaint_Domain>`
   * The dataset hosted in ProteinPaint instance is referred to as `<Dataset_Label>`
 
 ## General steps
 
-* Step 1: Set up a ProteinPaint instance which hosts an access-restricted dataset
-* Step 2: A data portal creates and signs a token e.g. upon user log in and access verification.
-* Step 3: The data portal invokes ProteinPaint client side code bundle by passing the token.
+* Step 1: **Set up** a ProteinPaint instance which hosts an access-restricted dataset
+* Step 2: **Create and Sign** a JWT token e.g. upon user log in and access verification
+* Step 3: **Pass the token** The data portal invokes ProteinPaint client side code bundle by passing the token
+* Step 4: **Optionally** implement role-based access control by modifying the token payload.
 
 ## Set up a ProteinPaint instance
 
-(Skip this step if this is taken care of by ProteinPaint team)
+(Skip this step if this is taken care by the ProteinPaint team)
 
 See details at https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended)
 
@@ -48,8 +49,8 @@ This instance should enable access control on this dataset, by adding the follow
 ```
 
 Notes:
-* Keys under <Dataset_Label> are ProteiPaint routes under control.
-  * `*`: all routes are controlled. No parts of the dataset will be accessible without the token.
+* Keys under <Dataset_Label> are ProteinPaint routes under access control.
+  * `*`: all routes are access controlled. No parts of the dataset will be accessible without the token.
   * `termdb`: only sample-level data are controlled. Aggregated results e.g. [barchart](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot) will be accessible without the token.
 
 
@@ -62,7 +63,7 @@ Method 2: Use NPM module (TODO link to proteinpaint/client/README.md once instru
 ## Data portal creates token
 
 The data portal, not ProteinPaint, must create the token.
-The portal generates a payload (an JSON object) as below:
+The portal generates a payload (a JSON object) as below:
 
 ```json
 {
@@ -83,13 +84,13 @@ ProteinPaint requires these custom claim keywords:
 
 The data portal will sign the token with a secret that is shared with the ProteinPaint instance.
 The shared key could either be a public key from asymmetric encryption, or a private key from symmetric encryption.
-This detail is automatically handled using JWT header.
+This detail is automatically handled using the JWT header.
 
-The data portal will need to make the token available on the client side for next step.
+The data portal will need to make the token available on the client side for the next step.
 
-## Data portal passes token to ProteinPaint
+## Data portal passes the token to ProteinPaint
 
-The data portal client side code will invoke ProteinPaint client side code bundle by calling:
+The data portal client-side code will invoke the ProteinPaint client-side code bundle by calling:
 
 ```javascript
 runproteinpaint({
@@ -110,11 +111,11 @@ Required parameters of "runproteinpaint()":
 * host: the domain to access the ProteinPaint web service, which is `https://<ProteinPaint_Domain>`
 * holder: a DIV DOM element in which ProteinPaint will render the data visualizations
 * mass: a Javascript object to launch the visualization for the dataset identified as "<Dataset_Label>", as well as its accompanying genome name. TODO link to embedding param page.
-* getDatasetAccessToken: Data portal should generate this Javascript callback function. The function has no parameter, is not async, and will return the token string
+* getDatasetAccessToken: The data portal should generate this Javascript callback function. The function has no parameter, is not async, and will return the token string
 
 # Role-based user access control
 
-The previous section enables "on-or-off" access. To finetune the access based on user's role, at the token payload, insert the "clientAuthResult" property.
+The previous section enables "on-or-off" access. To finetune the access based on a user's role, at the token payload, insert the "clientAuthResult" property.
 
 ```json
 {
