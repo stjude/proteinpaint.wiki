@@ -1,20 +1,21 @@
 # Introduction
 ProteinPaint employs the secure JSON web token (JWT) method to perform access control.
-When enabled, only client requests carrying a valid JWT will be allowed to access a dataset, otherwise the request is denied. 
+When enabled, only client requests carrying a valid token will be allowed to access a dataset, otherwise the request is denied. 
 
 ## Terminologies
 
 * JWT: see [https://jwt.io/](https://jwt.io/)
-* Data portal: a separate web page outside of ProteinPaint that will embed the ProteinPaint visualization in it. (lame)
-* ProteinPaint instance: a web service running the ProteinPaint container serving a dataset that will be shown on the data portal.
+* Data portal: a web page that embeds the ProteinPaint visualization in it.
+  * In this document, the URL of the data portal is referred to as `https://<Data_Portal_Domain>`
+* ProteinPaint instance: a web service running the ProteinPaint container serving a dataset that will be shown on the data portal. 
+  * In this document, the URL of the ProteinPaint service is referred to as `https://<domain/of/proteinpaintservice>`
+  * The dataset hosted in ProteinPaint instance is referred to as `<Dataset_Label>`
 
 ## General steps
 
-* Step 1: A data portal creates and signs a token e.g. upon user log in and access verification.
-* Step 2: The data portal invokes ProteinPaint client side code bundle by passing the token.
-* Step 3: ProteinPaint backend receives the request and assess the token to enable access.
-
-The steps are fully explained in sections below.
+* Step 1: Set up a ProteinPaint instance which hosts an access-restricted dataset
+* Step 2: A data portal creates and signs a token e.g. upon user log in and access verification.
+* Step 3: The data portal invokes ProteinPaint client side code bundle by passing the token.
 
 ## Set up a ProteinPaint instance
 
@@ -22,23 +23,21 @@ The steps are fully explained in sections below.
 
 See details at https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended)
 
-Once set up, the instance should be accessible from a URL referred to as `https://domain/of/proteinpaintservice` in this document.
+This instance should host a dataset that will be embedded into the portal, identified as `<Dataset_Label>` in this document.
 
-This instance should host a dataset that will be embedded into the portal, identified as `Dataset_Label` in this document.
-
-This instance should enable JWT access control on this dataset, by adding the following contents to the serverconfig.json file.
+This instance should enable access control on this dataset, by adding the following contents to the serverconfig.json file.
 
 ```JSON
   "dsCredentials":{
-    "Dataset_Label": {
+    "<Dataset_Label>": {
       "*": {
-         "Data_Portal_Domain": {
+         "<Data_Portal_Domain>": {
            "type": "jwt",
-           "secret": "my-secret",
+           "secret": "<my-secret>",
            "dsnames": [
               {
-                "id": "Dataset_Label",
-                "label": "Dataset_Label"
+                "id": "<Dataset_Label>",
+                "label": "<Dataset_Label>"
               }
             ],
             "headerKey": "x-ds-access-token"
@@ -49,15 +48,14 @@ This instance should enable JWT access control on this dataset, by adding the fo
 ```
 
 Notes:
-1. `Data_Portal_Domain` is a placeholder and should be replaced with actual domain value.
-2. Keys under Dataset_Label are ProteiPaint routes under control.
-  - `*` means all routes are controlled. No parts of the dataset will be accessible without the token.
-  - `termdb` only sample-level data are controlled. Aggregated results e.g. [barchart](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot) will be accessible without the token.
+* Keys under <Dataset_Label> are ProteiPaint routes under control.
+  * `*`: all routes are controlled. No parts of the dataset will be accessible without the token.
+  * `termdb`: only sample-level data are controlled. Aggregated results e.g. [barchart](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot) will be accessible without the token.
 
 
 ## Embed ProteinPaint in the data portal
 
-Method 1: In the portal HTML, include `<script src="https://domain/of/proteinpaintservice/bin/proteinpaint.js" charset="utf-8"></script>`. This generates a global function called "runproteinpaint()".
+Method 1: In the portal HTML, include `<script src="https://<domain/of/proteinpaintservice>/bin/proteinpaint.js" charset="utf-8"></script>`. This generates a global function called "runproteinpaint()".
 
 Method 2: Use NPM module (TODO)
 
@@ -68,7 +66,7 @@ The portal generates a payload (an JSON object) as below:
 
 ```json
 {
-  "datasets":["Dataset_Label"]
+  "datasets":["<Dataset_Label>"]
 }
 ```
 
