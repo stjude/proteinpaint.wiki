@@ -49,9 +49,10 @@ This instance should enable access control on this dataset, by adding the follow
 ```
 
 Notes:
-* Keys under <Dataset_Label> are ProteinPaint routes under access control.
+* Keys under <Dataset_Label> are ProteinPaint routes under access control for this dataset.
   * `*`: all routes are access controlled. No parts of the dataset will be accessible without the token.
   * `termdb`: only sample-level data are controlled. Aggregated results e.g. [barchart](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot) will be accessible without the token.
+* Use "*" instead of <Dataset_Label> will secure all datasets.
 
 
 ## Embed ProteinPaint in the data portal
