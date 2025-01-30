@@ -1,5 +1,5 @@
 # Introduction
-ProteinPaint employs the secure JSON web token (JWT) method to perform access control ensuring that only authenticated client requests that carry a valid token will be allowed to access a dataset, otherwise the request is denied. 
+ProteinPaint employs the secure JSON web token (JWT) method to perform access control ensuring that only authenticated client requests carrying a valid token will be allowed access to a dataset, otherwise the request is denied. 
 By following these steps, you ensure that only authorized users with a valid JWT can access the dataset within ProteinPaint.
 
 ## Terminologies
@@ -9,7 +9,9 @@ By following these steps, you ensure that only authorized users with a valid JWT
   * In this document, the URL of the data portal is referred to as `https://<Data_Portal_Domain>`
 * ProteinPaint instance: a web service running the ProteinPaint container serving datasets that will be visualized within the data portal. 
   * In this document, the URL of the ProteinPaint service is referred to as `https://<ProteinPaint_Domain>`
-  * The dataset hosted in ProteinPaint instance is referred to as `<Dataset_Label>`
+  * The dataset hosted in ProteinPaint instance is referred to as `<Dataset_Label>` which is a short string
+
+
 
 ## General steps
 
@@ -18,15 +20,17 @@ By following these steps, you ensure that only authorized users with a valid JWT
 * Step 3: **Pass the token** The data portal invokes ProteinPaint client side code bundle by passing the token
 * Step 4: **Optionally** implement role-based access control by modifying the token payload.
 
+
+
 ## Set up a ProteinPaint instance
 
-(Skip this step if this is taken care by the ProteinPaint team)
+(Skip this step if this is taken care of by the ProteinPaint team)
 
 See details at https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended)
 
-This instance should host a dataset that will be embedded into the portal, identified as `<Dataset_Label>` in this document.
+This instance should host a dataset that will be embedded into the portal, identified as `<Dataset_Label>`.
 
-This instance should enable access control on this dataset, by adding the following contents to the serverconfig.json file.
+This instance should enable access control on <Dataset_Label>, by adding the following contents to the serverconfig.json file.
 
 ```JSON
   "dsCredentials":{
@@ -55,11 +59,15 @@ Notes:
 * Use "*" instead of <Dataset_Label> will secure all datasets.
 
 
+
+
 ## Embed ProteinPaint in the data portal
 
 Method 1: In the portal HTML, include `<script src="https://<ProteinPaint_Domain>/bin/proteinpaint.js" charset="utf-8"></script>`. This generates a global function called "runproteinpaint()".
 
-Method 2: Use NPM module (TODO link to proteinpaint/client/README.md once instructions are added)
+Method 2: Use NPM module. [See instructions](https://github.com/stjude/proteinpaint/blob/master/client/README.md).
+
+
 
 ## Data portal creates token
 
