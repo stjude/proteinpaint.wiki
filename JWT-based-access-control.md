@@ -46,7 +46,7 @@ This instance should enable access control on <Dataset_Label>, by adding the fol
               }
             ],
             "headerKey": "x-ds-access-token",
-            "looseIpCheck": false // 
+            "looseIpCheck": false
           }
         }
      }
