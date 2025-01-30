@@ -30,7 +30,7 @@ See details at https://github.com/stjude/proteinpaint/wiki/Installation-Option-A
 
 This instance should host a dataset that will be embedded into the portal, identified as `<Dataset_Label>`.
 
-This instance should enable access control on <Dataset_Label>, by adding the following contents to the serverconfig.json file.
+This instance should enable access control on <Dataset_Label>, by adding the following contents to the serverconfig.json file. See the [dsCredentials section in the serverconfig document](https://docs.google.com/document/d/12s4n1QSOWlxso9zK6L5aZAMuYYdX1Uz4Tu1ECW8tMsk/edit?tab=t.0#heading=h.4z0hzew5tvg)
 
 ```JSON
   "dsCredentials":{
@@ -45,7 +45,8 @@ This instance should enable access control on <Dataset_Label>, by adding the fol
                 "label": "<Dataset_Label>"
               }
             ],
-            "headerKey": "x-ds-access-token"
+            "headerKey": "x-ds-access-token",
+            "looseIpCheck": false // 
           }
         }
      }
