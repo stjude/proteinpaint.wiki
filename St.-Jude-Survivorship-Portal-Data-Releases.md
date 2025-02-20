@@ -1,3 +1,27 @@
+# Data Release Version 2
+
+## Overview
+
+In the second data release of the St. Jude Survivorship Portal, the number of survivors included from the Childhood Cancer Survivor Study (CCSS) has increased dramatically from 2,688 survivors to 25,735 survivors. In combination with the survivors included from the St. Jude Lifetime Cohort (SJLIFE, n=5,053), the total number of survivors included on the portal has increased from 7,741 survivors to 28,500 survivors, where 2,288 survivors are shared between both cohorts.
+
+## Data freezes
+
+The data freeze used for the SJLIFE cohort was the same as that used for the version 1 release (December 2018). The data freeze used for the CCSS cohort was the December 2023 data freeze.
+
+## Inclusion criteria
+
+For the SJLIFE cohort, criteria for including survivors in the portal were the same as those used in the version 1 release. For the CCSS cohort, all participants who have completed a questionnaire were included in the portal.
+
+## Phenotypic data
+
+Baseline phenotypic data are now available for all 25,735 CCSS survivors and longitudinal chronic health condition data are now available for 25,730 CCSS survivors. For the SJLIFE cohort, new demographic variables describing the location of survivors, such as Area Deprivation Index, Social Vulnerability Index, and Rural-Urban Commuting Area Code, have been added to the portal. Subsequent neoplasm data retrieved for SJLIFE survivors without a campus visit have also been added to the portal.
+
+## Genetic data
+
+All genetic data on the portal are still whole-genome sequencing data. For the SJLIFE cohort, the amount of genetic data on the portal has remained the same. For the CCSS cohort, the number of survivors with genetic data has increased from 2,688 survivors to 4,803 survivors. These additional survivors are those who are also enrolled in SJLIFE and thus have genetic data available from that cohort.
+
+
+
 # Data Release Version 1
 
 ## Overview
