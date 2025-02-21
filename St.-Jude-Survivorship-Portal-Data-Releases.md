@@ -14,7 +14,7 @@ For the SJLIFE cohort, criteria for including survivors in the portal were the s
 
 ## Phenotypic data
 
-Baseline phenotypic data are now available for all 25,735 CCSS survivors and longitudinal chronic health condition data are now available for 25,730 CCSS survivors. For the SJLIFE cohort, new demographic variables describing the location of survivors, such as Area Deprivation Index, Social Vulnerability Index, and Rural-Urban Commuting Area Code, have been added to the portal. Subsequent neoplasm data retrieved for SJLIFE survivors without a campus visit have also been added to the portal.
+Baseline phenotypic data are now available for all 25,735 CCSS survivors and longitudinal chronic health condition data are now available for 25,730 CCSS survivors. Diagnosis codes and their descriptions are now available for both the SJLIFE and CCSS cohorts. For the SJLIFE cohort, new demographic variables describing the location of survivors, such as Area Deprivation Index, Social Vulnerability Index, and Rural-Urban Commuting Area Code, have been added to the portal. Subsequent neoplasm data retrieved for SJLIFE survivors without a campus visit have also been added to the portal.
 
 ## Genetic data
 
