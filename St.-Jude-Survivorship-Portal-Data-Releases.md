@@ -2,7 +2,7 @@
 
 ## Overview
 
-In the second data release of the St. Jude Survivorship Portal, the number of survivors included from the Childhood Cancer Survivor Study (CCSS) has increased dramatically from 2,688 survivors to 25,735 survivors. In combination with the survivors included from the St. Jude Lifetime Cohort (SJLIFE, n=5,053), the total number of survivors included on the portal has increased from 7,741 survivors to 28,500 survivors, where 2,288 survivors are shared between both cohorts.
+In the second data release of the St. Jude Survivorship Portal, the number of survivors included from the Childhood Cancer Survivor Study (CCSS) has increased dramatically from 2,688 survivors to 25,735 survivors. In combination with the survivors included from the St. Jude Lifetime Cohort (SJLIFE, n=5,053), the total number of survivors included on the portal has increased from 7,741 survivors to 28,500 survivors, of which 2,288 survivors are enrolled in both cohorts.
 
 ## Data freezes
 
