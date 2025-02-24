@@ -14,6 +14,7 @@
 * Plots
   * [Bar chart plot](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot)
   * [Box plot](https://github.com/stjude/proteinpaint/wiki/Box-plot)
+  * [Correlation volcano](https://github.com/stjude/proteinpaint/wiki/Correlation-volcano)
   * [Differential analysis](https://github.com/stjude/proteinpaint/wiki/Differential-analysis)
   * [Matrix](https://github.com/stjude/proteinpaint/wiki/Matrix)
   * [Scatter plot](https://github.com/stjude/proteinpaint/wiki/Scatter-plot)
