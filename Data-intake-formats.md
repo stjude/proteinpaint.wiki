@@ -9,8 +9,13 @@ Initial steps to follow for crosschecking data formats:
 
 ## Somatic SNV/indel should be in VCF or tabular tab-delimited format with following fields in the header:
 
-Headers for SNV/indel tabular format: gene     refseq	chromosome	start	aachange	class	sample	origin	REF	ALT
-Headers for VCF format: #CHROM  POS     ID      REF     ALT     QUAL    FILTER  INFO    FORMAT 
+Headers for SNV/indel tabular format: 
+
+`gene     refseq	chromosome	start	aachange	class	sample	origin	REF	ALT`
+
+Headers for VCF format: 
+
+`#CHROM  POS     ID      REF     ALT     QUAL    FILTER  INFO    FORMAT `
 
 * **chromosome:** the chromosome number which could be a number from '1-22' or 'chr(number)'
 * **start or pos:** 1-based (vcf) or 0-based (tabular) position
@@ -21,7 +26,9 @@ NOTE: Headers for VCF should also include INFO, FORMAT fields, and any other if 
 
 ## SV and Fusion should be a tabular format with following fields:
 
-Headers tab delimited: gene_a	refseq_a	chr_a	position_a	strand_a	gene_b	refseq_b	chr_b	position_b	strand_b	origin	sample_name	fusion_gene	event_type
+Headers tab delimited: 
+
+`gene_a	refseq_a	chr_a	position_a	strand_a	gene_b	refseq_b	chr_b	position_b	strand_b	origin	sample_name	fusion_gene	event_type`
 
 * chromosome A
 * 0-based position A
@@ -40,12 +47,14 @@ NOTE: If fusion partner is absent or information is NA then fields_a or fields_b
 We currently support two types of CNV data: 
 
 a) Numeric type: exact number based on seg.mean
+
+Headers:
 `Sample ID   Chromosome  Start   End Value`
 
-`chromosome
-`0-based start position
-`0-based stop position
-`Magnitude of change, can be in log2(tumor/germline), or seg.mean etc. We need a consistent quantification for all CNV calls`
+* Chromosome: chromosome
+* Start: 0-based start position
+* End: 0-based stop position
+* Value: Magnitude of change, can be in log2(tumor/germline), or seg.mean etc. We need a consistent quantification for all CNV calls`
 
 b) Categorical type: gain or loss
 `sample_name	chrom	loc.start	loc.end	log2ratio	origin`
@@ -59,13 +68,13 @@ Headers (tab-delimited):
 
 NOTE: geneSymbol, bioType, annotationLevel are optional
 
-If possible additionally provide:
+If possible, additionally provide:
 * DNA sequencing read count per allele
 * RNAseq read count per allele (will be great if this can be available for cases with RNAseq)
 
 ## tSNE results based on bulk transcriptome or methylome should be a tabular file:
 * has a header row
-* has columns for sample and X/Y coordinates
+* has columns for 'sample' and 'X/Y coordinates'
 
 ## Clinical data can be in a tabular matrix with samples and variables on rows or columns.
 * When variables are on columns, there should be a row called DATATYPE to identify data type of each column. Supported values are "categorical", "integer", "float"
