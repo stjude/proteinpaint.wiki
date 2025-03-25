@@ -24,4 +24,8 @@ Users may increase the width of the overall box plot in pixels.
 Both the plot height and padding are in pixels. Changing either one changes the individual box plots. The padding refers to the space between the box plots. 
 
 ### Display
-The default display for the box plot is the lines shown in the predefined term color on a white background. For users with other visual needs, there are two other options available. 'Filled' displays the box plots with black lines and the box in the predefined term color. Dark mode adds a black background and changes all text to white and slightly brightens the predefined color for a higher contrast. This is particularly useful when the default plot colors are very light. 
+The default display for the box plot is the lines shown in the predefined term color on a white background. For users with other visual needs, there are two other options available. 'Filled' displays the box plots with black lines and the box in the predefined term color. Dark mode adds a black background and changes all text to white and slightly brightens the predefined color for a higher contrast. This is particularly useful when the default plot colors are very light. Users may change the color by clicking on the box plot label. See more below. 
+
+## Label menu
+Users may interact with the data or individual box plot by clicking on the box plot label. In that menu, options may be available to add a group shown in the Groups tab, a filter shown in the Filter tab, hide the box plot, or use the color picker to change the color. 
+
