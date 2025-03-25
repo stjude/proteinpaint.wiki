@@ -1,9 +1,9 @@
 Initial steps to follow for crosschecking data formats:
 
-1.**Reference genomes** - Check for reference genome species and version. For human genome check whether reference genome is hg19 or hg38. For certain datasets, a liftover might be required if coordinates are not available for one or the other reference genomes. 
-2.**Sample id's**- check for discrepancies in sample id's from one dataset to another including databases.
-3.**Headers**- Crosscheck headers in data files to make sure information in the text body matches. for example, length of chromosomes in VCF formats.
-4.**Missing fields** - check for missing fields or mislabeled fields from one dataset to another. To build db, all fields must be matching to the matrix and sample files.
+* 1.**Reference genomes** - Check for reference genome species and version. For human genome check whether reference genome is hg19 or hg38. For certain datasets, a liftover might be required if coordinates are not available for one or the other reference genomes. 
+* 2.**Sample id's**- check for discrepancies in sample id's from one dataset to another including databases.
+* 3.**Headers**- Crosscheck headers in data files to make sure information in the text body matches. for example, length of chromosomes in VCF formats.
+* 4.**Missing fields** - check for missing fields or mislabeled fields from one dataset to another. To build db, all fields must be matching to the matrix and sample files.
 
 # Intake formats for typical file types of a typical cancer genomic study
 
