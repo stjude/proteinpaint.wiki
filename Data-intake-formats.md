@@ -42,10 +42,10 @@ We currently support two types of CNV data:
 a) Numeric type: exact number based on seg.mean
 `Sample ID   Chromosome  Start   End Value`
 
-`* chromosome`
-`* 0-based start position`
-`* 0-based stop position`
-`* Magnitude of change, can be in log2(tumor/germline), or seg.mean etc. We need a consistent quantification for all CNV calls`
+`chromosome
+`0-based start position
+`0-based stop position
+`Magnitude of change, can be in log2(tumor/germline), or seg.mean etc. We need a consistent quantification for all CNV calls`
 
 b) Categorical type: gain or loss
 `sample_name	chrom	loc.start	loc.end	log2ratio	origin`
