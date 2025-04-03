@@ -88,4 +88,13 @@ If possible, additionally provide:
 * Exit code, 0=alive, 1=dead
 * (Additional columns for time to event and exit code could be added when more types of survival data are available)
 
+## Gene list for building tSNE and UMAP
+
+example file:
+`geneID  geneSymbol      bioType length  geneInfo        chromosome      start   end`
+`ENSG00000000XXX XYZ     protein_coding  2359.67 complement factor H     chr1    19AAAXXXX        19AAAXXXX`
+`ENSG00000000XXX ABC     protein_coding  2359.67 complement factor H     chr1    19AAAXXXX        19AAAXXXX`
+
+Gene length may be optional but better to be provided by the collaborator.
+
 ## Single-cell RNAseq TBA
