@@ -3,6 +3,7 @@ for customization.
 
 ### Installation
 
+## Step 1:
 Make sure, the docker client is running.
 
 ```bash
@@ -19,12 +20,14 @@ wget https://raw.githubusercontent.com/stjude/proteinpaint/master/utils/public-s
 chmod a+x *
 ```
 
+## Step 2:
 Download support files (such as appropriate reference genome files) using the download script:
 ```
 cd /path/to/proteinpaint/utils
 ./public-support-files-download.sh /path/to/tp_dir
 ```
 
+## Step 3:
 Test serverconfig.json
 ```
 {
