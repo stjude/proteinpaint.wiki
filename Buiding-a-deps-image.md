@@ -14,7 +14,7 @@ It's recommended to prune all the images before building the deps image:
 To test the updated deps image locally, perform the following steps:
 
 ```
-cd /container/deps
+cd container/deps
 ./version.sh deps
 ./build.sh
 ```
