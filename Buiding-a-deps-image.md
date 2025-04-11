@@ -1,4 +1,4 @@
-To get the latest image if not building, install the image as shown here: [github repo](https://github.com/stjude/proteinpaint/pkgs/container/ppfull). 
+## To get the latest image if not building one, install the image as shown here: [github repo](https://github.com/stjude/proteinpaint/pkgs/container/ppfull). 
 
 ## To build a new deps image follow the steps below:
 
