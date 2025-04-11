@@ -9,6 +9,11 @@ And then follow these steps:
 4. From the same folder now run the command: `run ./run.sh  ghcr.io/stjude/ppfull:{image version goes here}`
 5. Start your local instance for the port provided in the serverconfig (as an example, see serverconfig file configurations below).
 
+Hints:
+- inspect logs with 'docker logs pp'
+- ssh into the container with 'docker exec -it pp bash'
+- stop the container with 'docker stop pp'
+
 ## To build a new deps image follow the steps below:
 
 The deps image is placed in:
