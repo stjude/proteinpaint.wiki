@@ -1,3 +1,7 @@
+To get the latest image if not building, install the image as shown here: [github repo](https://github.com/stjude/proteinpaint/pkgs/container/ppfull). 
+
+## To build a new deps image follow the steps below:
+
 The deps image is placed in:
 `proteinpaint/container/deps`
 
@@ -124,11 +128,6 @@ and:
 `ARG VERSION=NEW_VERSION`
 
 
-It's possible to read the new version here: [github repo](https://github.com/stjude/proteinpaint/pkgs/container/ppfull). 
-
-Start a new release using [the github action](https://github.com/stjude/proteinpaint/actions/workflows/CD-create-release.yml).
-
-
 ## to check logs of the pp server side code run:
 
 docker logs pp 
@@ -137,3 +136,6 @@ docker logs pp
 
 podman logs {pp-cont_name}
 
+## To release the newly built image:
+
+Start a new release using [the github action](https://github.com/stjude/proteinpaint/actions/workflows/CD-create-release.yml).
