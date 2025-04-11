@@ -10,9 +10,10 @@ And then follow these steps:
 5. Start your local instance for the port provided in the serverconfig (as an example, see serverconfig file configurations below).
 
 Hints:
-- inspect logs with 'docker logs pp'
-- ssh into the container with 'docker exec -it pp bash'
-- stop the container with 'docker stop pp'
+- inspect logs with `docker logs pp`
+- ssh into the container with `docker exec -it pp bash`
+- stop the container with `docker stop pp`
+- to check logs of the same ppfull container on the production servers run: `podman logs {pp-cont_name}`
 
 ## To build a new deps image follow the steps below:
 
@@ -140,15 +141,6 @@ and:
 `proteinpaint/container/server/Dockerfile`
 
 `ARG VERSION=NEW_VERSION`
-
-
-## to check logs of the pp server side code run:
-
-docker logs pp 
-
-## to check logs of the same ppfull container on the production servers run:
-
-podman logs {pp-cont_name}
 
 ## To release the newly built image:
 
