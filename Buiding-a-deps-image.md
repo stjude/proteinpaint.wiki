@@ -3,11 +3,11 @@
 If not building one, install the image in `~/pp/container/` from: [github repo](https://github.com/stjude/proteinpaint/pkgs/container/ppfull). 
 And then follow these steps:
 
-1. run `npm run cjs` from sjpp to transpile the datasets.
-2. copy over the dataset files from `~/sjpp/dataset/cjs` to `~/pp/container/datasets`
-3. make sure the serverconfig ds inputs match with what is stored in `~/pp/container/datasets`
-4. from the same folder now run the command: `run ./run.sh  ghcr.io/stjude/ppfull:{image version goes here}`
-5. start your local instance for the port provided in the serverconfig.
+1. Run `npm run cjs` from sjpp to transpile the datasets.
+2. Copy over the dataset files from `~/sjpp/dataset/cjs` to `~/pp/container/datasets`
+3. Make sure the serverconfig ds inputs match with what is stored in `~/pp/container/datasets`
+4. From the same folder now run the command: `run ./run.sh  ghcr.io/stjude/ppfull:{image version goes here}`
+5. Start your local instance for the port provided in the serverconfig (as an example, see serverconfig file configurations below).
 
 ## To build a new deps image follow the steps below:
 
