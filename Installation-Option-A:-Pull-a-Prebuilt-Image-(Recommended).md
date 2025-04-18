@@ -28,13 +28,14 @@ chmod a+x *
 
 ### Step 3:
 Download support files (such as appropriate reference genome files) using the download script:
+You may need to `cd /path/to/proteinpaint/utils` first.
+
 ```
-cd /path/to/proteinpaint/utils
 ./public-support-files-download.sh /path/to/tp_dir
 ```
 
 ### Step 4:
-Test serverconfig.json
+Modify the json with the appropriate file paths and copy into a new `serverconfig.json` under the root project directory. 
 ```
 {
     "debugmode": true,
@@ -53,8 +54,8 @@ Test serverconfig.json
           "datasets": []
        }
     ],
-    "tpmasterdir": "/path/to/tp_dir",
-    "cachedir": "/path/to/cache_dir",
+    "tpmasterdir": "/path/to/tp_dir", //proteinpaint-docker/tp in the example above
+    "cachedir": "/path/to/cache_dir", //proteinpaint-docker/cache in the example above
     "URL": "http://localhost:3456",
     "gfClient": "/home/root/pp/tools/gfClient",
     "port": 3456,
