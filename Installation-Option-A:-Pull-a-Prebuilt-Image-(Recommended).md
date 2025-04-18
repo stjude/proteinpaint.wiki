@@ -4,6 +4,12 @@ for customization.
 ## Installation
 
 ### Step 1:
+Set up the requisite directories. A `tp` and `cache` directory is required. Below is example `mkdir` command for set up. 
+```
+mkdir -p proteinpaint-docker/{tp,cache}
+```
+
+### Step 2:
 Make sure, the docker client is running.
 
 ```bash
@@ -20,14 +26,14 @@ wget https://raw.githubusercontent.com/stjude/proteinpaint/master/utils/public-s
 chmod a+x *
 ```
 
-### Step 2:
+### Step 3:
 Download support files (such as appropriate reference genome files) using the download script:
 ```
 cd /path/to/proteinpaint/utils
 ./public-support-files-download.sh /path/to/tp_dir
 ```
 
-### Step 3:
+### Step 4:
 Test serverconfig.json
 ```
 {
@@ -51,7 +57,7 @@ Test serverconfig.json
     "cachedir": "/path/to/cache_dir",
     "URL": "http://localhost:3456",
     "gfClient": "/home/root/pp/tools/gfClient",
-    "port": 3000,
+    "port": 3456,
     "backend_only": false
 }
 ```
