@@ -33,7 +33,7 @@ You may need to `cd /path/to/proteinpaint/utils` first.
 ```
 ./public-support-files-download.sh /path/to/tp_dir
 ```
-It takes several minutes for this script to complete.
+This step may take more than an hour to complete.
 
 ### Step 4:
 Modify the json with the appropriate file paths and copy into a new `serverconfig.json` under the root project directory. 
