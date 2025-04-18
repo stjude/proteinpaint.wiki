@@ -4,7 +4,7 @@ for customization.
 ## Installation
 
 ### Step 1:
-Set up the requisite directories. A tp and cache directory is required. Below is example `mkdir` command for set up. 
+Set up the requisite directories. A tp and cache directory are required. Below is example `mkdir` command for set up. 
 ```
 mkdir -p proteinpaint-docker/{tp,cache}
 ```
