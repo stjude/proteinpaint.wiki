@@ -10,7 +10,7 @@ mkdir -p proteinpaint-docker/{tp,cache}
 ```
 
 ### Step 2:
-Make sure, the docker client is running.
+Make sure the docker client is running before running these commands. 
 
 ```bash
 TAG=latest # can change to a version number like 2.11.2
