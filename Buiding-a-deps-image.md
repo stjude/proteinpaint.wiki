@@ -38,33 +38,33 @@ cd container/deps
 ./build.sh
 ```
 
-The new deps image version named "ppfull:latest" and "ppserver:latest" should be added to 
+The new deps image version named "ppfull:latest" should be added to `proteinpaint/container/full/Dockerfile`:
 
-`proteinpaint/container/full/Dockerfile`
+```
+ARG VERSION=latest
 
-`ARG VERSION=latest`
+#########################
 
-`#########################`
+# Full app update
 
-`# Full app update`
+#########################
 
-`#########################`
+FROM ppfull:$VERSION
+```
 
-``FROM ppfull:$VERSION``
+and "ppserver:latest" should be added to `proteinpaint/container/server/Dockerfile`:
 
-and:
+```
+ARG VERSION=latest
 
-`proteinpaint/container/server/Dockerfile`
+#########################
 
-`ARG VERSION=latest`
+# Server-only app update
 
-`#########################`
+#########################
 
-`# Server-only app update`
-
-`#########################`
-
-``FROM ppserver:$VERSION``
+FROM ppserver:$VERSION
+```
 
 
 
