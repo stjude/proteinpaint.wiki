@@ -95,7 +95,7 @@ Example minimal serverconfig.json in the container dir
 ```json
 {
    "tpmasterdir": "...",
-   "port": 3000,
+   "port": 3456,
    "genomes": [
       {
          "name": "hg19",
