@@ -1,4 +1,4 @@
-## To get the latest image:
+## Get the latest image
 
 If not building one, install the image in `~/pp/container/` from: [github repo](https://github.com/stjude/proteinpaint/pkgs/container/ppfull). 
 And then follow these steps:
@@ -15,7 +15,7 @@ Hints:
 - stop the container with `docker stop pp`
 - to check logs of the same ppfull container on the production servers run: `podman logs {pp-cont_name}`
 
-## To build a new deps image follow the steps below:
+## Build a new deps image
 
 The deps image is placed in:
 `proteinpaint/container/deps`
@@ -66,10 +66,7 @@ ARG VERSION=latest
 FROM ppserver:$VERSION
 ```
 
-
-
-## Simulate the Docker build:
-## Remove all previous builds/images in docker manually before the following steps.
+## Remove all previous builds/images in docker manually
 
 For the full build (recommended), do the following:
 
@@ -89,9 +86,7 @@ cd container
 ./build2.sh -z server #in case server only build is tested, execute this and the following step, otherwise skip both.
 ./run.sh ppserver:NEW_VERSION # requires a serverconfig.json, read the NEW_VERSION from the list of docker images. 
 ```
-It requires minimal `serverconfig.json` in the container dir.
-
-Example minimal serverconfig.json in the container dir
+It requires minimal `serverconfig.json` in the container directory. Here's an example:
 ```json
 {
    "tpmasterdir": "...",
