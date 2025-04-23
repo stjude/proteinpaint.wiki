@@ -40,7 +40,7 @@ cd container/deps
 
 The new deps image version named "ppfull:latest" and "ppserver:latest" should be added to 
 
-`proteinpaint/container/ppfull/Dockerfile`
+`proteinpaint/container/full/Dockerfile`
 
 `ARG VERSION=latest`
 
