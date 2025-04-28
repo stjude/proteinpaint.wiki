@@ -6,7 +6,7 @@ And then follow these steps:
 1. Run `npm run cjs` from sjpp to transpile the datasets.
 2. Copy over the dataset files from `~/sjpp/dataset/cjs` to `~/pp/container/dataset`
 3. Make sure the serverconfig ds inputs match with what is stored in `~/pp/container/dataset`
-4. From the same folder now run the command: `run ./run.sh  ghcr.io/stjude/ppfull:{image version goes here}`
+4. From the same folder now run the command: `./run.sh  ghcr.io/stjude/ppfull:{image version goes here}`
 5. Start your local instance for the port provided in the serverconfig (as an example, see serverconfig file configurations below).
 
 Hints:
