@@ -1,0 +1,21 @@
+# ProteinPaint Workspaces
+
+## Rationale
+
+The proteinpaint codebase is a "monorepo" (a single git repo) containing multiple npm package codebases that are specified in the `"workspaces": [...]` entry of `proteinpaint/package.json`. By having workspaces belong to the same git repo, local development becomes simpler as the project's different workspaces can by npm-linked and share common dependencies in `proteinpaint/node_modules`.
+
+The main reasons to convert code directories into a separate workspace are:
+- ability to release the workspace separately for different use cases, such as being able to bundle `proteinpaint-client` in either `proteinpaint-front` or `gdc-frontend-framework`
+- clarifying the build steps for a workspace, especially for workspaces that generate compiled binaries and where a separate docker image build process would improve the server or full docker build workflow
+
+
+## Creating a new workspace
+
+### version
+
+The new workspace version has to be `<=` the current version in proteinpaint/package.json. If the directory to be extracted into a new workspace was under an existing workspace, it should equal the version in the "parent" workspace package.json. Later as part of a release, if relevant code in the new workspace has changed, `build/bump.js` will automatically match its version to the updated proteinpaint release version.
+
+### license
+
+Copy `proteinpaint/LICENSE` into the new workspace dir, add a `"license": "SEE LICENSE IN ./LICENSE"` entry to its package.json and "LICENSE" to the `"files": [...]` entry so that the license will be included in the published npm package.
+
