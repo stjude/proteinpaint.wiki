@@ -1,5 +1,3 @@
-# ProteinPaint Workspaces
-
 ## Rationale
 
 The proteinpaint codebase is a "monorepo" (a single git repo) containing multiple npm package codebases that are specified in the `"workspaces": [...]` entry of `proteinpaint/package.json`. By having workspaces belong to the same git repo, development and testing becomes simpler as the project's different workspaces can by npm-linked and share common dependencies in `proteinpaint/node_modules`.
