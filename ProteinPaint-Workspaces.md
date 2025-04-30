@@ -9,7 +9,7 @@ The main reasons to convert code directories into a separate workspace are:
 
 ## Creating a new workspace
 
-### Create a new directory for the workspace
+### Create a new workspace directory
 
 Create a new directory for the workspace in the proteinpaint repo: `proteinpaint/new_workspace`
 
