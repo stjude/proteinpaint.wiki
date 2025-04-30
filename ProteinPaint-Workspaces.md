@@ -9,15 +9,27 @@ The main reasons to convert code directories into a separate workspace are:
 
 ## Creating a new workspace
 
-### version
+### Create a new directory for the workspace
+
+Create a new directory for the workspace in the proteinpaint repo: `proteinpaint/new_workspace`
+
+### Create `index.js`
+
+Create an `index.js` file in the workspace directory that will be used as a module for calling source code of the workspace from NodeJS
+
+### Create `package.json`
+
+Create a `package.json` file in the workspace directory that will be used to convert the workspace directory to an npm package.
+
+#### version
 
 The new workspace version has to be `<=` the current version in proteinpaint/package.json. If the directory to be extracted into a new workspace was under an existing workspace, it should equal the version in the "parent" workspace package.json. Later as part of a release, if relevant code in the new workspace has changed, `build/bump.js` will automatically match its version to the updated proteinpaint release version.
 
-### license
+#### license
 
 Copy `proteinpaint/LICENSE` into the new workspace dir, add a `"license": "SEE LICENSE IN ./LICENSE"` entry to its package.json and "LICENSE" to the `"files": [...]` entry so that the license will be included in the published npm package.
 
-### scripts
+#### scripts
 
 In general, there should be these familiar `npm run ...` commands to help with developer and test workflows:
 - `"dev"`: usually involves bundling
