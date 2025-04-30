@@ -5,6 +5,7 @@ The proteinpaint codebase is a "monorepo" (a single git repo) containing multipl
 The main reasons to convert code directories into a separate workspace are:
 - to be able to release the workspace separately for different use cases, such as being able to bundle `proteinpaint-client` in either `proteinpaint-front` or `gdc-frontend-framework`
 - to clarify the build steps for a workspace, especially for workspaces that generate compiled binaries and/or where a separate docker image build process would improve the server or full docker build workflow
+- to group code files and dependencies by programming language: by extracting Python, R, Rust code from `nodejs` into their own workspaces, the applicable best practice and coding conventions can be more strictly enforced and made obvious within the same workspace directory
 
 ## Creating a new workspace
 
