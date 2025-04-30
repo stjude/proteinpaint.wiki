@@ -19,3 +19,10 @@ The new workspace version has to be `<=` the current version in proteinpaint/pac
 
 Copy `proteinpaint/LICENSE` into the new workspace dir, add a `"license": "SEE LICENSE IN ./LICENSE"` entry to its package.json and "LICENSE" to the `"files": [...]` entry so that the license will be included in the published npm package.
 
+### scripts
+
+In general, there should be these familiar `npm run ...` commands to help with developer and test workflows:
+- `"dev"`: usually involves bundling
+- `"test"`: how to run tests
+- `"prepack"`: generate artifacts to include in a package tarball when publishing a workspace
+- `"build"`: usually involves bundling but for prod (such as being minified)
