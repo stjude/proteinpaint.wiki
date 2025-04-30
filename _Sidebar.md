@@ -8,7 +8,7 @@
   * [Automated Change Log](https://github.com/stjude/proteinpaint/wiki/Automated-Change-Log)
   * [Pull Request Checklist](https://github.com/stjude/proteinpaint/wiki/Pull-Request-Checklist)
   * [JWT-based access control](https://github.com/stjude/proteinpaint/wiki/JWT-based-access-control)
-  * [ProteinPaint Workspaces]https://github.com/stjude/proteinpaint/wiki/ProteinPaint-Workspaces
+  * [ProteinPaint Workspaces](https://github.com/stjude/proteinpaint/wiki/ProteinPaint-Workspaces)
 * Usage
   * [Embedding](https://github.com/stjude/proteinpaint/wiki/Embedding)
   * [URL parameters](https://github.com/stjude/proteinpaint/wiki/URL-parameters)
