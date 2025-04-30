@@ -2,9 +2,9 @@
 
 The proteinpaint codebase is a "monorepo" (a single git repo) containing multiple npm package codebases that are specified in the `"workspaces": [...]` entry of `proteinpaint/package.json`. By having workspaces in the same git repo, development and testing becomes simpler as the project's different workspaces can by npm-linked and share common dependencies in `proteinpaint/node_modules`.
 
-The main reasons to convert code directories into a separate workspace:
-- be able to release the workspace separately for different use cases, such as being able to bundle `proteinpaint-client` in either `proteinpaint-front` or `gdc-frontend-framework`
-- clarify the build steps for a workspace, especially for workspaces that generate compiled binaries and/or where a separate docker image build process would improve the server or full docker build workflow
+The main reasons to convert code directories into a separate workspace are:
+- to be able to release the workspace separately for different use cases, such as being able to bundle `proteinpaint-client` in either `proteinpaint-front` or `gdc-frontend-framework`
+- to clarify the build steps for a workspace, especially for workspaces that generate compiled binaries and/or where a separate docker image build process would improve the server or full docker build workflow
 
 ## Creating a new workspace
 
