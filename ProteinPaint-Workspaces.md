@@ -36,3 +36,14 @@ In general, there should be these familiar `npm run ...` commands to help with d
 - `"test"`: how to run tests
 - `"prepack"`: generate artifacts to include in a package tarball when publishing a workspace
 - `"build"`: usually involves bundling but for prod (such as being minified)
+
+
+## Update code outside workspace
+
+### Update `containter/pack.sh`
+
+Add a new code block to `containter/pack.sh` for the new workspace. Use a code block from another workspace as a template.
+
+### Update `package.json` in sjpp, pp, and server
+
+Add the new workspace to the `workspaces[]` array in `package.json` in the sjpp and proteinpaint repos. Add the new workspace to the `dependencies{}` object in `package.json` in the `proteinpaint/server` workspace.
