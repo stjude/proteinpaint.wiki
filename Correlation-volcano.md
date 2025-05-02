@@ -2,8 +2,14 @@ The correlation volcano plot displays the correlation between a predefined set o
 
 By default, red points indicate anticorrelation (negative correlation), and blue points indicate correlation (positive correlation). The radius of each data point is scaled according to the sample size used in the correlation calculation, ranging between the largest and smallest sample sizes in the dataset — allowing users to visually assess confidence in correlations. 
 
-## How to launch the Correlation Volcano Plot
-If supported by the dataset a button to launch the correlation volcano button will appear in the 'Charts' tab of the portal UI. 
+## How this plot works
+The feature term (shown in the plot title) is plotted against pre-defined variable terms are set by the dataset.
+
+## How to launch
+If supported by the dataset a button to launch the correlation volcano button will appear in the 'Charts' tab of the portal UI. Choose a term from the pop-up menu to launch the plot.
+
+## Interactive features
+Users can launch the scatter plot and change the controls from the burger menu to configure the plot. 
 
 ### Launch scatter plot
 Clicking on a data point opens a 2D scatter plot showing the individual-level relationship between the selected term and variable. 
