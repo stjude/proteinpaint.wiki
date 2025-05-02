@@ -4,6 +4,8 @@ The volcano plot visualizes differential analysis results by plotting statistica
 Follow the instructions from the [differential analysis app wiki page](https://github.com/stjude/proteinpaint/wiki/Differential-analysis#how-to-launch). 
 
 ## Interactive Features
+Users can highlight genes, add confounders, launch the box plot, etc. using the action buttons, p value table, and configure the display from the burger menu to the left of the plot.
+
 ### Action buttons
 The buttons above the default plot display the images and statistics as well as show/hide the p value table to the left. 
 
