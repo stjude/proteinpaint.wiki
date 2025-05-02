@@ -12,4 +12,4 @@ The plot is not available when:
 Currently, only gene expression analysis is enabled.
 
 ### Gene Expression
-When performing gene expression analysis, both the [volcano plot](https://github.com/stjude/proteinpaint/wiki/Volcano-plot) and [gene set enrichment analysis (GSEA) plots](https://github.com/stjude/proteinpaint/wiki/Gene-Set-Enrichment-Analysis) are available. For more information, refer to the dedicated wiki pages for each plot.
+When performing differential gene expression analysis, both the [volcano plot](https://github.com/stjude/proteinpaint/wiki/Volcano-plot) and [gene set enrichment analysis plots](https://github.com/stjude/proteinpaint/wiki/Gene-Set-Enrichment-Analysis) are available. For more information, refer to the dedicated wiki pages for each plot.
