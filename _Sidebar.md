@@ -22,6 +22,7 @@
   * [Summary plot](https://github.com/stjude/proteinpaint/wiki/Summary-plot)
   * [Survival plot](https://github.com/stjude/proteinpaint/wiki/Survival-plot)
   * [Violin plot](https://github.com/stjude/proteinpaint/wiki/Violin-plot)
+  * [Volcano plot](https://github.com/stjude/proteinpaint/wiki/Volcano-plot)
 * [Tracks](https://github.com/stjude/proteinpaint/wiki/Tracks)
   * [Interaction Tracks: Hi‐C and Arc](https://github.com/stjude/proteinpaint/wiki/Interaction-Tracks:-Hi%E2%80%90C-and-Arc)
   * [Lollipop - mds3](https://github.com/stjude/proteinpaint/wiki/Lollipop-%E2%80%90-mds3)
