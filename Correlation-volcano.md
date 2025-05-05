@@ -8,6 +8,8 @@ The feature term (shown in the plot title) is plotted against pre-defined variab
 ## How to Launch
 If supported by the dataset, a button to launch the correlation volcano button will appear in the 'Charts' tab of the portal UI. Choose a term from the pop-up menu to launch the plot.
 
+The plot is not available when its not supported by the dataset.
+
 ## Interactive Features
 Users can launch the scatter plot and change the controls from the burger menu to configure the plot. 
 
