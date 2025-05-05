@@ -9,6 +9,10 @@ If there are less than five samples in the bin or category, the data is displaye
 From the 'Charts' tab of the portal UI, click on the button labeled `Summary`. Choose a term from the pop-up menu to launch the plot. The bar chart will appear first. Add an overlay term from the `Overlay` menu in the burger menu and click on the `Boxplot` tab. Note, one of the terms select must be a continuous variable to display the box plot. 
 
 ## Interactive Features
+
+### Controls
+Users may access the controls by clicking on the burger menu to the upper left hand side of the plot. 
+
 #### Overlay
 Like the other summary plots, users may select a variable to overlay the box plot. The overlay term maybe a continuous term or non-continuous variable if the first variable is a continuous variable. 
 
@@ -34,6 +38,6 @@ The default display draws the box plot(s) in the predefined term color on a whit
 
 Users may change the color by clicking on the box plot label. See more below. 
 
-## Label menu
+### Label menu
 Users may interact with the data or individual box plot by clicking on the box plot label. In that menu, options may be available to add a group shown in the Groups tab, a filter shown in the Filter tab, hide the box plot, or use the color picker to change the color. 
 
