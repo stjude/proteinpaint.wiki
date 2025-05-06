@@ -7,35 +7,21 @@ Initial steps to follow for crosschecking data formats:
 
 # Intake formats for typical file types of a typical cancer genomic study
 
-## Somatic SNV/indel should be in VCF or tabular tab-delimited format with following fields in the header:
+## Somatic SNV/indel: VCF format
+Refer to https://en.wikipedia.org/wiki/Variant_Call_Format for VCF format.
 
-Headers for SNV/indel tabular format: 
+## SV and fusion: tabular format
 
-`gene     refseq	chromosome	start	aachange	class	sample	origin	REF	ALT`
-
-Headers for VCF format: 
-
-`#CHROM  POS     ID      REF     ALT     QUAL    FILTER  INFO    FORMAT `
-
-* **chromosome:** the chromosome number which could be a number from '1-22' or 'chr(number)'
-* **start or pos:** 1-based (vcf) or 0-based (tabular) position
-* **reference allele:** indicate the reference allele based on the reference genome position
-* **mutant allele:** indicate the change in allele as the mutated allele
-
-NOTE: Headers for VCF should also include INFO, FORMAT fields, and any other if applicable. Moreover, it should also contain contig (or chromosome) ids and lengths. Check with PP team.
-
-## SV and Fusion should be a tabular format with following fields:
-
-Headers tab delimited: 
-
-`gene_a	refseq_a	chr_a	position_a	strand_a	gene_b	refseq_b	chr_b	position_b	strand_b	origin	sample_name	fusion_gene	event_type`
+A SV/fusion tabular file should have following fields with a header line.
 
 * chromosome A
 * 0-based position A
 * strand A, value is + or -
+* gene A, optional
 * chromosome B
 * 0-based position B
 * strand B
+* gene B, optional
 * Sample name
 
 NOTE: If fusion partner is absent or information is NA then fields_a or fields_b information can be empty. 
