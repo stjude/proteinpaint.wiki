@@ -62,10 +62,13 @@ If possible, additionally provide:
 * has a header row
 * has columns for 'sample' and 'X/Y coordinates'
 
-## Clinical data can be in a tabular matrix with samples and variables on rows or columns.
-* When variables are on columns, there should be a row called DATATYPE to identify data type of each column. Supported values are "categorical", "integer", "float"
-* Likewise, when variables are on rows, the DATATYPE should be a column
-* For variables identified as numeric, non-numeric values will be treated as exceptions
+## Clinical data
+### Clinical data dictionary
+Clinical data dictionary should follow the "phenotree" format: https://github.com/stjude/proteinpaint/wiki/Data-Browser#phenotree
+
+### Clinical data annotation
+A tabular matrix with samples on rows, and variables on columns.
+
 
 ## Survival data should be a tabular matrix with the following columns:
 * Sample name
