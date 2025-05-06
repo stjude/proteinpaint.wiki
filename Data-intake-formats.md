@@ -10,13 +10,14 @@ Initial steps to follow for crosschecking data formats:
 ## Somatic mutation
 Somatic mutation can be either in [VCF format](https://en.wikipedia.org/wiki/Variant_Call_Format), or a tabular format with following header line:
 
-`sample_name  chr	pos	ref	alt`
+`sample_name  chr	pos	ref	alt	origin`
 
 * sample_name
 * chr: chromosome
 * pos: position, same requirement as the POS field in VCF format
 * ref: reference allele. 
 * alt: alternative allele. Both alleles have same requirement as in VCF format
+* origin: somatic/germline
 
 When available, additionally provide:
 * DNA sequencing read count per allele
