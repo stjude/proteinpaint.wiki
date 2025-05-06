@@ -1,14 +1,26 @@
 Initial steps to follow for crosschecking data formats:
 
 * **Reference genomes** - Check for reference genome species and version. For human genome check whether reference genome is hg19 or hg38. For certain datasets, a liftover might be required if coordinates are not available for one or the other reference genomes. 
-* **Sample id's**- check for discrepancies in sample id's from one dataset to another including databases.
+* **Sample names**- check for discrepancies in sample id's from one dataset to another including databases.
 * **Headers**- Crosscheck headers in data files to make sure information in the text body matches. for example, length of chromosomes in VCF formats.
 * **Missing fields** - check for missing fields or mislabeled fields from one dataset to another. To build db, all fields must be matching to the matrix and sample files.
 
 # Intake formats for typical file types of a typical cancer genomic study
 
-## Somatic SNV/indel: VCF format
-Refer to https://en.wikipedia.org/wiki/Variant_Call_Format for VCF format.
+## Somatic mutation
+Somatic mutation can be either in [VCF format](https://en.wikipedia.org/wiki/Variant_Call_Format), or a tabular format with following header line:
+
+`sample  chromosome	position	REF	ALT`
+
+* sample
+* chromosome
+* position: same requirement as the POS field in VCF format
+* REF: reference allele. 
+* ALT: alternative allele. Both alleles have same requirement as in VCF format
+
+When available, additionally provide:
+* DNA sequencing read count per allele
+* RNAseq read count per allele
 
 ## SV and fusion: tabular format
 
@@ -28,35 +40,28 @@ NOTE: If fusion partner is absent or information is NA then fields_a or fields_b
 - sample_name, origin should be filled.
 - event_type should be 'fusion' (currently we support both fusion and SV as event types but majorly fusion is used)
 
-## CNV should be a tabular format with following fields:
+## CNV: tabular format
 
-We currently support two types of CNV data: 
+CNV file should be in a tabular format text file with following fields:
 
-a) Numeric type: exact number based on seg.mean
+`Sample   chromosome  start   end   value`
 
-Headers:
-`Sample ID   Chromosome  Start   End Value`
-
-* Chromosome: chromosome
+* Chromosome
 * Start: 0-based start position
 * End: 0-based stop position
-* Value: Magnitude of change, can be in log2(tumor/germline), or seg.mean
+* Value: either a numerical value of magnitude of change (e.g. log2 ratio or seg.mean), or a gain/loss call. All events in the file should have the consistent value type, and cannot use a mixture of numeric versus categorical values.
 
-b) Categorical type: gain or loss
-`sample_name	chrom	loc.start	loc.end	log2ratio	origin`
 
-## Gene expression, for both FPKM/TPM and raw counts should be a tabular gene-by-sample value matrix:
+## Bulk RNA-seq Gene expression
+Both FPKM/TPM and raw counts should be a tabular gene-by-sample value matrix:
 * Genes should be as rows, and samples as columns.
 * Please use either HGVS symbol or GENCODE gene accession as gene names
 
 Headers (tab-delimited):
-`geneID	geneSymbol   bioType  annotationLevel	sampleNames...`
+`geneID	geneSymbol   sample1  sample2  ...`
 
-NOTE: geneSymbol, bioType, annotationLevel are optional
 
-If possible, additionally provide:
-* DNA sequencing read count per allele
-* RNAseq read count per allele (will be great if this can be available for cases with RNAseq)
+
 
 ## tSNE results based on bulk transcriptome or methylome should be a tabular file:
 * has a header row
@@ -87,4 +92,5 @@ example file:
 
 Gene length may be optional but better to be provided by the collaborator.
 
-## Single-cell RNAseq TBA
+## Single-cell RNAseq
+To be added
