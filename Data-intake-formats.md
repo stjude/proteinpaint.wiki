@@ -40,7 +40,7 @@ Headers:
 * Chromosome: chromosome
 * Start: 0-based start position
 * End: 0-based stop position
-* Value: Magnitude of change, can be in log2(tumor/germline), or seg.mean etc. We need a consistent quantification for all CNV calls`
+* Value: Magnitude of change, can be in log2(tumor/germline), or seg.mean
 
 b) Categorical type: gain or loss
 `sample_name	chrom	loc.start	loc.end	log2ratio	origin`
