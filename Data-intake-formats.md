@@ -27,11 +27,11 @@ When available, additionally provide:
 A SV/fusion tabular file should have following fields with a header line.
 
 * chromosome A
-* 0-based position A
+* 1-based position A
 * strand A, value is + or -
 * gene A, optional
 * chromosome B
-* 0-based position B
+* 1-based position B
 * strand B
 * gene B, optional
 * Sample name
@@ -47,8 +47,8 @@ CNV file should be in a tabular format text file with following fields:
 `Sample   chromosome  start   end   value`
 
 * Chromosome
-* Start: 0-based start position
-* End: 0-based stop position
+* Start: 1-based start position
+* End: 1-based stop position
 * Value: either a numerical value of magnitude of change (e.g. log2 ratio or seg.mean), or a gain/loss call. All events in the file should have the consistent value type, and cannot use a mixture of numeric versus categorical values.
 
 
