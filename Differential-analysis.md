@@ -1,7 +1,7 @@
 The differential analysis app performs analyses tailored to each data type.
 
 ## How this Plot Works
-The plot is not available when: 
+The plot is _not available_ when: 
 1. Its not supported by the dataset.
 2. The total number of samples for each group exceeds 4,000. If running gene expression analysis, the cutoff is 3,000 total samples. 
 3. There are overlapping samples in the groups. 
