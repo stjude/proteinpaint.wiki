@@ -14,7 +14,7 @@ If a variable is skipped for either reason above, the variable name will be show
 The plot is _not available_ when its not supported by the dataset.
 
 ## How to Launch
-A button to launch the correlation volcano will appear in the 'Charts' tab of the portal UI. Choose a term from the pop-up menu to launch the plot.
+A 'Correlation volcano' button will appear in the 'Charts' tab of the portal UI. Choose a term from the pop-up menu to launch the plot.
 
 ## Interactive Features
 Users can launch the scatter plot and change the controls from the burger menu to configure the plot. 
