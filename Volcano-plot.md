@@ -3,7 +3,7 @@ The volcano plot visualizes differential analysis results by plotting statistica
 ## How this Plot Works
 The colors represent the selected control and case group colors as defined in the Groups tab of the portal UI. If no selections were made, both groups default to red.
 
-Data points with zero p-values are plotted at the lowest nonzero p-value in the dataset.
+Data points with zero p-values are plotted at the lowest nonzero p-value in the plot data.
 
 ## How to Launch
 Follow the instructions from the [differential analysis app wiki page](https://github.com/stjude/proteinpaint/wiki/Differential-analysis#how-to-launch). 
