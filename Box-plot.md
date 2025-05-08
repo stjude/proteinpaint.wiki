@@ -6,7 +6,7 @@ The whiskers are calculated as Q1 - (1.5 * IQR) and Q3 - (1.5 * IQR), respective
 If there are less than five samples in the bin or category, the data is displayed as outliers with no box plot. 
 
 ## How to Launch
-From the 'Charts' tab of the portal UI, click on the button labeled `Summary`. Choose a term from the pop-up menu to launch the plot. The bar chart will appear first. Add an overlay term from the `Overlay` menu in the burger menu and click on the `Boxplot` tab. Note, one of the terms select must be a continuous variable to display the box plot. 
+From the 'Charts' tab of the portal UI, click on the button labeled `Summary`. Choose a term from the pop-up menu to launch the plot. The bar chart will appear first. From the burger menu in the upper left corner, add an overlay term next to `Overlay`, and click on the `Boxplot` tab. Note, one of the terms select must be a continuous variable to display the box plot. 
 
 ## Interactive Features
 
