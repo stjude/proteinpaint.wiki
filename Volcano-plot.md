@@ -1,7 +1,7 @@
 The volcano plot visualizes differential analysis results by plotting statistical significance (-log<sub>10</sub>(p-value)) against fold change (log<sub>2</sub>(fc)). 
 
 ## How this Plot Works
-The colors shown represent the selected colors for the control and case groups (from the portal UI Groups tab). If no colors were selected, the default color for both groups is red. 
+The colors represent the selected control and case group colors as defined in the Groups tab of the portal UI. If no selections were made, both groups default to red.
 
 ## How to Launch
 Follow the instructions from the [differential analysis app wiki page](https://github.com/stjude/proteinpaint/wiki/Differential-analysis#how-to-launch). 
