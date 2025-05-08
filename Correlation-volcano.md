@@ -20,7 +20,7 @@ A 'Correlation volcano' button will appear in the 'Charts' tab of the portal UI.
 Users can launch the scatter plot and change the controls from the burger menu to configure the plot. 
 
 ### Launch Scatter Plot
-Clicking on a data point opens a 2D scatter plot showing the individual-level relationship between the selected term and variable. 
+Clicking on a data point opens a 2D scatter plot showing the individual-level relationship between the feature term and variable. 
 
 ### Controls
 Users can change the correlation method (e.g., Pearson, Spearman), select the type of p-value, adjust significance thresholds, and configure other display options from the burger menu to the left of the plot. 
