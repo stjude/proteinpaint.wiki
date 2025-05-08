@@ -6,7 +6,7 @@ By default, red points indicate anticorrelation (negative correlation), and blue
 The feature term (shown in the plot title) is plotted against pre-defined variable terms set by the dataset.
 
 To calculate the correlation: 
-1. There must enough values to calculate the variables
+1. There must be more than 3 values for each variable. 
 2. The standard deviation for the values for both variables is greater than 0.05
 
 If a variable is skipped for either reason above, the variable name will be shown to the right of the plot. 
