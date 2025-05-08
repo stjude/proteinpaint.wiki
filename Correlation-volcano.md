@@ -5,10 +5,16 @@ By default, red points indicate anticorrelation (negative correlation), and blue
 ## How this Plot Works
 The feature term (shown in the plot title) is plotted against pre-defined variable terms set by the dataset.
 
-## How to Launch
-If supported by the dataset, a button to launch the correlation volcano button will appear in the 'Charts' tab of the portal UI. Choose a term from the pop-up menu to launch the plot.
+To calculate the correlation: 
+1. Both variables must have a standard deviation greater than 0.05
+2. There must enough values to calculate the variables
 
-The plot is not available when its not supported by the dataset.
+If a variable is skipped for either reason above, the variable name will be shown to the right of the plot. 
+
+The plot is _not available_ when its not supported by the dataset.
+
+## How to Launch
+A button to launch the correlation volcano button will appear in the 'Charts' tab of the portal UI. Choose a term from the pop-up menu to launch the plot.
 
 ## Interactive Features
 Users can launch the scatter plot and change the controls from the burger menu to configure the plot. 
