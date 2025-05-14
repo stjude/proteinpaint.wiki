@@ -309,7 +309,7 @@ When the corresponding GDC track is provided in the “tracks[]” array, the SS
 
 **`dataset:'clinvar'`**
 
-Show built-in datasets, join multiple by comma, case-insensitive
+Show built-in datasets (e.g. clinvar, CIViC, Pediatric), join by comma, case-insensitive. Note this will not work for newer or reformatted datasets (e.g. COSMIC). Those datasets are defined in the `tracks` array. 
 
 **`hlaachange:'V617F'`**
 
