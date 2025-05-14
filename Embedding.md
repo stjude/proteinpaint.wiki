@@ -309,7 +309,7 @@ When the corresponding GDC track is provided in the “tracks[]” array, the SS
 
 **`dataset:'clinvar'`**
 
-Show built-in datasets (e.g. clinvar, CIViC, Pediatric), join by comma, case-insensitive. Note this will not work for newer or reformatted datasets (e.g. COSMIC). Please see the [wiki on adding datasets](https://github.com/stjude/proteinpaint/wiki/Datasets-and-annotation-tracks) for more information. 
+Show built-in datasets (e.g. clinvar, CIViC, Pediatric), join by comma, case-insensitive. Note this will not work for newer or reformatted datasets (e.g. COSMIC). Please see the [wiki on adding datasets](https://github.com/stjude/proteinpaint/wiki/Adding-datasets) for more information. 
 
 **`hlaachange:'V617F'`**
 
