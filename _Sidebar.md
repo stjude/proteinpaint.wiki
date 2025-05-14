@@ -33,8 +33,8 @@
 * Publications
   * [St. Jude Survivorship Portal Data Releases](https://github.com/stjude/proteinpaint/wiki/St.-Jude-Survivorship-Portal-Data-Releases)
 * References
+  * [Adding datasets](https://github.com/stjude/proteinpaint/wiki/Adding-datasets)
   * [Data intake formats](https://github.com/stjude/proteinpaint/wiki/Data-intake-formats)
-  * [Datasets and annotation tracks](https://github.com/stjude/proteinpaint/wiki/Datasets-and-annotation-tracks)
   * [Mutation Class Codes](https://github.com/stjude/proteinpaint/wiki/Class-Mutations-Reference)
 
 
