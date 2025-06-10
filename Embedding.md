@@ -436,9 +436,9 @@ Please see the `runproteinpaint()` calls from the [Disco plot examples](https://
 Supports overriding css styles, with or without using ProteinPaint CSS tag or class names. Example:
 ```javascript
 runproteinpaint({
-  styles:".sja_root_holder {
+  styles: `.sja_root_holder {
       font-family: cursive
-  }"
+  }`
 })
 ```
 
