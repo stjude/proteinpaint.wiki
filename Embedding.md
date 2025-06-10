@@ -9,15 +9,14 @@
   * [URL parameters](#URL-parameters)
   * [Genome browser API](#Genome-browser-API)
 * [Gene view](#Gene-view)
-* [GenomePaint](#GenomePaint)
-* [Prediction of motif change caused by mutation](#Prediction-of-motif-change-caused-by-mutation)
-* [Differential gene expression viewer](#Differential-gene-expression-viewer)
-* [Fusion editor](#Fusion-editor)
-* [Study view](#Study-view)
 * [Disco](#Disco)
 * [Other parameters](#Other-parameters)
 * [App Instance Tracking](#App-Instance-Tracking)
-
+* [Legacy methods](#Legacy-methods)
+  * [GenomePaint](#GenomePaint)
+  * [Differential gene expression viewer](#Differential-gene-expression-viewer)
+  * [Fusion editor](#Fusion-editor)
+  * [Study view](#Study-view)
 #
 
 
@@ -380,7 +379,216 @@ If set to true, will hide all legends when showing a gene (mutation class, mutat
 
 If set to true, will hide the dataset buttons next to the “Zoom IN” button on the top row.
 
-## [GenomePaint](#table-of-contents)
+
+
+## [Disco](#table-of-contents)
+Loads the disco plot from either custom data or target a sample from a dataset. 
+
+### Custom data:
+**`mlst`**
+An array of objects. Objects may either detail the genomic position or protein characteristics. 
+
+Genomic example: 
+```
+{
+    dt: 4,
+    chr: "chr1",
+    start: 1,
+    stop: 100000000,
+    value: 0.5
+},
+``` 
+Please see the chart on `dt` values below to decide which value to use. 
+
+Protein example: 
+```
+{
+    alt: "T",
+    chr: "chr1",
+    class: "M",
+    dt: 1,
+    gene: "H3F3A",
+    isoform: "NM_002107",
+    mname: "K28M",
+    position: 226252135,
+    ref: "A"
+},
+```
+### Datasets:
+In the disco object, define the dataset, genome, and sample id to launch the plot. Here's an example: 
+```
+disco: {
+    dslabel: "GDC",
+    genome: "hg38",
+    sample_id: "TCGA-85-7710-01A"
+}
+```
+
+Please see the `runproteinpaint()` calls from the [Disco plot examples](https://proteinpaint.stjude.org/?appcard=disco).
+
+
+
+
+
+## [Other parameters](#table-of-contents)
+
+**`styles:string`**
+Supports overriding css styles, with or without using ProteinPaint CSS tag or class names. Example:
+```javascript
+runproteinpaint({
+  styles:".sja_root_holder {
+      font-family: cursive
+  }"
+})
+```
+
+**`base_zindex:100`**
+
+Set z-index value to floating panels and menus/tooltip.
+
+
+**`variantPageCall_snv:(arg)=>{...}`**
+
+A logo generator: by calling this function with appropriate arguments it generate a status logo for a given SNV/indel variant (e.g. telling the pathogenecity of the variant)
+
+Applicable to both SQLite-based dataset tracks and VCF tracks.
+
+Function argument is an object with following keys:
+
+* chr:””
+  * chromosome name
+* position:INT
+  * 1-based position on the chromosome
+* refallele:””
+  * the reference allele
+* altallele:””
+  * the alternative allele
+  *The notation for ref/alt alleles will vary based on source of data in the track, could potentially cause error. Standard notation is required http://varnomen.hgvs.org/ 
+* container:<d3 selection>
+  *A D3 element as the container of the logo
+
+
+**`onloadalltk_always:(block)=>{...}`**
+
+Provide a callback that will run when the genome browser instance is updated and rendered every time. Argument is the “block” instance.
+
+**`dt`**
+
+A common parameter is `dt`. Please refer to this chart on which dt value to use
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-129fdb53-7fff-62e4-88ac-4dcf2a0407d6"><div dir="ltr" style="margin-left:87.75pt;" align="left">
+Item | Value
+-- | --
+snv indel | 1
+fusion rna |  2
+gene expression | 3
+cnv | 4
+sv | 5
+itd |  6
+del | 7
+nloss | 8
+closs | 9
+loh | 10
+metabolite intensity | 11
+
+</div></b>
+
+
+**`suppressErrors: []`**
+
+An array of strings, each referring to the type of error message to suppress. The valid values are:
+* “bulk-bad-lines”
+* (may add to this list)
+
+
+## [App Instance Tracking](#table-of-contents)
+
+A runproteinpaint() call will return the main Proteinpaint app instance that was created for rendering tracks in that function call. Besides the main app instance, separate renderer app instances may be created for each track or view, and these renderer instances are tracked in instanceTracker.
+
+    // example of capturing the main Proteinpaint app instance as a “pp” variable
+    // and attaching callbacks to renderer app instance events
+    const pp = runproteinpaint({
+      ...,
+      instanceTracker: {} // optional, an empty object may be created automatically
+      “callbacks”: {
+        “sjcharts”: {
+           “hm”: {
+              “postInstance”: (hmInstance) => { … save hmInstance reference, do something },
+              “postRender”: (hmInstance) => { … do something },
+           }
+      },
+      ...
+    }
+
+    console.log(pp) 
+
+
+**`instanceTracker: {}`**
+
+Optional object for tracking renderer app instances, the default is to automatically create a unique, empty tracker object for each runproteinpaint() call. Supplying the same instanceTracker object as an argument will allow separate runproteinpaint() calls to share or reuse existing renderer instances.
+
+Note that a subnested `“sjcharts”:{}` object will be created under instanceTracker to avoid namespace conflicts between PP and sjcharts instances that may have the same rendererType abbreviation.
+
+**`callbacks{}`**
+
+Optional nested object for attaching callbacks to a renderer instance. The root object is keyed by the renderer-instance-type (see the supported app.instanceTracker keys above). The value is an object with keys named after an instance event, and with function values as callback when the event gets triggered. 
+
+NOTE: Use a subnested `“sjcharts”:{}` object under callbacks to avoid namespace conflicts between PP and sjcharts instances that may have the same rendererType abbreviation. The possible renderer type keys in callbacks.sjcharts are {hm, pb, sk, disco}.
+
+Renderer instance events for sjcharts renderers are:
+* postInstace: right after a renderer instance is created (supported by hm, sjchartspb, sk, disco, and sv rendererTypes)
+* postInit: right after an instance is fully initialized, for example after an instance is hydrated by server data or fully configured (supported by hm rendererType)
+* firstRender: right after an instance renders a view for the first time (supported by hm rendererType)
+* postRender: right after an instance renders a view, every time (supported by hm rendererType)
+
+
+**`Returned App Instance Properties`**
+
+The returned app instance will be an object with the following properties:
+
+`app.callbacks`
+
+The value for the optional callbacks argument to runproteinpaint()
+
+
+`app.debugmode`
+
+The value for the optional debugmode argument to runproteinpaint()
+
+`app.genomes`
+
+The filled-in genomes data as returned by the Proteinpaint server when the app launches
+
+`app.holder`
+
+The value for the required holder argument to runproteinpaint()
+
+`app.holder0`
+
+The main container for rendered visualizations, as opposed to permanent containers that hold elements, such as headers, that persist even when a visualization gets deleted or rerendered
+
+`app.hostURL`
+
+May be the value of the optional host argument to runproteinpaint(), or by default, may be computed from the window.location.hostname
+
+`app.instanceTracker`
+
+An object with keys by rendererType and values of the corresponding renderer instance. Currently, only a limited number of renderer instances may be available in this object, including:
+
+* hm: a heatmap renderer instance
+  * .getSchema(): obtain the heatmap configuration to recover the heatmap as currently rendered, given the same input files
+* pb: (TODO) a pie-bar aka pie charts renderer instance
+* sk: (TODO) a Sankey aka ribbon graph renderer instance
+* sv: (TODO) a survival plot renderer instance
+
+
+
+## [Legacy methods](#table-of-contents)
+
+
+
+
+### [GenomePaint](#table-of-contents)
 
 GenomePaint is a type of track that can function in both genome browser and gene view. [Learn more](https://viz.stjude.cloud/tools/genomepaint).
 
@@ -553,11 +761,7 @@ Using a custom dataset (to add example):
       ]
     }
 
-## [Prediction of motif change caused by mutation](#table-of-contents)
-
-Refer to the [fimo API](https://docs.google.com/document/d/1bxZayscFHnFQIbVJgOiKALOyFmVThZ_0QsJ8iyizVAo/edit?usp=sharing).
-
-## [Differential gene expression viewer](#table-of-contents)
+### [Differential gene expression viewer](#table-of-contents)
 
 **`mavolcanoplot:{}`**
 
@@ -586,7 +790,7 @@ The bigWig format file must be named as following to be recognized:
 * *.posStrand.bw
 * *.negStrand.bw
 
-## [Fusion editor](#table-of-contents)
+### [Fusion editor](#table-of-contents)
 
 **`fusioneditor:{}`**
 Will launch the [Fusion Editor](https://drive.google.com/open?id=1DRVzE_WenG490eRYB7VGFOygtSqtF5L97rhK0HOUCNY), value is an object, keys:
@@ -603,7 +807,7 @@ Will launch the [Fusion Editor](https://drive.google.com/open?id=1DRVzE_WenG490e
 Example:
 [https://proteinpaint.stjude.org/examples/fusioneditor.html](https://proteinpaint.stjude.org/examples/fusioneditor.html)
 
-## [Study view](#table-of-contents)
+### [Study view](#table-of-contents)
 
 **`studyview:{}`**
 (this part is being updated)
@@ -632,195 +836,6 @@ The “studyview” object is very similar to the [JSON definition of study](htt
 Loads a study view from a server-side JSON file.
 Value is the JSON file path starting from <TP> path.
 [Visit here for JSON file format](https://drive.google.com/open?id=121SsSYiCb3NCU8jz0bF7UujFSN-1Y20b674dqa30iXE)
-
-## [Disco](#table-of-contents)
-Loads the disco plot from either custom data or target a sample from a dataset. 
-
-### Custom data:
-**`mlst`**
-An array of objects. Objects may either detail the genomic position or protein characteristics. 
-
-Genomic example: 
-```
-{
-    dt: 4,
-    chr: "chr1",
-    start: 1,
-    stop: 100000000,
-    value: 0.5
-},
-``` 
-Please see the chart on `dt` values below to decide which value to use. 
-
-Protein example: 
-```
-{
-    alt: "T",
-    chr: "chr1",
-    class: "M",
-    dt: 1,
-    gene: "H3F3A",
-    isoform: "NM_002107",
-    mname: "K28M",
-    position: 226252135,
-    ref: "A"
-},
-```
-### Datasets:
-In the disco object, define the dataset, genome, and sample id to launch the plot. Here's an example: 
-```
-disco: {
-    dslabel: "GDC",
-    genome: "hg38",
-    sample_id: "TCGA-85-7710-01A"
-}
-```
-
-Please see the `runproteinpaint()` calls from the [Disco plot examples](https://proteinpaint.stjude.org/?appcard=disco).
-
-## [Other parameters](#table-of-contents)
-
-**`base_zindex:100`**
-
-Set z-index value to floating panels and menus/tooltip.
-
-
-**`variantPageCall_snv:(arg)=>{...}`**
-
-A logo generator: by calling this function with appropriate arguments it generate a status logo for a given SNV/indel variant (e.g. telling the pathogenecity of the variant)
-
-Applicable to both SQLite-based dataset tracks and VCF tracks.
-
-Function argument is an object with following keys:
-
-* chr:””
-  * chromosome name
-* position:INT
-  * 1-based position on the chromosome
-* refallele:””
-  * the reference allele
-* altallele:””
-  * the alternative allele
-  *The notation for ref/alt alleles will vary based on source of data in the track, could potentially cause error. Standard notation is required http://varnomen.hgvs.org/ 
-* container:<d3 selection>
-  *A D3 element as the container of the logo
-
-
-**`onloadalltk_always:(block)=>{...}`**
-
-Provide a callback that will run when the genome browser instance is updated and rendered every time. Argument is the “block” instance.
-
-**`dt`**
-
-A common parameter is `dt`. Please refer to this chart on which dt value to use
-
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-129fdb53-7fff-62e4-88ac-4dcf2a0407d6"><div dir="ltr" style="margin-left:87.75pt;" align="left">
-Item | Value
--- | --
-snv indel | 1
-fusion rna |  2
-gene expression | 3
-cnv | 4
-sv | 5
-itd |  6
-del | 7
-nloss | 8
-closs | 9
-loh | 10
-metabolite intensity | 11
-
-</div></b>
-
-
-**`suppressErrors: []`**
-
-An array of strings, each referring to the type of error message to suppress. The valid values are:
-* “bulk-bad-lines”
-* (may add to this list)
-
-
-## [App Instance Tracking](#table-of-contents)
-
-A runproteinpaint() call will return the main Proteinpaint app instance that was created for rendering tracks in that function call. Besides the main app instance, separate renderer app instances may be created for each track or view, and these renderer instances are tracked in instanceTracker.
-
-    // example of capturing the main Proteinpaint app instance as a “pp” variable
-    // and attaching callbacks to renderer app instance events
-    const pp = runproteinpaint({
-      ...,
-      instanceTracker: {} // optional, an empty object may be created automatically
-      “callbacks”: {
-        “sjcharts”: {
-           “hm”: {
-              “postInstance”: (hmInstance) => { … save hmInstance reference, do something },
-              “postRender”: (hmInstance) => { … do something },
-           }
-      },
-      ...
-    }
-
-    console.log(pp) 
-
-
-**`instanceTracker: {}`**
-
-Optional object for tracking renderer app instances, the default is to automatically create a unique, empty tracker object for each runproteinpaint() call. Supplying the same instanceTracker object as an argument will allow separate runproteinpaint() calls to share or reuse existing renderer instances.
-
-Note that a subnested `“sjcharts”:{}` object will be created under instanceTracker to avoid namespace conflicts between PP and sjcharts instances that may have the same rendererType abbreviation.
-
-**`callbacks{}`**
-
-Optional nested object for attaching callbacks to a renderer instance. The root object is keyed by the renderer-instance-type (see the supported app.instanceTracker keys above). The value is an object with keys named after an instance event, and with function values as callback when the event gets triggered. 
-
-NOTE: Use a subnested `“sjcharts”:{}` object under callbacks to avoid namespace conflicts between PP and sjcharts instances that may have the same rendererType abbreviation. The possible renderer type keys in callbacks.sjcharts are {hm, pb, sk, disco}.
-
-Renderer instance events for sjcharts renderers are:
-* postInstace: right after a renderer instance is created (supported by hm, sjchartspb, sk, disco, and sv rendererTypes)
-* postInit: right after an instance is fully initialized, for example after an instance is hydrated by server data or fully configured (supported by hm rendererType)
-* firstRender: right after an instance renders a view for the first time (supported by hm rendererType)
-* postRender: right after an instance renders a view, every time (supported by hm rendererType)
-
-
-**`Returned App Instance Properties`**
-
-The returned app instance will be an object with the following properties:
-
-`app.callbacks`
-
-The value for the optional callbacks argument to runproteinpaint()
-
-
-`app.debugmode`
-
-The value for the optional debugmode argument to runproteinpaint()
-
-`app.genomes`
-
-The filled-in genomes data as returned by the Proteinpaint server when the app launches
-
-`app.holder`
-
-The value for the required holder argument to runproteinpaint()
-
-`app.holder0`
-
-The main container for rendered visualizations, as opposed to permanent containers that hold elements, such as headers, that persist even when a visualization gets deleted or rerendered
-
-`app.hostURL`
-
-May be the value of the optional host argument to runproteinpaint(), or by default, may be computed from the window.location.hostname
-
-`app.instanceTracker`
-
-An object with keys by rendererType and values of the corresponding renderer instance. Currently, only a limited number of renderer instances may be available in this object, including:
-
-* hm: a heatmap renderer instance
-  * .getSchema(): obtain the heatmap configuration to recover the heatmap as currently rendered, given the same input files
-* pb: (TODO) a pie-bar aka pie charts renderer instance
-* sk: (TODO) a Sankey aka ribbon graph renderer instance
-* sv: (TODO) a survival plot renderer instance
-
-
-
 
 
 
