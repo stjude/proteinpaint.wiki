@@ -433,10 +433,16 @@ Please see the `runproteinpaint()` calls from the [Disco plot examples](https://
 ## [Other parameters](#table-of-contents)
 
 **`styles:string`**
-Supports overriding css styles, with or without using ProteinPaint CSS tag or class names. Example:
+Supports overriding css styles, with or without using ProteinPaint CSS tag or class names.
+
+Following example sets a new font to the whole portal (default font is Arial)
+
 ```javascript
 runproteinpaint({
   styles: `.sja_root_holder {
+      font-family: cursive
+  }
+  .sja_menu_div {
       font-family: cursive
   }`
 })
