@@ -13,7 +13,8 @@
     * [Hi-C](#Hi-C)
     * [Arc](#Arc)
     * [Linkage Disequilibrium](#Linkage-Disequilibrium)
-    * [GenomePaint track](#GenomePaint-track)
+    * [GenomePaint track (legacy)](#GenomePaint-track-legacy)
+    * [Multiple tracks in one URL](#Multiple-tracks-in-one-URL)
   * [Track list and Facet Table](#Track-list-and-Facet-Table)
 * [Non-genome browser features](#Non-genome-browser-features)
   * [MASS dataset](#MASS-dataset)
@@ -296,7 +297,7 @@ Example: [https://proteinpaint.stjude.org/?block=on&genome=hg38&ldfile=European%
 <br>
 <br>
 
-### [GenomePaint track](#table-of-contents)
+### [GenomePaint track (legacy)](#table-of-contents)
 
 `svcnvfpkmurl=name,<url>`
 
@@ -319,16 +320,14 @@ An optional “sample” parameter could be added to launch Sample View, includi
 Example: https://proteinpaint.stjude.org/?block=on&genome=hg19&mds=Pediatric2,svcnv&sample=SJWLM019896_D1-PAKUIT
 
 The same method can be used to launch a cohort splice junction track defined in the same dataset.
-TODO add example here.
 
 
-`mdsjson=<path/to/file.json>`
-
-`mdsjsonurl=<URL>`
-
-Launches a custom GenomePaint track using configurations defined in a JSON file. [See JSON file specification](https://docs.google.com/document/d/1_eUrRsR9D-6AD5buNe30tmGICU-B3w67nz-XjpjnDyI/edit?usp=sharing).
 
 
+### [Multiple tracks in one URL](#table-of-contents)
+Example:
+
+https://proteinpaint.stjude.org/?block=on&genome=hg19&junctionfile=RNA%20splice%20junction,proteinpaint_demo/hg19/junction/file.gz&bigwigfile=BigWig_Demo,proteinpaint_demo/hg19/bigwig/file.bw
 
 <br>
 <br>
