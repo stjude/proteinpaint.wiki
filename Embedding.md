@@ -140,7 +140,7 @@ Show one or more native tracks. The tracks must be available from this genome on
 
 Provide one or more custom tracks.
 
-Tracks must be declared as JSON objects, [as defined in this tutorial](https://drive.google.com/open?id=1ZnPZKSSajWyNISSLELMozKxrZHQbdxQkkkQFnxw6zTs).
+Tracks must be declared as JSON objects, as defined in https://github.com/stjude/proteinpaint/wiki/Tracks.
 
 **`tkjsonfile:'path/to/file.json'`**
 
