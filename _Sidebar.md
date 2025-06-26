@@ -17,6 +17,7 @@
   * [Box plot](https://github.com/stjude/proteinpaint/wiki/Box-plot)
   * [Correlation volcano](https://github.com/stjude/proteinpaint/wiki/Correlation-volcano)
   * [Differential analysis](https://github.com/stjude/proteinpaint/wiki/Differential-analysis)
+  * [Disco plot](https://github.com/stjude/proteinpaint/wiki/Disco-plot)
   * [Gene set enrichment analysis (GSEA)](https://github.com/stjude/proteinpaint/wiki/Gene-Set-Enrichment-Analysis)
   * [Matrix](https://github.com/stjude/proteinpaint/wiki/Matrix)
   * [Scatter plot](https://github.com/stjude/proteinpaint/wiki/Scatter-plot)
