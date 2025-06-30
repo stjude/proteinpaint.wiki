@@ -17,6 +17,7 @@
     * [Multiple tracks in one URL](#Multiple-tracks-in-one-URL)
   * [Track list and Facet Table](#Track-list-and-Facet-Table)
 * [Non-genome browser features](#Non-genome-browser-features)
+  * [Disco](#Disco)
   * [MASS dataset](#MASS-dataset)
   * [Mutation Heatmap](#Mutation-Heatmap)
   * [Sample scatterplot](#Sample-scatterplot)
@@ -341,6 +342,12 @@ Loads a set of tracks from a JSON file in the <TP> directory of the ProteinPaint
 <br>
 
 ## [Non-genome browser features](#table-of-contents)
+### [Disco](#table-of-contents)
+If supported by a dataset, launch the disco via the sample id. 
+`disco=1&&sample=[sample_id]`
+
+Example `genome=hg38&dslabel=GDC&disco=1&sample=TCGA-AP-A059-01A`
+
 ### [MASS dataset](#table-of-contents)
 
 `mass=<stringified JSON>`
