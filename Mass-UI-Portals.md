@@ -1,9 +1,9 @@
 **_This page contains draft content. Thank you for your patience as we make updates._**
 
-## How this works
+## How this UI Works
 _In development_
 
-## How to launch
+## How to Launch
 _In development_
 
 ### Websites
@@ -12,5 +12,5 @@ _In development_
 ### URLs
 Please refer to the instructions in our [URL parameter wiki page](https://github.com/stjude/proteinpaint/wiki/URL-parameters#mass-dataset) for more information. 
 
-## Navigation tabs
+## Navigation Tabs
 _In development_
