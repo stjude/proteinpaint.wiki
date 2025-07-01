@@ -23,7 +23,7 @@ Users may choose to order the box plots by the default settings (e.g. number of 
 Choose between showing the values on a linear or log scale. 
 
 #### Orientation
-Like the other summary plot, the box plot may display either horizontally or rotate into a vertical position. 
+Like the other summary plots, the box plot may display either horizontally or rotate into a vertical position. 
  
 #### Width
 Users may increase the width of the overall box plot in pixels. 
