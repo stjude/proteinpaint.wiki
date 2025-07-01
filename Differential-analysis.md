@@ -11,7 +11,7 @@ The plot is _not available_ when:
 3. There are overlapping samples in the groups. 
 
 ## How to Launch
-Create at least one group in the Groups tab of the mass UI. Then create a custom variable from the `Create variable using...` button. Click on the new button for the custom term will appear below. Click on the option `Differential analysis` from the pop-up menu. Note the case and control groups are provided below the menu option. 
+Create at least one group in the Groups tab of the mass UI. Then create a custom variable from the `Create variable using...` button. Click on the new button for the custom term will appear below. Click on the option `Differential analysis` from the pop-up menu. Note the case and control groups are indicated below the menu option. 
 
 ## Supported Analyses
 Currently, only gene expression analysis is enabled.
