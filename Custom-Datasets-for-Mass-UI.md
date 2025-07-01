@@ -2,6 +2,8 @@
 
 The information in this wiki is intended for experienced bioinformaticians and developers. Please note that the ProteinPaint team **does not provide support or guidance** for creating ETLs or formatting data source files unless a formal collaboration or contract is in place.
 
+For details about licensing, please refer to the [ProteinPaint licensing information](https://www.stjude.org/research/why-st-jude/shared-resources/technology-licensing/technologies/proteinpaint-web-application-for-visualizing-genomic-data-sj-15-0021.html) from the St. Jude Office of Technology Licensing.  
+
 ## Instructions
 
 ### Step 1: Pin Docker image
