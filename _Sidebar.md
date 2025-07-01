@@ -31,7 +31,7 @@
   * [Track list and Facet Table](https://github.com/stjude/proteinpaint/wiki/Track-list-and-Facet-Table)
 * Apps
   * [Data Browser](https://github.com/stjude/proteinpaint/wiki/Data-Browser)
-  * [Mass UI Portals](https://github.com/stjude/proteinpaint/wiki/Mass-UI-Portals)
+[Mass UI Portals](https://github.com/stjude/proteinpaint/wiki/Mass-UI-Portals)
 * Publications
   * [St. Jude Survivorship Portal Data Releases](https://github.com/stjude/proteinpaint/wiki/St.-Jude-Survivorship-Portal-Data-Releases)
 * References
