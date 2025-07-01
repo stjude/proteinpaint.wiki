@@ -1,5 +1,7 @@
 **_This page contains draft content. Thank you for your patience as we make updates._**
 
+The MASS UI is primarily designed to visualize cohort-based genomic and clinical data. Samples are annotated by dictionary and other term types. A MASS UI user may easily render these annotation data into interactive charts and plots, and dynamically filter, group, and partition cohort data to detect, analyze, and evaluate relevant patterns.
+
 ## How this UI Works
 _In development_
 
