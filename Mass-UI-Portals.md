@@ -14,3 +14,6 @@ Please refer to the instructions in our [URL parameter wiki page](https://github
 
 ## Navigation Tabs
 _In development_
+
+## Technical Description
+Please refer to the [mass UI README](https://github.com/stjude/proteinpaint/blob/master/client/mass/README.md) for a technical description.
