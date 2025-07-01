@@ -350,11 +350,24 @@ Example `genome=hg38&dslabel=GDC&disco=1&sample=TCGA-AP-A059-01A`
 
 ### [MASS dataset](#table-of-contents)
 
+#### JSON
+The entire `mass` JSON object in `runproteinpaint()` can be used to open the mass UI. 
+
 `mass=<stringified JSON>`
+
+_Note: The object may exceed the number of characters allowed in a URL. In that instance, choose a different method._
+
+#### Mass sessions
+Mass session files downloaded from the mass UI can be launched using the parameters below. Use `-file` for a file in a local `tp` directory. Use `-url` for files stored in the cloud. 
 
 `mass-session-file=<path/to/file.json>`
 
 `mass-session-url=<http://host/file.json>`
+
+#### Mass session ids
+Mass session ids reference files stored on ProteinPaint servers. These URLs are generated when sharing a mass session, either by opening the link directly or copying the link.
+
+_Note: These files are periodically deleted. See the duration on the UI_
 
 `mass-session-id=<sessionID>`
 
