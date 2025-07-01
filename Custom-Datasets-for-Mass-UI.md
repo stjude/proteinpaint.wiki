@@ -4,6 +4,11 @@ The information in this wiki is intended for experienced bioinformaticians and d
 
 For details about licensing, please refer to the [ProteinPaint licensing information](https://www.stjude.org/research/why-st-jude/shared-resources/technology-licensing/technologies/proteinpaint-web-application-for-visualizing-genomic-data-sj-15-0021.html) from the St. Jude Office of Technology Licensing.  
 
+## Technical Requirements
+Before attempting, one must: 
+1. Possess a basic understanding of docker containers
+2. Create and maintain ETLs specific to their usage
+
 ## Instructions
 
 ### Step 1: Pin Docker image
