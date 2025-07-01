@@ -34,7 +34,7 @@ Both the plot height and padding are in pixels. Changing either one changes the 
 #### Display
 The default display draws the box plot(s) in the predefined term color on a white background. For users with other visual needs, there are two other options available: 
 * 'Filled' displays the box plots with black lines and the box in the predefined term color. 
-* 'Dark mode' adds a black background and changes all text to white and slightly brightens the predefined color for a higher contrast. This is particularly useful when the default plot colors are very light. 
+* 'Dark mode' adds a black background, changes all text to white, and slightly brightens the predefined color for a higher contrast. This is particularly useful when the default plot colors are very light. 
 
 Users may change the color by clicking on the box plot label. See more below. 
 
