@@ -15,7 +15,12 @@ The disco card on the homepage includes a form for submitting custom data. Click
 If the dataset includes the requisite data types, the disco can be launched from the `disco` URL parameter described in [this link](https://github.com/stjude/proteinpaint/wiki/URL-parameters#Disco). 
 
 ## Interactive Features
+
+### Controls
 Users can configure the plot from the burger menu in the upper left corner of the plot .
 
-### CNV display
+#### CNV display
 Display the cnv data as either a heatmap or bar plot. Toggle between the two via the radio button in the burger menu. 
+
+### Legend
+_In development_
