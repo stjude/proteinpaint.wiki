@@ -1,6 +1,10 @@
 The differential analysis app performs analyses tailored to each data type.
 
 ## How this Plot Works
+This plot dynamically selects and displays appropriate visualizations based on the data type being analyzed. Each analysis appears as a dedicated subplot, accessible via tabs along the header.
+
+_Please note: Only gene expression is supported at this time. Other data types will be supported in the future._
+
 The plot is _not available_ when: 
 1. Its not supported by the dataset.
 2. The total number of samples for each group exceeds 4,000. If running gene expression analysis, the cutoff is 3,000 total samples. 
