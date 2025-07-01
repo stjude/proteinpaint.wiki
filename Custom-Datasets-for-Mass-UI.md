@@ -1,8 +1,20 @@
 **_This page contains draft content. Thank you for your patience as we make updates._**
 
-Instructions:
-1. pull a pinned docker image version (pulling our latest published image may break their usage)
-2. download the reference/support files so they can run the container
-3. create a dataset js file (similar to `server/dataset/termdb.test.ts` (or `.js` so no need to transpile, but we'd support `.ts` later this year)
-4. create a `serverconfig.json` (similar to `container/ci/serverconfig.json`) to mount to the container
-5. use `./run.sh ppfull:latest` (or a pinned image version from our github repo) in container dir
+The information in this wiki is intended for experienced bioinformaticians and developers. Please note that the ProteinPaint team **does not provide support or guidance** for creating ETLs or formatting data source files unless a formal collaboration or contract is in place.
+
+## Instructions
+
+### Step 1: Pin Docker image
+Pull a pinned docker image version. _Note:_ Pulling our latest published image may break your usage. 
+
+### Step 2: Download reference files
+Download the reference and support files to run the container. Please see the instructions [here](https://github.com/stjude/proteinpaint/wiki/Installation-Option-A:-Pull-a-Prebuilt-Image-(Recommended)#step-3)
+
+### Step 3: Create Dataset File
+Create a dataset js file. As a reference, see our [test dataset configuration file](https://github.com/stjude/proteinpaint/blob/master/server/dataset/termdb.test.ts).
+
+### Step 4: Set up `serverconfig.json`
+Create a `serverconfig.json`, similar to [container/ci/serverconfig.json](https://github.com/stjude/proteinpaint/blob/master/container/ci/serverconfig.json), including an entry for the custom dataset.  
+
+### Step 5: Run container
+Use `./run.sh ppfull:latest` (or a pinned image version from our github repo) in the container directory. 
