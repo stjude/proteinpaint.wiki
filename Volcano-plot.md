@@ -1,7 +1,7 @@
 The volcano plot visualizes differential analysis results by plotting statistical significance (-log<sub>10</sub>(p-value)) against fold change (log<sub>2</sub>(fc)). 
 
 ## How this Plot Works
-The colors represent the selected control and case group colors as defined in the Groups tab of the portal UI. If no selections were made, both groups default to red.
+The colors represent the selected control and case group colors as defined in the Groups tab of the portal UI. If no selections were made, groups default to red and black.
 
 Data points with zero p-values are plotted at the lowest nonzero p-value in the plot data.
 
