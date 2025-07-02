@@ -67,7 +67,7 @@ The Filter tab shows the number of active filter objects and the resulting sampl
 
 <img width="130" alt="Screenshot 2025-07-01 at 2 24 32 PM" src="https://github.com/user-attachments/assets/f985678c-3e08-4b87-bbcd-7cab4fd4c629" />
 
-Filters use the same menu as groups. Once applied, filters affect all currently open plots.
+Filters use the same menu as groups. Once applied, filters affect all open plots.
 
 <img width="714" alt="Screenshot 2025-07-01 at 2 34 09 PM" src="https://github.com/user-attachments/assets/39e18e98-7840-45cb-9f2c-cc5ec0461bc7" />
 
