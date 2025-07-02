@@ -100,7 +100,4 @@ To open a downloaded session, click the Choose file link and select the saved fi
 The delete option is available for sessions saved locally in the browser. To delete, check the box next to the session and click Delete selected sessions.
 
 ### Delete Icon
-Click on the trash can to delete all plots. 
-
-## Technical Description
-Please refer to the [mass UI README](https://github.com/stjude/proteinpaint/blob/master/client/mass/README.md) for a technical description. 
+Click on the trash can to delete all plots.  
