@@ -6,6 +6,8 @@ The MASS UI is primarily designed to visualize cohort-based genomic and clinical
 ## How the Mass UI Works
 The mass UI is available from curated datasets and a flexible dataset configuration file. The configuration file defines the structure and content of the portal, including the About section, available plots, and predefined visualizations. It enables dynamic control over the interface without requiring any custom code. Users navigate globally via the top navigation bar (detailed below), while engaging interactively with each plot on a granular level. Although the configuration governs the overall behavior of the portal, each plot remains individually configurable, enabling tailored user experiences within a unified framework.
 
+Please use [this link](https://proteinpaint.stjude.org/?noheader=1&mass=%7B%22genome%22:%22hg38-test%22,%22dslabel%22:%22TermdbTest%22%7D) to see an example of the mass UI with our test data. 
+
 
 ## How to Launch
 The mass UI is designed to launch from embedded websites via `runproteinpaint()`, uploading mass session files, or using URL parameters.
