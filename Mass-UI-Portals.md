@@ -59,7 +59,7 @@ Create and compare custom groups using the Groups tab. The tab displays the numb
 
 To create a group, click the Add group button and select terms from the menu. Combine terms with `AND` or `OR`. Edit, negate, or remove a term by clicking the blue term button.
 
-Groups are named automatically (e.g., "New group", "New group 1"). Click the name to edit it. The color picker assigns a color for each group in the plots. _Note_: Changing the color after a plot is created does not update the color within the plot.
+Groups are named automatically (e.g., "New group", "New group 1"). Click the name to edit it. The color picker assigns a color for each group in the plots. _Note_: Changing the color after plots created does not update the color in open plots, only new plots.
 
 
 ### Filter
