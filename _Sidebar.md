@@ -12,7 +12,7 @@
 * Usage
   * [Embedding](https://github.com/stjude/proteinpaint/wiki/Embedding)
   * [URL parameters](https://github.com/stjude/proteinpaint/wiki/URL-parameters)
-* [Mass UI Portals](https://github.com/stjude/proteinpaint/wiki/Mass-UI-Portals)
+* [ProteinPaint Portals](https://github.com/stjude/proteinpaint/wiki/ProteinPaint-Portals)
 * Plots
   * [Bar chart plot](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot)
   * [Box plot](https://github.com/stjude/proteinpaint/wiki/Box-plot)
