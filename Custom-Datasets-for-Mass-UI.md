@@ -12,7 +12,7 @@ Before attempting, one must:
 1. Possess an understanding of docker containers. Refer to their documentation [here](https://docs.docker.com/) for assistance. 
 2. Create and maintain ETLs specific to one's usage
 
-Please use our test data [in this directory](https://github.com/stjude/proteinpaint/tree/master/server/test/tp/files/hg38/TermdbTest) as an example of how to properly format your data. This test data directory is mounted to the ppfull and ppserver containers. 
+Please use our test data [in this directory](https://github.com/stjude/proteinpaint/tree/master/server/test/tp/files/hg38/TermdbTest) as an example of how to properly format data for the mass UI. This test data directory is mounted to the `ppfull` and `ppserver` containers. 
 
 ## Instructions
 ### Step 1: Pull the Docker image
