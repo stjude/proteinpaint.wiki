@@ -14,13 +14,13 @@ Users can highlight genes, add confounders, launch the box plot, etc. using the 
 ### Using the P-Value Table
 Hovering over the rows in the p value highlights the data point in the plot. Clicking on the row allows the highlight to persist. 
 
-### Launch Box plot
+### Launch Box Plot
 Clicking on the data point opens the data in both groups. If using gene expression data for example, clicking on the gene will display that gene in each group. 
 
 ### Action buttons
 The buttons above the default plot display the images and statistics as well as show/hide the p value table to the left. 
 
-#### Gene expression
+#### Gene Expression
 For gene expression, two additional buttons appear: Confounding factors and Genes.
 * Confounding factors: Add confounding factors by selecting a term from menu and click submit. The plot will rerender with data accounting for the confounding factors. Note, the button is _not available_ when: 
    * Wilcoxon is the selected method
@@ -30,4 +30,5 @@ For gene expression, two additional buttons appear: Confounding factors and Gene
 ### Controls
 Click on the burger menu in the upper lefthand side to see the controls. The default plot allows users to change the colors, size, fold change, and p-value type (i.e. original or adjusted). 
 
+#### Gene Expression
 For gene expression, additional controls to change the method, minimum read count, and total read count are available in the burger menu. 
