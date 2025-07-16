@@ -20,6 +20,7 @@ Clicking on the data point opens the data in both groups. If using gene expressi
 ### Action buttons
 The buttons above the default plot display the images and statistics as well as show/hide the p value table to the left. 
 
+#### Gene expression
 For gene expression, two additional buttons appear: Confounding factors and Genes.
 * Confounding factors: Add confounding factors by selecting a term from menu and click submit. The plot will rerender with data accounting for the confounding factors. Note, the button is _not available_ when: 
    * Wilcoxon is the selected method
