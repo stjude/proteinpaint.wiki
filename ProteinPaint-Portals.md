@@ -1,5 +1,3 @@
-**_This page contains draft content. Thank you for your patience as we make updates._**
-
 ProteinPaint portals are primarily designed to visualize cohort-based genomic and clinical data. Samples are annotated by dictionary and other term types. A portal user may easily render these annotation data into interactive charts and plots, and dynamically filter, group, and partition cohort data to detect, analyze, and evaluate relevant patterns.
 
 
