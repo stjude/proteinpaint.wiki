@@ -10,11 +10,8 @@ Down to the left there are tools to zoom in/out the plot and move it. You can us
 
 <img src="images/table-samples.png" width="200">
 
-A group can also be created using the search button, that allows you to filter samples by name, color or shape. Once a group is created you can access menu options like 'Survival Analysis' or 'Summarize' to open new plots for the analysis of the samples selected. From these plots you can also edit the samples by clicking on the edit option from the dictionary variable. 
-
-<img src="images/group-menu.png" width="400">
-
-If **Survival Analysis** is selected a survival plot for the group menu would open on top of the scatter plot.
+A group can also be created using the search button, that allows you to filter samples by name, color or shape. Once a group is created you can switch to the groups tab and access the group menu options like 'Survival Analysis' or 'Summarize' to open new plots for the analysis of the samples selected. 
+If **Survival Analysis** is selected, for example, a survival plot for the group menu would open on top of the scatter plot.
 
 <img src="images/survival-group.png" width="500">
 
