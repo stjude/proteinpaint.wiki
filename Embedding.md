@@ -281,9 +281,18 @@ To launch a gene-view with the given gene. Value can be gene symbol (TP53) or is
 
 The default display can be set by adding `gmmode`. The options are `protein`, `exon only`, `splicing RNA`, and `genomic`. As a reference, these values match the display options in the menu when clicking on the gene name in the toolbar, under "Switch display". 
 
-`geneDomains:[ {start:int, stop:int, name?:string, description?:string, color?:string}, ...]`
+`geneDomains:{}`
 
-Custom protein domains. Each element of the array is a domain. Start and stop positions are amino acid positions. The other properties are optional.
+Custom protein domains for specified isoforms.
+```javascript
+geneDomains: {
+  NM_123456:[
+     {start:100, stop:200, name:'Domain name', color?:'red'},
+     ...
+  ]
+}
+```
+
 
 `gene2canonicalisoform:'ENSGxxx'`
 
