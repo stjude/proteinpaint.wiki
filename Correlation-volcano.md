@@ -7,7 +7,6 @@ The feature term (shown in the plot title) is plotted against pre-defined variab
 
 To calculate the correlation: 
 1. There must be more than 3 values for each variable. 
-2. The standard deviation for both variables's values must be greater than 0.05
 
 If a variable is skipped for either reason above, the variable name will be shown to the right of the plot. 
 
