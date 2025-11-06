@@ -319,6 +319,15 @@ Supply a SSM ID to look for the gene annotated to this mutation, the canonical i
 
 When the corresponding GDC track is provided in the “tracks[]” array, the SSM will be highlighted among all GDC variants on this isoform.
 
+**Show gene search box to launch track for user-selected gene**
+```js
+    runproteinpaint({
+      geneSearch4GDCmds3:true,
+      genome:'<genomeName>',
+      dslabel:'<datasetIdentifier>'
+    })
+```
+
 **`dataset:'clinvar'`**
 
 Show built-in datasets (e.g. clinvar, CIViC, Pediatric), join by comma, case-insensitive. Note this will not work for newer or reformatted datasets (e.g. COSMIC). Please see the [wiki on adding datasets](https://github.com/stjude/proteinpaint/wiki/Adding-datasets) for more information. 
@@ -349,8 +358,7 @@ Value of “class” can be either class code or label. See below for supported 
 
 **`mset:[]`**
 
-⚠
-This feature is deprecated. To see a replacement method, [click here](https://proteinpaint.stjude.org/?appcard=lollipop) and then click the tab named “Custom Data(Differential Phosphorylation)”. 
+⚠ This feature is deprecated. To see a replacement method, [click here](https://proteinpaint.stjude.org/?appcard=lollipop) and then click the tab named “Custom Data(Differential Phosphorylation)”. 
 
 
 For adding one or multiple sets of predefined variants. See example.
