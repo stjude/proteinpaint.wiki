@@ -22,30 +22,37 @@ term A | term C | term D | -
 
 </div></b>
 
-## Phenotree
-Tab delimited file with the following columns:
+## Phenotree file format
+A tab-delimited file with a header line. Each line is a variable. Following are allowed column headers. The header line is case-insensitive.
 
-### Variable: STR
-Required. variable (i.e. ids) for each term
+### Column: Variable
+Required. Variable identifiers. Must be unique.
 
-### Type: STR
-Required. Types are integer, float, and categorical. 
+### Column: Type
+Required. Define the variable type. Must be one of: integer, float, categorical, survival, condition.
 
-### Level_[##]: STR
+### Column: Level_[##]
 Optional. Creates the hierarchy (i.e. tree branches). Order left to right, from highest to lowest, no extraneous columns in between, and with 
 the naming convention: Level_[##]. 
 
-### Categories: JSON
-Optional. Specify term labels, show/hide, etc. options for individual terms in a JSON format. Example: {"1":{"label":"Yes"}, "0":{"label":"No"}}
+### Column: Categories
+Optional. Value is stringified JSON object. Specify category labels, show/hide, etc. options for individual terms as a set of key-value pairs in the JSON object. Example: `{"1":{"label":"Yes"}, "0":{"label":"No"}}`
 
-### Unit: String
-Optional. Specify the unit for numeric terms. Only applies to numeric terms.  
+Applies to both categorical and numerical terms. For numerical term, it defines uncomputable categories.
+
+### Column: Unit
+Optional. Specify the unit for numeric variables. Only applies to numeric terms.  
 
 Options: 
 * Label: STR. Required. Value will be displayed as the label in the charts
 * uncomputable: true/false. Optional. True removes from term from chart displays
 
-Below is a copied example of a tab delimited phenotree.
+### Column: Additional attributes
+Optional. Value is stringified JSON object. Any properties will be appended to the term object.
+
+
+
+Below is a copied example of a phenotree file.
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-c82ca25c-7fff-f502-3ba1-02ff806b856f"><div dir="ltr" style="margin-left:-17.25pt;" align="left">
 Level_1 | Level_2 | Level_3 | Level_4 | Variable | type | Categories | Unit
