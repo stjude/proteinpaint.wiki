@@ -51,8 +51,7 @@ Options:
 Optional. Value is stringified JSON object. Any properties will be appended to the term object.
 
 
-
-Below is a copied example of a phenotree file.
+## Phenotree example
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-c82ca25c-7fff-f502-3ba1-02ff806b856f"><div dir="ltr" style="margin-left:-17.25pt;" align="left">
 Level_1 | Level_2 | Level_3 | Level_4 | Variable | type | Categories | Unit
