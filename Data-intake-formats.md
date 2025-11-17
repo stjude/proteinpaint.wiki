@@ -80,8 +80,10 @@ A tabular matrix with samples on rows, and variables on columns.
 * Sample name
 * Type (OS, EFS, PFS)
 * Time to event in decimal years
-* Exit code, 0=alive, 1=dead
+* Exit code, 0=censored, 1=event
 * (Additional columns for time to event and exit code could be added when more types of survival data are available)
+
+Each unique value in the `Type` column must be present in "Phenotree" file as a variable.
 
 ## Gene list for building tSNE and UMAP
 
