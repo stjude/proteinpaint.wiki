@@ -38,3 +38,9 @@ validated.
 role, on-demand.
 4. When a dataset-specific html uses `proteinpaint/public/static/js/login.js`, it will make a request to the `/demoToken` route for a fresh
 fake token by dslabel and role.
+
+# Demo Tokens in Prod
+
+See relevant comments in your `demoJwtInputs` file for setup instructions, since the file location may vary depending on how
+the host directories are mounted onto the pp container.
+
