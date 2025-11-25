@@ -31,6 +31,7 @@ export const myDsLabel = {
   }
 }
 ```
+
 3. Start the server with `npm run dev` or `npm start` from the `sjpp` dir. The exported payloads from the `demoJwtInputs` file will be
 validated.
 4. The validated `demoJwtInputs` payloads will be used in the `/demoToken` route handler in `server/src/auth.js` to compute fake tokens by
@@ -40,5 +41,5 @@ fake token by dslabel and role.
 
 # Demo Tokens in Prod
 
-To generate demo tokens in a prod environment, create an `/opt/app/pp/demoJwtInputs.js` or elsewhere, and point `serverconfig.features.demoJwtInputs` to that absolute path.
+To generate demo tokens in a prod environment, create an `/opt/data/pp/cachedir/demoJwtInputs.js`, and set `serverconfig.features.demoJwtInputs` to "/home/root/pp/cachedir/demoJwtInputs.js".
 
