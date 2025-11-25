@@ -2,7 +2,7 @@
 
 A dataset in the ProteinPaint server may require user credentials to access certain features. A JSON Web Token (JWT) is used by an embedder portal to sign a payload of user access privileges such as user role, accessible cohort, and/or app features. This payload is decoded by the ProteinPaint server to determine the non-sensitive credentials that may be included in `/genomes` and `/termdbConfig` response payloads, and the data that may be included in a server response.
 
-The automated steps below are implemented in `server/src/fakeTokens.js`.
+The automated steps below are implemented in `server/src/auth.js`.
 
 # Generating Fake Tokens
 
