@@ -32,7 +32,7 @@ To automatically generate fake tokens for a dataset (dslabel)
 4. During startup in `serverconfig.debugmode`, entries from the detected `${fakeTokens.dir}/${dslabel}/fakeJwt.json` files will be added to `serverconfig.features.fakeTokens{}`.
 5. The server response to `/genomes` route will include both manual and auto-generated entries in `serverconfig.features.fakeTokens{}`.
 
-To refresh tokens, delete `${fakeTokens.dir}/${dslabel}/fakeJwt.json`.
+To refresh tokens, delete `${fakeTokens.dir}/${dslabel}/fakeJwt.json`, keep the `payload.json`, and restart the server.
 
 # Generating Real Tokens
 
@@ -40,3 +40,4 @@ Embedder portals are expected to provide a real JWT using the `getDatasetAccessT
 1. Temporarily create a strong password in the `serverconfig.dsCredentials[dslabel]` entry.
 2. The server will restart and trigger steps #3-5 in the preceding section.
 3. Copy the contents of `${fakeTokens.dir}/${dslabel}/fakeJwt.json` and paste as a `serverconfig.features.fakeTokens[dslabel]` entry in the prod environment.
+
