@@ -32,6 +32,8 @@ To automatically generate fake tokens for a dataset (dslabel)
 4. During startup in `serverconfig.debugmode`, entries from the detected `${fakeTokens.dir}/${dslabel}/fakeJwt.json` files will be added to `serverconfig.features.fakeTokens{}`.
 5. The server response to `/genomes` route will include both manual and auto-generated entries in `serverconfig.features.fakeTokens{}`.
 
+To refresh tokens, delete `${fakeTokens.dir}/${dslabel}/fakeJwt.json`.
+
 # Generating Real Tokens
 
 Embedder portals are expected to provide a real JWT using the `getDatasetAccessToken()` argument to `runproteinpaint()`. To generate a demonstration-only token in prod, using the dev process:
