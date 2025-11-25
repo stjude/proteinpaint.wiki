@@ -10,7 +10,7 @@ To automatically generate fake tokens for a dataset (`dslabel`)
 1. Create a `serverconfig.dsCredentials` entry for the `dslabel`.
 2. Create a `serverconfig.features.demoJwtInputs` entry pointing to an absolute file path, where the example payloads will be exported.
 2. Add an exported payload variable, named after a `dslabel`, to the `demoJwtInputs` file with the expected data to be included in a JWT for the dataset. For example,
-```json
+```js
 export const myDsLabel = {
   "public": {
     "datasets": [
