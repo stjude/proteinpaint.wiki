@@ -38,9 +38,3 @@ validated.
 role, on-demand.
 4. When a dataset-specific html uses `proteinpaint/public/static/js/login.js`, it will make a request to the `/demoToken` route for a fresh
 fake token by dslabel and role.
-
-# Demo Tokens in Prod
-
-To generate demo tokens in a prod environment, create an `/opt/data/pp/tp/demoJwtInputs.js` file, and set `serverconfig.features.demoJwtInputs` to `"/home/root/pp/tp/demoJwtInputs.js"`. From this file, make sure to only export
-payloads for `dslabel`'s that require demo tokens. 
-
