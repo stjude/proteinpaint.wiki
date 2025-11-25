@@ -41,6 +41,6 @@ fake token by dslabel and role.
 
 # Demo Tokens in Prod
 
-To generate demo tokens in a prod environment, create an `/opt/data/pp/tp/demoJwtInputs.js` file, and set `serverconfig.features.demoJwtInputs` to `"/home/root/pp/cachedir/demoJwtInputs.js"`. From this file, make sure to only export
+To generate demo tokens in a prod environment, create an `/opt/data/pp/tp/demoJwtInputs.js` file, and set `serverconfig.features.demoJwtInputs` to `"/home/root/pp/tp/demoJwtInputs.js"`. From this file, make sure to only export
 payloads for `dslabel`'s that require demo tokens. 
 
