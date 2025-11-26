@@ -13,7 +13,6 @@
   * [Embedding](https://github.com/stjude/proteinpaint/wiki/Embedding)
   * [URL parameters](https://github.com/stjude/proteinpaint/wiki/URL-parameters)
 * [ProteinPaint Portals](https://github.com/stjude/proteinpaint/wiki/ProteinPaint-Portals)
-* [Dataset Tokens](https://github.com/stjude/proteinpaint/wiki/Dataset-Tokens)
 * Plots
   * [Bar chart plot](https://github.com/stjude/proteinpaint/wiki/Bar-chart-plot)
   * [Box plot](https://github.com/stjude/proteinpaint/wiki/Box-plot)
