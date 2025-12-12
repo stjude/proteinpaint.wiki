@@ -10,7 +10,7 @@ From the 'Charts' tab of the portal UI, click on the button labeled `Summary`. C
 
 ## Interactive Features
 
-### Controls
+### _Controls_
 Users may access the controls by clicking on the burger menu to the upper left hand side of the plot. 
 
 #### Overlay
@@ -25,8 +25,8 @@ Choose between showing the values on a linear or log scale.
 #### Orientation
 Like the other summary plots, the box plot may display either horizontally or rotate into a vertical position. 
  
-#### Width
-Users may increase the width of the overall box plot in pixels. 
+#### Length
+Users may increase the length (i.e. width when horizontal or height when vertical) of the overall box plot in pixels. 
 
 #### Plot height and padding
 Both the plot height and padding are in pixels. Changing either one changes the individual box plots. The padding refers to the space between the box plots. 
@@ -38,6 +38,9 @@ The default display draws the box plot(s) in the predefined term color on a whit
 
 Users may change the color by clicking on the box plot label. See more below. 
 
-### Label menu
-Users may interact with the data or individual box plot by clicking on the box plot label. In that menu, options may be available to add a group shown in the Groups tab, a filter shown in the Filter tab, hide the box plot, or use the color picker to change the color. 
+#### Show association table
+When an overlay term is applied, by default the results of a wilcoxon test are shown to the left of the plot. Unchecking the box hides the table.
+
+### _Label menu_
+Users may interact with the data or individual box plot by clicking on the box plot label. In that menu, options may be available to add a group shown in the Groups tab, a filter shown in the Filter tab, hide the box plot, list the samples, or use the color picker to change the color. 
 
