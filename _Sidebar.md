@@ -20,6 +20,7 @@
   * [Differential analysis](https://github.com/stjude/proteinpaint/wiki/Differential-analysis)
   * [Disco plot](https://github.com/stjude/proteinpaint/wiki/Disco-plot)
   * [Gene set enrichment analysis (GSEA)](https://github.com/stjude/proteinpaint/wiki/Gene-Set-Enrichment-Analysis)
+  * [Grin2](https://github.com/stjude/proteinpaint/wiki/Grin2)
   * [Matrix](https://github.com/stjude/proteinpaint/wiki/Matrix)
   * [Scatter plot](https://github.com/stjude/proteinpaint/wiki/Scatter-plot)
   * [Summary plot](https://github.com/stjude/proteinpaint/wiki/Summary-plot)
