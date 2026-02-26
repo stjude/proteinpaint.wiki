@@ -68,6 +68,15 @@ Headers (tab-delimited):
 * has a header row
 * has columns for 'sample' and 'X/Y coordinates'
 
+## Single-cell RNAseq
+To be added
+
+## DNA methylation
+To be added
+
+## Mutation signature
+To be added
+
 ## Clinical data
 ### Clinical data dictionary
 Clinical data dictionary should follow the "phenotree" format: https://github.com/stjude/proteinpaint/wiki/Data-Browser#phenotree
@@ -84,16 +93,3 @@ A tabular matrix with samples on rows, and variables on columns.
 * (Additional columns for time to event and exit code could be added when more types of survival data are available)
 
 Each unique value in the `Type` column must be present in "Phenotree" file as a variable.
-
-## Gene list for building tSNE and UMAP
-
-example file:
-
-`geneID  geneSymbol      bioType length  geneInfo        chromosome      start   end`
-`ENSG00000000XXX XYZ     protein_coding  2359.67 complement factor H     chr1    19AAAXXXX        19AAAXXXX`
-`ENSG00000000XXX ABC     protein_coding  2359.67 complement factor H     chr1    19AAAXXXX        19AAAXXXX`
-
-Gene length may be optional but better to be provided by the collaborator.
-
-## Single-cell RNAseq
-To be added
