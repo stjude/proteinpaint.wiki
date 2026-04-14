@@ -30,6 +30,8 @@ It's recommended to prune all the images before building the deps image:
 
 `docker system prune -a`
 
+Then you will want to turn off WARP as this interferes with the fetching of several R package related URLs.
+
 To test the updated deps image locally, perform the following steps:
 
 ```
