@@ -35,7 +35,7 @@ Then you will want to turn off WARP as this interferes with the fetching of seve
 To test the updated deps image locally, perform the following steps:
 
 
-The new deps image version named "ppfull:latest" should be added to `proteinpaint/container/full/Dockerfile`:
+1. The new deps image version named "ppfull:latest" should be added to `proteinpaint/container/full/Dockerfile`:
 
 ```
 ARG VERSION=latest
@@ -49,7 +49,7 @@ ARG VERSION=latest
 FROM ppfull:$VERSION
 ```
 
-and "ppserver:latest" should be added to `proteinpaint/container/server/Dockerfile`:
+2. and "ppserver:latest" should be added to `proteinpaint/container/server/Dockerfile`:
 
 ```
 ARG VERSION=latest
@@ -63,6 +63,7 @@ ARG VERSION=latest
 FROM ppserver:$VERSION
 ```
 
+3. Trigger the build.
 ```
 cd container/deps
 ./version.sh deps
