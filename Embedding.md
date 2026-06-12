@@ -355,6 +355,8 @@ Value of “class” can be either class code or label. See below for supported 
 
 <img width="307" alt="Screenshot 2024-04-12 at 9 20 46 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/d86c724e-6c5b-4663-b0f1-c9b5836eed7f">
 
+**`aarange:[100,200]`**
+Allows to automatically zoom into a subregion of the protein, e.g. from 100th AA to 200th AA.
 
 **`mset:[]`**
 
