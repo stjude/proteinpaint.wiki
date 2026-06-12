@@ -42,20 +42,24 @@
 Generates view for a gene. Example:
 https://proteinpaint.stjude.org/?genome=hg19&gene=kras&mds3=ClinVar 
 
-* Display a gene by given name. Value can be gene symbol or isoform accession, value is case-insensitive
-* Requires “genome”
-* Optionally, specify built-in datasets using parameter “dataset”:
+Display a gene by given name. Value can be gene symbol or isoform accession, value is case-insensitive
+
+Requires “genome” parameter. All types of custom track parameters can be used as well, as defined in the “block” section below.
+
+Supports optional parameters:
+* Built-in datasets using parameter “mds3”:
    * If more than 1, join by comma
    * Dataset must be hosted on the PP server
    * Value is case-insensitive
    * Example to load the “Pediatric” dataset:
       * https://proteinpaint.stjude.org/?genome=hg19&gene=kras&mds3=pediatricMds3
-   * When launching a dataset using the "mds3" key, highlight certain mutations matching with given name
-      * Effect: any groups of mutation showing a match with the given name will be shown as expanded. All the rest of groups are folded. 
-      * This feature is only intended for point mutation AA change name. The provided name must exactly match with the content in the DB or VCF file
-      * Example:
-        * https://proteinpaint.stjude.org/?genome=hg19&gene=kras&mds3=pediatricMds3&hlaachange=G12D
-   * All types of custom track parameters can be used as well, as defined in the “block” section below.
+* When launching a dataset using the "mds3" key, highlight certain mutations matching with given name
+   * Effect: any groups of mutation showing a match with the given name will be shown as expanded. All the rest of groups are folded. 
+   * This feature is only intended for point mutation AA change name. The provided name must exactly match with the content in the DB or VCF file
+   * Example: https://proteinpaint.stjude.org/?genome=hg19&gene=kras&mds3=pediatricMds3&hlaachange=G12D
+* aarange=100,200
+   * Specify range of AA residue to zoom in
+   * Example: https://proteinpaint.stjude.org/?genome=hg38&gene=ENST00000407796&mds3=GDC&aarange=14,50
 
 
 
