@@ -17,13 +17,39 @@ The analysis runs server-side and results are cached, so re-running the same fil
 - **Consequences** — which mutation classes to include (missense, frameshift, nonsense, splice, etc.). Defaults to the protein-changing set (plus start-lost/stop-lost). Use **Select All / Clear All / Default** to adjust. If none are selected, all classes are included.
 - **MAF filter** *(if the dataset provides it)* — keep only mutations whose variant allele fraction (VAF) passes a threshold (e.g. VAF > 0.1). The filter term can pool allele counts across assays — for the ASH dataset the **Tumor DNA** term sums WGS + WES read counts; you can also filter on a single assay.
 
-### CNV
-CNV calls are segment log2 ratios. A segment counts as a lesion when its value crosses a threshold:
-- **Loss Threshold** — a segment is a *loss* when its log2 ratio ≤ this value (default **−0.4**).
-- **Gain Threshold** — a segment is a *gain* when its log2 ratio ≥ this value (default **0.4**; a dataset may set its own default, e.g. 0.3).
-- **Max Segment Length** — segments longer than this (in bp) are dropped before analysis (default **2,000,000** = 2 Mb; set to **0** to disable). This prevents a single very large passenger CNV from inflating significance for every gene it spans.
+## CNV
 
-> Tightening the thresholds (e.g. −0.1/0.1 → −0.4/0.3) removes low-amplitude calls; the Max Segment Length cap controls broad arm/chromosome-scale events.
+How a CNV segment becomes a gain/loss lesion depends on how the dataset quantifies its CNV
+values. The dataset declares this once via `ds.queries.cnv.type`, and the GRIN2 controls adapt
+their thresholds and labels to match. Supported types:
+
+| `type`        | Value meaning                              | Baseline | Gain                | Loss                |
+|---------------|--------------------------------------------|----------|---------------------|---------------------|
+| `log2ratio`   | segment log2 ratio (default if unset)      | 0        | value ≥ Gain        | value ≤ Loss        |
+| `segmean`     | segment mean of log2 ratios (same as above)| 0        | value ≥ Gain        | value ≤ Loss        |
+| `copyNumber`  | absolute integer copy number               | 2        | value ≥ Gain        | value ≤ Loss        |
+| `category`    | qualitative call (gain/loss), no value     | —        | class is a gain     | class is a loss     |
+
+A segment counts as a lesion when it crosses the relevant threshold; segments between the
+thresholds are treated as neutral and dropped.
+
+**Controls**
+
+- **Loss Threshold** — a segment is a loss when its value ≤ this threshold.
+  - `log2ratio`/`segmean`: default −0.4 (range −5 to 0).
+  - `copyNumber`: default 1 (range 0 to 2) — i.e. CN ≤ 1 is a loss.
+- **Gain Threshold** — a segment is a gain when its value ≥ this threshold.
+  - `log2ratio`/`segmean`: default 0.4 (range 0 to 5); a dataset may set its own default, e.g. 0.3.
+  - `copyNumber`: default 3 (range 2 to 20) — i.e. CN ≥ 3 is a gain, CN = 2 is neutral.
+  - For `category` data the Loss/Gain threshold controls are hidden — the gain/loss call comes
+    directly from the segment's class.
+- **Max Segment Length** — segments longer than this (in bp) are dropped before analysis
+  (default 2,000,000 = 2 Mb; set to 0 to disable). This applies to all CNV types and prevents a
+  single very large passenger CNV from inflating significance for every gene it spans.
+
+Tightening the thresholds (e.g. −0.1/0.1 → −0.4/0.3 for log2 ratio data) removes low-amplitude
+calls; the Max Segment Length cap controls broad arm/chromosome-scale events.
+
 
 ### Fusion / SV
 Included as lesions when the corresponding data type is checked; no per-type cutoffs.
