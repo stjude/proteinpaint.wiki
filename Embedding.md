@@ -281,17 +281,6 @@ To launch a gene-view with the given gene. Value can be gene symbol (TP53) or is
 
 The default display can be set by adding `gmmode`. The options are `protein`, `exon only`, `splicing RNA`, and `genomic`. As a reference, these values match the display options in the menu when clicking on the gene name in the toolbar, under "Switch display". 
 
-`geneDomains:{}`
-
-Custom protein domains for specified isoforms.
-```javascript
-geneDomains: {
-  NM_123456:[
-     {start:100, stop:200, name:'Domain name', color?:'red'},
-     ...
-  ]
-}
-```
 
 
 `gene2canonicalisoform:'ENSGxxx'`
@@ -328,9 +317,22 @@ When the corresponding GDC track is provided in the “tracks[]” array, the SS
     })
 ```
 
-**`dataset:'clinvar'`**
+**`geneDomains:{}`**
 
-Show built-in datasets (e.g. clinvar, CIViC, Pediatric), join by comma, case-insensitive. Note this will not work for newer or reformatted datasets (e.g. COSMIC). Please see the [wiki on adding datasets](https://github.com/stjude/proteinpaint/wiki/Adding-datasets) for more information. 
+Custom protein domains for specified isoforms.
+```javascript
+geneDomains: {
+  NM_123456:[
+     {start:100, stop:200, name:'Domain name', color?:'red'},
+     ...
+  ]
+}
+```
+
+**`hidePdomain:true`**
+
+Do not load any protein domains.
+
 
 **`hlaachange:'V617F'`**
 
@@ -356,6 +358,7 @@ Value of “class” can be either class code or label. See below for supported 
 <img width="307" alt="Screenshot 2024-04-12 at 9 20 46 AM" src="https://github.com/stjude/proteinpaint/assets/44287439/d86c724e-6c5b-4663-b0f1-c9b5836eed7f">
 
 **`aarange:[100,200]`**
+
 Allows to automatically zoom into a subregion of the protein, e.g. from 100th AA to 200th AA.
 
 **`mset:[]`**
