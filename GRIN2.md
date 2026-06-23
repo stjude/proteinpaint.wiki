@@ -19,9 +19,8 @@ The analysis runs server-side and results are cached, so re-running the same fil
 
 ## CNV
 
-How a CNV segment becomes a gain/loss lesion depends on how the dataset quantifies its CNV
-values. The dataset declares this once via `ds.queries.cnv.type`, and the GRIN2 controls adapt
-their thresholds and labels to match. Supported types:
+How a CNV segment becomes a gain/loss lesion depends on how the dataset quantifies its CNV values. Most datasets declare this once via `ds.queries.cnv.type`, and the GRIN2 controls adapt their thresholds and labels to match. Some datasets (e.g. GDC) serve **more than one CNV file type per case** — these declare a list via `ds.queries.singleSampleMutation.cnvTypes`, and a **CNV type** selector appears so you can choose which one to analyze (see *CNV type* below). The selected type's value meaning drives the thresholds. Supported value types:
+
 
 | `type`        | Value meaning                              | Baseline | Gain                | Loss                |
 |---------------|--------------------------------------------|----------|---------------------|---------------------|
@@ -35,6 +34,8 @@ thresholds are treated as neutral and dropped.
 
 **Controls**
 
+**CNV type** (only for datasets that serve multiple CNV file types, e.g. GDC) — radio buttons to choose which CNV file type to analyze. For GDC these are **Masked Copy Number Segment** (SNP-array, segment-mean values → `segmean` thresholds) and **Allele-specific Copy Number Segment** (absolute copy number → `copyNumber` thresholds). Only the selected type is fetched and analyzed; switching the radio re-sets the Loss/Gain threshold defaults and ranges to match that type's value meaning. Datasets with a single CNV type show no selector and use `ds.queries.cnv.type`.
+
 - **Loss Threshold** — a segment is a loss when its value ≤ this threshold.
   - `log2ratio`/`segmean`: default −0.4 (range −5 to 0).
   - `copyNumber`: default 1 (range 0 to 2) — i.e. CN ≤ 1 is a loss.
@@ -46,6 +47,8 @@ thresholds are treated as neutral and dropped.
 - **Max Segment Length** — segments longer than this (in bp) are dropped before analysis
   (default 2,000,000 = 2 Mb; set to 0 to disable). This applies to all CNV types and prevents a
   single very large passenger CNV from inflating significance for every gene it spans.
+- **Dropped samples (multi-type datasets):** when you pick a specific CNV type, a case that has CNV data but **not** of the selected type has only its **CNV** contribution dropped — its SNV/indel, fusion, and SV lesions are still analyzed. The number of such cases is reported as a **Dropped (CNV type unavailable)** row in the results Summary. This count typically rises when you select the rarer type for a cohort (e.g. on a GDC breast cohort, ~14 cases lack allele-specific vs ~216 that lack masked).
+
 
 Tightening the thresholds (e.g. −0.1/0.1 → −0.4/0.3 for log2 ratio data) removes low-amplitude
 calls; the Max Segment Length cap controls broad arm/chromosome-scale events.
