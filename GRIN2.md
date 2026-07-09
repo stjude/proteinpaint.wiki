@@ -1,6 +1,6 @@
 GRIN2 (Genomic Random Interval, version 2) identifies genes that are recurrently hit by genomic lesions — copy-number gains/losses, SNV/indels, fusions, and structural variants — across a cohort, and tests whether that recurrence is greater than expected by chance. It produces a sortable Top Genes table and a genome-wide Manhattan plot.
 
-It is based on the GRIN method: Pounds S, et al. A genomic random interval model for statistical analysis of genomic lesion data. Bioinformatics 2013;29(17):2088–95. doi:10.1093/bioinformatics/btt372.
+It is based on the GRIN method: Pounds S, et al. A genomic random interval model for statistical analysis of genomic lesion data. Bioinformatics 2013;29(17):2088–95. [doi:10.1093/bioinformatics/btt372](https://doi.org/10.1093/bioinformatics/btt372).
 
 ## Running GRIN2
 
@@ -17,6 +17,7 @@ The analysis runs server-side and results are cached, so re-running the same fil
 
 - **Consequences** — which mutation classes to include (missense, frameshift, nonsense, splice, etc.). Defaults to the protein-changing set (plus start-lost/stop-lost). Use Select All / Clear All / Default to adjust. If none are selected, all classes are included.
 - **MAF filter** (if the dataset provides it) — keep only mutations whose variant allele fraction (VAF) passes a threshold (e.g. VAF > 0.1). The filter term can pool allele counts across assays — for the ASH dataset the Tumor DNA term sums WGS + WES read counts; you can also filter on a single assay.
+- **Hypermutator Cutoff** (default 8,000; 0 disables) — a sample with more than this many raw SNV/indel records is treated as hypermutated and contributes **no** SNV/indel lesions, since such samples otherwise dominate the gene-level statistics. Counted on raw records before consequence filtering. The exclusion is per data type — the sample's CNV/fusion/SV lesions still count — and excluded samples are reported in the results Summary.
 
 ### CNV
 
@@ -28,12 +29,12 @@ API-based datasets like **GDC** instead serve **categorical** CNV calls (gain/lo
 
 Supported value types:
 
-| type | Value meaning | Baseline | Gain | Loss |
-|------|---------------|----------|------|------|
-| log2ratio | segment log2 ratio (default if unset) | 0 | value ≥ Gain | value ≤ Loss |
-| segmean | segment mean of log2 ratios (same as above) | 0 | value ≥ Gain | value ≤ Loss |
-| copyNumber | absolute integer copy number | 2 | value ≥ Gain | value ≤ Loss |
-| category | qualitative call (gain/loss), no value | — | class is a gain | class is a loss |
+| type       | Value meaning                               | Baseline | Gain            | Loss            |
+| ---------- | ------------------------------------------- | -------- | --------------- | --------------- |
+| log2ratio  | segment log2 ratio (default if unset)       | 0        | value ≥ Gain    | value ≤ Loss    |
+| segmean    | segment mean of log2 ratios (same as above) | 0        | value ≥ Gain    | value ≤ Loss    |
+| copyNumber | absolute integer copy number                | 2        | value ≥ Gain    | value ≤ Loss    |
+| category   | qualitative call (gain/loss), no value      | —        | class is a gain | class is a loss |
 
 A segment counts as a lesion when it crosses the relevant threshold; segments between the thresholds are treated as neutral and dropped.
 
@@ -48,6 +49,7 @@ A segment counts as a lesion when it crosses the relevant threshold; segments be
   - copyNumber: default 3 (range 2 to 20) — i.e. CN ≥ 3 is a gain, CN = 2 is neutral.
   - For category data the Loss/Gain threshold controls are hidden — the gain/loss call comes directly from the segment's class.
 - **Max Segment Length** — segments longer than this (in bp) are dropped before analysis (default 2,000,000 = 2 Mb; set to 0 to disable). This applies to all CNV types and prevents a single very large passenger CNV from inflating significance for every gene it spans.
+- **Hypermutator Cutoff** (default 0 = off; opt-in) — a sample with more than this many raw CNV **segments** is excluded from CNV, by the same per-data-type mechanism as the SNV/indel cutoff (the sample's other data types still count; exclusions are reported in the Summary). Off by default because segment counts vary hugely by data source — sparse for categorical CNV (e.g. GDC, ~30/case) but hundreds-to-thousands for dense native segmentation, where a fixed cutoff would silently drop whole-sample CNV from aneuploid, gain-heavy samples. Set it per run when the data source warrants.
 - **Dropped samples** (multi-type datasets): when you pick a specific CNV type, a case that has CNV data but not of the selected type has only its CNV contribution dropped — its SNV/indel, fusion, and SV lesions are still analyzed. The number of such cases is reported as a **Dropped (CNV type unavailable)** row in the results Summary. This count typically rises when you select the rarer type for a cohort.
 
 Tightening the thresholds (e.g. −0.1/0.1 → −0.4/0.3 for log2 ratio data) removes low-amplitude calls; the Max Segment Length cap controls broad arm/chromosome-scale events.
@@ -65,24 +67,24 @@ Removes genes that sit in known artifact regions before the statistics run, so t
 
 The mask is the union of four hg38 region sets:
 
-| Layer | Source | What it removes |
-|-------|--------|-----------------|
-| Blacklist | ENCODE / Kundaje GRCh38 unified blacklist | anomalous-signal / low-mappability regions |
-| Segmental duplications | UCSC genomicSuperDups | duplicated, recombination-prone, paralogous regions |
-| Assembly gaps | UCSC gap + centromeres | centromeres, telomeres, gaps |
-| Common germline CNVs | DGV Gold Standard, frequency ≥ 1% | loci that are copy-number-polymorphic in the normal population |
+| Layer                  | Source                                    | What it removes                                                |
+| ---------------------- | ----------------------------------------- | -------------------------------------------------------------- |
+| Blacklist              | ENCODE / Kundaje GRCh38 unified blacklist | anomalous-signal / low-mappability regions                     |
+| Segmental duplications | UCSC genomicSuperDups                     | duplicated, recombination-prone, paralogous regions            |
+| Assembly gaps          | UCSC gap + centromeres                    | centromeres, telomeres, gaps                                   |
+| Common germline CNVs   | DGV Gold Standard, frequency ≥ 1%         | loci that are copy-number-polymorphic in the normal population |
 
 The germline-CNV layer is essential: loci like OR clusters, HLA class II, and KANSL1 are well-mapped but copy-number-variable in healthy people, so mappability/blacklist alone does not catch them.
 
 When the mask runs, the results panel shows a **Region Mask (excluded artifact genes)** section reporting how many genes were excluded, a few examples, and the genome fraction masked (~14% with all four layers).
 
-References: ENCODE blacklist — Amemiya et al., Sci Rep 2019, doi:10.1038/s41598-019-45839-z; segmental duplications — Sharp et al., AJHG 2005, doi:10.1086/431652; DGV — MacDonald et al., NAR 2014, doi:10.1093/nar/gkt958; region-exclusion practice — Ogata et al. (excluderanges), Bioinformatics 2023, doi:10.1093/bioinformatics/btad198.
+References: ENCODE blacklist — Amemiya et al., Sci Rep 2019, [doi:10.1038/s41598-019-45839-z](https://doi.org/10.1038/s41598-019-45839-z); segmental duplications — Sharp et al., AJHG 2005, [doi:10.1086/431652](https://doi.org/10.1086/431652); DGV — MacDonald et al., NAR 2014, [doi:10.1093/nar/gkt958](https://doi.org/10.1093/nar/gkt958); region-exclusion practice — Ogata et al. (excluderanges), Bioinformatics 2023, [doi:10.1093/bioinformatics/btad198](https://doi.org/10.1093/bioinformatics/btad198).
 
 ## API-based datasets (GDC): batch fetching & coverage
 
 By default GRIN2 fetches each sample's mutations one at a time. For a local (sqlite) dataset that's a fast file read, but for an API-based dataset like GDC each fetch is a network round-trip, so a one-request-per-case loop over a large cohort is prohibitively slow.
 
-When a dataset provides a batch getter (`ds.queries.singleSampleMutation.batchGet`), GRIN2 fetches **SNV/indel and CNV up front in batched requests** instead of per sample. For GDC this uses the case-level *occurrences* endpoints — `ssm_occurrences` for SNV/indel and `segment_cnv_occurrences` for CNV — each POST filtering by a list of `cases.case_id`, so hundreds of cases are retrieved per request (chunks of 300 cases, several chunks in flight at once). **Fusion and SV are not batched** and are still fetched per sample.
+When a dataset provides a batch getter (`ds.queries.singleSampleMutation.batchGet`), GRIN2 fetches **SNV/indel and CNV up front in batched requests** instead of per sample. For GDC this uses the case-level _occurrences_ endpoints — `ssm_occurrences` for SNV/indel and `segment_cnv_occurrences` for CNV — each POST filtering by a list of `cases.case_id`, so hundreds of cases are retrieved per request (chunks of 300 cases, several chunks in flight at once). **Fusion and SV are not batched** and are still fetched per sample.
 
 This is automatic and transparent — there is no control for it, and results are cached on filter + options exactly as for other datasets. What it changes is speed and the coverage rows you see in the Summary.
 
@@ -95,13 +97,13 @@ Details specific to the GDC batch path:
 
 Because the batch getter resolves each requested sample to a GDC case, the Summary reconciles every sample into one of these coverage rows (each shown only when non-zero):
 
-| Row | Meaning |
-|-----|---------|
-| Unmatched samples | mapped to no GDC case, never queried |
-| Controlled-access | SNV/indel is controlled-access, skipped |
-| No open-access SNV/indel | case had no open-access mutations |
-| No mutations | queried, genuinely no SNV/indel |
-| No CNV data | queried, no CNV segment returned |
+| Row                          | Meaning                                 |
+| ---------------------------- | --------------------------------------- |
+| Unmatched samples            | mapped to no GDC case, never queried    |
+| Controlled-access            | SNV/indel is controlled-access, skipped |
+| No open-access SNV/indel     | case had no open-access mutations       |
+| No mutations                 | queried, genuinely no SNV/indel         |
+| No CNV data                  | queried, no CNV segment returned        |
 | Dropped (lesion cap reached) | in a case skipped after the cap was hit |
 
 ## Display
