@@ -1,4 +1,4 @@
-The volcano plot visualizes differential analysis results by plotting statistical significance (-log10(p-value)) against fold change (log2(fc)).
+The volcano plot visualizes differential analysis results by plotting statistical significance (-log10(p-value)) against effect size. For gene expression the effect size is fold change (log2(fc)); for DNA methylation it is delta-beta, the difference in average beta between the groups.
 
 ## How this Plot Works
 The colors represent the selected control and case group colors as defined in the Groups tab of the portal UI. If no selections were made, groups default to red and black.
@@ -14,7 +14,7 @@ Users can highlight genes, add confounders, launch the box plot, etc. using the 
 ### Using the P-Value Table
 Hovering over the rows in the p value highlights the data point in the plot. Clicking on the row allows the highlight to persist.
 
-For **gene expression**, the table shows Gene Name, fold-change, and p-values. For **DNA methylation**, the table shows separate Promoter and Gene(s) columns, since the analysis is at the promoter level.
+For **gene expression**, the table shows Gene Name, fold-change, and p-values. For **DNA methylation**, the table shows separate element and Gene(s) columns, plus both log2(fold-change) and delta-beta. The element column is named for the class tested (`cCRE promoter`, `Distal enhancer`, and so on).
 
 ### Launch Box Plot
 Clicking on a data point opens the data in both groups. This feature is available for **gene expression only** (e.g., clicking on a gene will display that gene in each group).
@@ -39,4 +39,4 @@ Click on the burger menu in the upper lefthand side to see the controls. The def
 For gene expression, additional controls to change the method, minimum read count, and total read count are available in the burger menu.
 
 #### DNA Methylation
-For DNA methylation, a `Min samples per group` control is available. This sets the minimum number of non-NA samples required in each group for a promoter to be included in the analysis (default: 3). Limma requires at least 3 samples per group for reliable variance estimation.
+For DNA methylation, a `Min samples per group` control is available. This sets the minimum number of non-NA samples required in each group for an element to be included in the analysis (default: 3). Limma requires at least 3 samples per group for reliable variance estimation.
