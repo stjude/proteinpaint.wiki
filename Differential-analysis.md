@@ -47,6 +47,9 @@ limma tests on M-values, and the p-values come from that fit. But log2(fold-chan
 - `Exclude sex chromosomes` drops chrX/chrY. Recommended for mixed-sex cohorts, since X-inactivation makes chrX methylation strongly sex-dependent and a sex-imbalanced comparison will report sex rather than the grouping variable.
 - Clicking a data point does **not** launch a box plot (unlike gene expression).
 
+#### Isoform Starburst Plot
+On datasets with transcript-level expression counts, the same two groups can also be compared on methylation and expression together, per transcript: see [Isoform starburst plot](https://github.com/stjude/proteinpaint/wiki/Isoform-starburst-plot).
+
 #### Reproducing a result
 Downloaded p-value tables carry a run provenance line recording the group names and effective sizes, the element class, the axis, confounders, and every threshold. A result quoted without its element class and cutoff cannot be reproduced.
 

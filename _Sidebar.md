@@ -22,6 +22,7 @@
   * [Gene set enrichment analysis (GSEA)](https://github.com/stjude/proteinpaint/wiki/Gene-Set-Enrichment-Analysis)
   * [Grin2](https://github.com/stjude/proteinpaint/wiki/Grin2)
   * [Matrix](https://github.com/stjude/proteinpaint/wiki/Matrix)
+  * [Isoform starburst plot](https://github.com/stjude/proteinpaint/wiki/Isoform-starburst-plot)
   * [Scatter plot](https://github.com/stjude/proteinpaint/wiki/Scatter-plot)
   * [Summary plot](https://github.com/stjude/proteinpaint/wiki/Summary-plot)
   * [Survival plot](https://github.com/stjude/proteinpaint/wiki/Survival-plot)
